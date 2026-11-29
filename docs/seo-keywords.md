@@ -86,35 +86,68 @@ humusaufbau 1 / 83 / 21,1 · humus aufbauen 0 / 49 / 35,4 · humusbildung 0 / 33
 
 ## 3. Renaturierung & Begrünung
 
-| Keyword | Volumen | CPC | PD | Absicht | Verwendung | Status |
-|---|---|---|---|---|---|---|
-| renaturierung | 4.400 | 3,70 $ | 1 | I (v. a. Flüsse/Behörden) | Blogartikel (Haupt-Keyword) | offen |
-| renaturierung bedeutung | 480 | 0 | 1 | I | Blogartikel (H1/Intro) | offen |
-| was bedeutet renaturierung | 170 | 0 | 1 | I | Blogartikel | offen |
-| was ist renaturierung | 140 | 0 | 1 | I | Blogartikel | offen |
-| renaturierung definition | 90 | 0 | 1 | I | Blogartikel | offen |
-| renaturierung vorher nachher | 70 | 0 | 1 | I | Blogartikel (Bilder) | offen |
-| renaturierung beispiele | 70 | 0 | 1 | I | Blogartikel | offen |
-| **moor renaturierung** | 170 | 1,53 $ | 24 | K | Blog/Seite Moorrenaturierung (regional) | offen |
-| renaturierung moore | 110 | 1,48 $ | 19 | K | dto. | offen |
-| moor renaturierung projekte | 30 | 1,92 $ | 36 | K | dto. | offen |
-| renaturierung vorteile | 10 | 0 | 1 | I | Blogartikel | offen |
-| wüstenbegrünung | 30 | 0 | 1 | I | später: Blogartikel Jordanien/Geoff Lawton | offen |
+Aktualisierte Daten (29.11.2026, mit SEO-Schwierigkeit **SD**, 0–100; unter ~30 = realistisch erreichbar).
 
-Kein Volumen (0): renaturierung grundstück, renaturierung garten, renaturierung wiese, renaturierung einer wiese,
-renaturierung flächen, planung renaturierung, renaturierung firma, was kostet eine renaturierung, renaturierung boden.
+### Renaturierung
 
-**Erkenntnis Renaturierung:** Großes Interesse, aber informativ und öffentlich (Fließgewässer, Tagebau, EU-Gesetz).
-Privatleute suchen nicht „Renaturierung“ für die eigene Fläche → **Blogthema, keine Leistungsseite.**
-Moorrenaturierung = regionale Nische mit CPC > 0, meist öffentliche Projekte (eher Umsetzung als Auftragnehmer).
+| Keyword | Volumen | CPC | PD | SD | Absicht | Verwendung | Status |
+|---|---|---|---|---|---|---|---|
+| renaturierung | 3.600 | 1,37 $ | 1 | 21 | I (v. a. Flüsse/Behörden) | Blogartikel (Haupt-Keyword) | offen |
+| renaturierung bedeutung | 320 | 0 | 1 | 28 | I | Blogartikel (Intro) | offen |
+| renaturierungsmaßnahmen | 260 | 0,10 $ | 3 | 17 | I | Blogartikel (H2) | offen |
+| renaturierung maßnahmen | 260 | 1,01 $ | 3 | 26 | I/K | Blogartikel (H2) | offen |
+| renaturierung definition | 110 | 0 | 1 | 34 | I | Blogartikel | offen |
+| renaturierung moore | 90 | 0,89 $ | 17 | 13 | K | Blog/Seite Moorrenaturierung (regional) | offen |
+| moor renaturierung | 170 | 1,53 $ | 24 | – | K | dto. (Wert aus erster Abfrage) | offen |
+| moor renaturierung projekte | 30 | 1,92 $ | 36 | – | K | dto. (Wert aus erster Abfrage) | offen |
+| renaturierung beispiele | 70 | 0 | 3 | 29 | I | Blogartikel | offen |
+| renaturierung vorher nachher | 70 | 0 | 1 | 23 | I | Blogartikel (Bilder) | offen |
+| renaturierung einfach erklärt | 20 | 0 | 1 | 13 | I | Blogartikel | offen |
+| renaturierung wald | 20 | 0 | 11 | 22 | I | Blogartikel (Text) | offen |
+| renaturierungsökologie | 40 | 0 | 15 | 36 | I | Blog (Fachbegriff) | offen |
 
-**Achtung Datenqualität:** Eine zweite Abfrage (renaturierung, wüstenbegrünung, wiederbegrünung) lieferte für
-„renaturierung“ 0 → vermutlich falsche Einstellung (Sprache/Standort). **„wiederbegrünung“ mit Deutsch/Deutschland neu abfragen.**
-Noch offen: `erosionsschutz`
+Kein Volumen (0): renaturierung grundstück, garten, wiese, flächen, planung, firmen, unternehmen, teich,
+landwirtschaftlicher flächen, grünland renaturierung, renaturierung förderung bayern.
+
+**Erkenntnis Renaturierung:** Großes Interesse und **niedrige SEO-Schwierigkeit (21)** → ein guter Blogartikel kann
+realistisch ranken. Suchende wollen aber Information (Bedeutung, Maßnahmen, Beispiele), keinen Dienstleister.
+Privatleute suchen nicht „Renaturierung“ für die eigene Fläche → **Blogthema mit Brücke zur Beratung, keine Leistungsseite.**
+
+### Erosionsschutz
+
+| Keyword | Volumen | CPC | PD | SD | Absicht | Verwendung | Status |
+|---|---|---|---|---|---|---|---|
+| erosionsschutz | 320 | 0,67 $ | 48 | 21 | I/K | Blog/Seite „Erosionsschutz durch Begrünung“ (Haupt-Keyword) | offen |
+| erosionsschutzmatte | 480 | 2,13 $ | 100 | 11 | Kauf | dieselbe Seite: Matte + Pflanzung kombinieren | offen |
+| erosionsschutzmatten | 140 | 1,54 $ | 100 | 12 | Kauf | dto. | offen |
+| erosionsschutzmatten mit saatgut | 90 | 1,30 $ | 100 | 16 | Kauf | dto. | offen |
+| erosionsschutzmatte kokos | 70 | 4,05 $ | 100 | 10 | Kauf | dto. | offen |
+| erosionsschutzmatten mit bodendecker | 50 | 1,42 $ | 72 | 35 | Kauf | dto. | offen |
+| erosionsschutzstreifen | 50 | 0 | 1 | 32 | I (Landwirtschaft) | Text | offen |
+| erosionsschutz böschung | 20 | 1,37 $ | 100 | 49 | K | dieselbe Seite (H2) | offen |
+| erosionsschutzstreifen bayern | 20 | 0 | 1 | 19 | I | Text | offen |
+| trockenmauern als erosionsschutz | 20 | 0 | 1 | 13 | I | Text / Blog | offen |
+| erosionsschutz hang | 10 | 0 | 100 | 49 | K | dieselbe Seite (H2) | offen |
+| erosionsschutz wald | 10 | 0 | 17 | 24 | I | Text | offen |
+
+Nicht passend: elmex erosionsschutz (Zahnpasta, 210 + Varianten).
+
+**Erkenntnis Erosionsschutz:** Rund 800 Suchen/Monat zu Erosionsschutzmatten mit hohem CPC → Leute mit Hang/Böschung,
+die ein Produkt suchen. Chance: Seite, die erklärt, warum die Matte allein nicht reicht und wie Matte + Pflanzung
+dauerhaft schützt (= naturnahe Lösung, passt zum Fokus). Niedrige SEO-Schwierigkeit (10–21).
+
+### Wiederbegrünung / Wüstenbegrünung
+
+| Keyword | Volumen | CPC | PD | SD | Bewertung |
+|---|---|---|---|---|---|
+| wiederbegrünung | 0 | 0 | 1 | 30 | Wird nicht gesucht → nicht als SEO-Begriff verwenden |
+| wüstenbegrünung | 20 | 0 | 1 | 31 | Klein; später Blogartikel Jordanien/Geoff Lawton |
+| wüstenbegrünung china / wüste begrünen china | je 20 | 0 | 1 | 13–18 | Aufhänger für denselben Blogartikel |
 
 Bekannt aus Search Console: renaturierung hang 0 / 33 / 44,9 · hydrosaat hang 0 / 28 / 35,5
 
-Bekannt aus Search Console: renaturierung hang 0 / 33 / 44,9 · hydrosaat hang 0 / 28 / 35,5
+**Hinweis Datenqualität:** Werte mit PD = 0 bedeuten „keine Daten geladen“, nicht „kein Volumen“. Dann in Ubersuggest
+„Aktualisieren“ klicken bzw. Begriff einzeln abfragen. Standort immer **Deutschland**, Sprache **Deutsch**.
 
 ## 4. Artenvielfalt & Lebensraum
 
@@ -136,8 +169,10 @@ Wird nach Abschluss aller Ubersuggest-Suchen priorisiert. Vorläufiger Stand:
 3. **Blogartikel** „Renaturierung: Was ist das – und was kannst du auf deiner eigenen Fläche tun?“
    (fängt ~900 Suchen/Monat zu Bedeutung/Definition ab, Brücke zu Privatflächen; Bilder vorher/nachher).
 4. Bestehenden Blogartikel **Wasserrückhaltung** um „wasser speichern garten“, „wasserrückhalt“ ergänzen.
-5. Prüfen: Blogartikel oder Seite **Moorrenaturierung** (regional, Oberland).
-6. Weitere Punkte nach Recherche Humusaufbau, Erosionsschutz, Artenvielfalt, Wasser-Elemente.
+5. **Seite/Blogartikel „Erosionsschutz durch Begrünung“** (Matte + Pflanzung; fängt ~800 Suchen/Monat zu
+   Erosionsschutzmatten ab; Haupt-Keyword „erosionsschutz“).
+6. Prüfen: Blogartikel oder Seite **Moorrenaturierung** (regional, Oberland).
+7. Weitere Punkte nach Recherche Humusaufbau, Artenvielfalt, Wasser-Elemente.
 
 Parallel offen (aus Ubersuggest-Seitenaudit, 26.11.2026): 6 Seiten mit zu langem Title, 3 Seiten mit
 niedriger Wortanzahl, 2 Seiten nicht in den Suchergebnissen.
