@@ -151,7 +151,48 @@ Bekannt aus Search Console: renaturierung hang 0 / 33 / 44,9 · hydrosaat hang 0
 
 ## 4. Artenvielfalt & Lebensraum
 
-*Noch nicht recherchiert.* Geplante Suche: `artenvielfalt fördern, wildhecke pflanzen, klimaanpassung garten`
+### Für Privatflächen relevant
+
+| Keyword | Volumen | CPC | PD | SD | Absicht | Verwendung | Status |
+|---|---|---|---|---|---|---|---|
+| **wildhecke pflanzen** | 140 | 0,47 $ | 100 | 28 | K | Blog/Seite „Wildhecke pflanzen“ (Haupt-Keyword) | offen |
+| wildhecke pflanzen kaufen | 20 | 0,63 $ | 100 | 44 | Kauf | dieselbe Seite | offen |
+| biodiversität garten | 50 | 0 | 11 | 22 | I | Blogartikel „Artenvielfalt im Garten fördern“ | offen |
+| biodiversität im garten | 40 | 0 | 33 | 23 | I | dto. | offen |
+| artenvielfalt im garten fördern | 40 | 1,79 $ | 64 | 25 | K | dto. (H1) | offen |
+| biodiversität im garten fördern | 10 | 0 | 22 | 12 | I | dto. | offen |
+| artenvielfalt fördern | 10 | 0 | 28 | 27 | I | dto. | offen |
+| biodiversität schützen | 30 | 1,17 $ | 12 | 22 | I | dto. | offen |
+| biodiversität wiese mähen | 10 | 0 | 7 | 16 | I | Blog / Pflege-Seite | offen |
+| biodiversität im wald | 50 | 0 | 2 | 14 | I | Blog (Text) | offen |
+| artenvielfalt landwirtschaft | 70 | 2,40 $ | 11 | 37 | I/K | eher nicht (Landwirte nicht Zielgruppe) | – |
+| biodiversität solarpark | 20 | 0 | 17 | 24 | B2B | Idee: Solarpark-Betreiber als Auftraggeber prüfen | offen |
+
+### Allgemein (informativ, hohe Konkurrenz)
+
+| Keyword | Volumen | CPC | SD | Bewertung |
+|---|---|---|---|---|
+| biodiversität | 8.100 | 3,32 $ | 51 | Zu schwer, informativ (Schule, Definition) |
+| biodiversität definition | 1.600 | 1,98 $ | 42 | dto. |
+| artenvielfalt | 1.300 | 14,98 $ | 39 | Hoher CPC (Spendenorganisationen), schwer |
+| biodiversität einfach erklärt | 320 | 0,68 $ | 38 | Information |
+| biodiversität bedeutung | 260 | 28,50 $ | 44 | Information |
+
+### Klimaanpassung
+
+| Keyword | Volumen | CPC | SD | Bewertung |
+|---|---|---|---|---|
+| klimaanpassung | 590 | 1,32 $ | 41 | Politik/Kommunen |
+| klimaanpassungsgesetz | 590 | 0 | 40 | Politik |
+| klimaanpassungskonzept | 210 | 1,29 $ | 24 | **Kommunen** → relevant für Kommunen-Akquise, nicht für Privat-SEO |
+| klimaanpassungsmanager | 210 | 2,18 $ | 22 | Jobs/Kommunen |
+| klimaanpassungsmaßnahmen | 70 | 0 | 33 | Kommunen |
+| klimaanpassung garten / klimaangepasst gärtnern | 0 | – | – | Kein Volumen |
+
+**Erkenntnis Artenvielfalt:** Allgemeine Begriffe sind informativ und schwer (SD 39–51). Für Privatflächen sind die
+Garten-Varianten klein (~150 Suchen/Monat zusammen), aber leicht erreichbar (SD 12–25) → **ein Blogartikel bündelt sie.**
+**„Wildhecke pflanzen“** (140, CPC > 0) ist konkret und kommerziell → passt zu Lebensraum, Wasser- und Erosionsschutz.
+Klimaanpassung = Kommunen-Thema (Konzept, Manager) → für Kommunen-Konzeptpapier nutzen, nicht für Privat-SEO.
 
 ## 5. Wasser-Elemente (Ergänzung)
 
@@ -171,8 +212,10 @@ Wird nach Abschluss aller Ubersuggest-Suchen priorisiert. Vorläufiger Stand:
 4. Bestehenden Blogartikel **Wasserrückhaltung** um „wasser speichern garten“, „wasserrückhalt“ ergänzen.
 5. **Seite/Blogartikel „Erosionsschutz durch Begrünung“** (Matte + Pflanzung; fängt ~800 Suchen/Monat zu
    Erosionsschutzmatten ab; Haupt-Keyword „erosionsschutz“).
-6. Prüfen: Blogartikel oder Seite **Moorrenaturierung** (regional, Oberland).
-7. Weitere Punkte nach Recherche Humusaufbau, Artenvielfalt, Wasser-Elemente.
+6. **Blog/Seite „Wildhecke pflanzen“** (140 Suchen/Monat, kommerziell; Hecke als Lebensraum, Wasser- und Erosionsschutz).
+7. **Blogartikel „Artenvielfalt im Garten fördern“** (bündelt Garten-Varianten zu Biodiversität/Artenvielfalt, SD niedrig).
+8. Prüfen: Blogartikel oder Seite **Moorrenaturierung** (regional, Oberland).
+9. Weitere Punkte nach Recherche Humusaufbau und Wasser-Elemente.
 
 Parallel offen (aus Ubersuggest-Seitenaudit, 26.11.2026): 6 Seiten mit zu langem Title, 3 Seiten mit
 niedriger Wortanzahl, 2 Seiten nicht in den Suchergebnissen.
