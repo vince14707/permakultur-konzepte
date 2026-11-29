@@ -194,9 +194,74 @@ Garten-Varianten klein (~150 Suchen/Monat zusammen), aber leicht erreichbar (SD 
 **„Wildhecke pflanzen“** (140, CPC > 0) ist konkret und kommerziell → passt zu Lebensraum, Wasser- und Erosionsschutz.
 Klimaanpassung = Kommunen-Thema (Konzept, Manager) → für Kommunen-Konzeptpapier nutzen, nicht für Privat-SEO.
 
-## 5. Wasser-Elemente (Ergänzung)
+## 5. Wasser-Elemente: Gartenteich
 
-*Noch nicht recherchiert.* Geplante Suche: `teich anlegen, naturteich, trockenbiotop`
+| Keyword | Volumen | CPC | PD | SD | Absicht | Verwendung | Status |
+|---|---|---|---|---|---|---|---|
+| gartenteich anlegen | 1.900 | 0,53 $ | 100 | 32 | K/DIY | Seite „Naturnaher Gartenteich & Feuchtbiotop“ (mit Feuchtbiotop bündeln) | offen |
+| gartenteich klein anlegen | 590 | 0,18 $ | 100 | 37 | DIY | dto. (H2) | offen |
+| gartenteich bauen | 140 | 1,04 $ | 78 | 31 | K | dto. | offen |
+| gartenteich naturnah | 70 | 1,00 $ | 39 | 30 | **K** | dto. (passt genau zum Ansatz) | offen |
+| gartenteich anlegen kosten | 70 | 0,41 $ | 23 | 14 | **K** | dto. (Abschnitt Kosten) | offen |
+| gartenteich kosten | 70 | 0,39 $ | 73 | 14 | K | dto. | offen |
+| gartenteich planen | 40 | 0,74 $ | 93 | 46 | K | dto. | offen |
+| gartenteich richtig anlegen | 20 | 0,33 $ | 38 | 25 | I | dto. | offen |
+| gartenteich tiere | 170 | 0 | 1 | 21 | I | dto. (Lebensraum) | offen |
+| naturgarten teich | 40 | 0 | 3 | 19 | K | dto. | offen |
+
+Nicht passend: gartenteich (5.400) / gartenteiche (6.600) allgemein, Wanne, Pumpe, Filter, Fische, Koi, Deko –
+überwiegend Produktkauf und Technik.
+
+*Noch offen:* `naturteich, trockenbiotop`
+
+## 6. Naturgarten & pflegeleicht (Kundensprache!)
+
+| Keyword | Volumen | CPC | PD | SD | Absicht | Verwendung | Status |
+|---|---|---|---|---|---|---|---|
+| naturgarten | 4.400 | 1,41 $ | 18 | 41 | I/K | Seite „Naturgarten anlegen“ (Neben-Keyword) | offen |
+| **naturgarten anlegen** | **880** | **2,04 $** | 94 | 38 | **K** | Seite „Naturgarten anlegen“ (Haupt-Keyword) | offen |
+| naturgarten ideen | 590 | 0,78 $ | 19 | 31 | I | dto. / Blog | offen |
+| naturgarten beispiele | 210 | 0,66 $ | 10 | 31 | I | dto. (Galerie) | offen |
+| naturgarten gestalten | 170 | 0,99 $ | 72 | 32 | K | dto. (H2) | offen |
+| naturgarten pflanzen | 140 | 0,39 $ | 100 | 32 | I/Kauf | dto. / Pflanzenliste | offen |
+| naturgarten pflanzplan | 110 | 1,16 $ | 100 | 23 | **K** | dto. (Planung) | offen |
+| naturgarten anlegen ideen | 110 | 0,75 $ | 33 | 32 | I | dto. | offen |
+| naturgarten planen | 70 | 0,85 $ | 56 | 34 | **K** | dto. (Planung) | offen |
+| naturgarten gestalten ideen | 70 | 0,84 $ | 26 | 21 | I | dto. | offen |
+| naturgarten hecke | 50 | 0 | 81 | 43 | I | Verlinkung Wildhecke | offen |
+| naturgarten bayern | 40 | 0 | 1 | 19 | K | lokal | offen |
+| **pflegeleichter garten senioren** | **1.000** | 1,21 $ | 44 | 36 | **K** | Blog/Seite „Pflegeleichter Garten – naturnah statt Schotter“ | offen |
+| pflegeleicht garten | 880 | 1,01 $ | 45 | 32 | K | dto. (Haupt-Keyword) | offen |
+| pflegeleicht vorgarten gestalten | 1.900 | 0,49 $ | 60 | 17 | K | dto. oder eigener Artikel Vorgarten | offen |
+| pflegeleicht vorgarten | 590 | 0,50 $ | 43 | 18 | K | dto. | offen |
+| pflegeleichte pflanzen garten | 1.600 | 0,31 $ | 100 | 19 | Kauf | dto. (Abschnitt Pflanzen) | offen |
+| pflegeleicht hecke | 720 | 0,27 $ | 100 | 13 | Kauf | Verlinkung Wildhecke | offen |
+| pflegeleicht naturnaher garten | 30 | 0 | 47 | 28 | K | dto. | offen |
+| klimafit | 90 | 0 | 1 | 12 | I | Text | offen |
+| garten klimafit machen | 30 | 0 | 6 | 15 | K | Text | offen |
+
+Kein Volumen (0): naturgarten anlegen lassen, naturgarten planen lassen, naturgarten am hang, klimafit garten,
+klimafitter vorgarten.
+
+Nicht passend: extensiv (meist Dachbegrünung, Landwirtschaft, Sport, Software), pflegeleicht (Wäsche, Frisuren,
+Zimmerpflanzen, Haustiere), naturgartenbad, Ortsnamen (Kaiserstuhl, Schönegge …).
+
+**Erkenntnis:** Privatleute suchen in **Garten-Begriffen** und mit dem Nutzen **„pflegeleicht“**, nicht in
+Flächen- oder Fachbegriffen. „Naturgarten anlegen“ (880, CPC 2,04 $) ist der stärkste kommerzielle Begriff bisher.
+„Pflegeleichter Garten“ trifft genau den Wunsch der Zielgruppe (wenig Aufwand) – inkl. Senioren (1.000/Monat).
+Abgrenzung nötig: viele „pflegeleicht“-Suchende denken an Kies/Schotter → Gegenentwurf „naturnah pflegeleicht“.
+
+## 7. Begrünung
+
+| Keyword | Volumen | CPC | PD | SD | Bewertung |
+|---|---|---|---|---|---|
+| begrünung | 590 | 1,96 $ | 5 | 27 | Meist Dach/Fassade; als Nebenbegriff |
+| hangbegrünung | 70 | 0,89 $ | 91 | 19 | K – passt zu Seite Erosionsschutz |
+| begrünungsmatten | 70 | 4,55 $ | 100 | 10 | Kauf – passt zu Seite Erosionsschutz |
+| begrünung sahara | 70 | 0 | 1 | 33 | Aufhänger Blog Wüstenbegrünung |
+| paris begrünung vorher nachher | 70 | 0 | 1 | 30 | Aufhänger Blog Renaturierung |
+| dachbegrünung (+ Varianten) | bis 5.400 | 1–3 $ | hoch | 9–35 | Nicht Fokus (Dach/Technik); ggf. später prüfen |
+| begrünung fassade / wandbegrünung | 590 / 390 | ~1 $ | – | 17–33 | Nicht Fokus |
 
 ---
 
@@ -204,7 +269,11 @@ Klimaanpassung = Kommunen-Thema (Konzept, Manager) → für Kommunen-Konzeptpapi
 
 Wird nach Abschluss aller Ubersuggest-Suchen priorisiert. Vorläufiger Stand:
 
-1. **Leistungsseite „Feuchtbiotop anlegen“** – Haupt-Keyword „feuchtbiotop im garten“, Nebenkeywords siehe Tabelle Wasser.
+0. **Entscheidung offen:** Leistungsseite **„Naturgarten anlegen“** (880, CPC 2,04 $; stärkster kommerzieller Begriff)
+   und Blog/Seite **„Pflegeleichter Garten – naturnah statt Schotter“** (~1.900 inkl. Senioren). Passt zur Zielgruppe
+   „wenig Aufwand, viel Wirkung“, aber Gartenmaßstab statt größere Flächen → mit Vincent klären.
+1. **Leistungsseite „Naturnaher Gartenteich & Feuchtbiotop anlegen“** – Haupt-Keywords „feuchtbiotop im garten“,
+   „gartenteich anlegen“, „gartenteich naturnah“; Nebenkeywords siehe Tabellen Wasser und Gartenteich.
 2. **Blogartikel** „Warum trockenheitsresistente Pflanzen allein nicht reichen – und wie die Fläche selbst Wasser hält“
    (fängt Suchende zu trockenheitsresistenten Pflanzen ab, verlinkt auf Beratung/Planung).
 3. **Blogartikel** „Renaturierung: Was ist das – und was kannst du auf deiner eigenen Fläche tun?“
@@ -215,7 +284,7 @@ Wird nach Abschluss aller Ubersuggest-Suchen priorisiert. Vorläufiger Stand:
 6. **Blog/Seite „Wildhecke pflanzen“** (140 Suchen/Monat, kommerziell; Hecke als Lebensraum, Wasser- und Erosionsschutz).
 7. **Blogartikel „Artenvielfalt im Garten fördern“** (bündelt Garten-Varianten zu Biodiversität/Artenvielfalt, SD niedrig).
 8. Prüfen: Blogartikel oder Seite **Moorrenaturierung** (regional, Oberland).
-9. Weitere Punkte nach Recherche Humusaufbau und Wasser-Elemente.
+9. Weitere Punkte nach Recherche Humusaufbau, Naturteich und Trockenbiotop.
 
 Parallel offen (aus Ubersuggest-Seitenaudit, 26.11.2026): 6 Seiten mit zu langem Title, 3 Seiten mit
 niedriger Wortanzahl, 2 Seiten nicht in den Suchergebnissen.
