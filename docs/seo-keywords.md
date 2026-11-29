@@ -284,6 +284,70 @@ Abgrenzung nötig: viele „pflegeleicht“-Suchende denken an Kies/Schotter →
 | dachbegrünung (+ Varianten) | bis 5.400 | 1–3 $ | hoch | 9–35 | Nicht Fokus (Dach/Technik); ggf. später prüfen |
 | begrünung fassade / wandbegrünung | 590 / 390 | ~1 $ | – | 17–33 | Nicht Fokus |
 
+## 8. Wiese: Blumenwiese, Wildblumenwiese, Magerwiese
+
+| Keyword | Volumen | CPC | PD | SD | Absicht | Verwendung | Status |
+|---|---|---|---|---|---|---|---|
+| **wildblumenwiese** | **14.800** | 0,28 $ | 40 | **13** | I/Kauf | Seite/Blog „Wildblumenwiese anlegen & pflegen“ (Haupt-Keyword) | offen |
+| blumenwiese | 14.800 | 0,17 $ | 80 | 36 | I (viel Malen/Bilder) | Neben-Keyword | offen |
+| **blumenwiese anlegen** | 2.400 | 0,19 $ | 100 | 34 | K/DIY | dto. (H1/H2) | offen |
+| **wildblumenwiese anlegen** | 1.600 | 0,26 $ | 100 | 30 | K/DIY | dto. (H1) | offen |
+| blumenwiese mehrjährig | 480 | 0,58 $ | 100 | 13 | Kauf | dto. | offen |
+| blumenwiese wann mähen | 480 | 0,93 $ | 2 | 31 | I | dto. (Pflege/Mahd → Leistung Mähen!) | offen |
+| blumenwiese anlegen auf rasen | 260 | 0,31 $ | 98 | 17 | K | dto. (H2) | offen |
+| blumenwiese mehrjährig anlegen | 260 | 0,26 $ | 99 | 17 | K | dto. | offen |
+| blumenwiese im winter stehen lassen | 170 | 0,10 $ | 5 | 18 | I | dto. (Pflege) | offen |
+| magerwiese anlegen | 110 | **2,29 $** | 65 | 26 | **K** | dto. (Abschnitt fetter Boden / Ausmagerung) | offen |
+| wildblumenwiese mähen / wann mähen | je 110 | 0 / 9,14 $ | 2–3 | 19–27 | I | dto. (Pflege/Mahd) | offen |
+| blumenwiese pflegen | 110 | 0,63 $ | 21 | 34 | I | dto. | offen |
+| wildblumenwiese pflegen | 70 | 0,05 $ | 11 | 14 | I | dto. | offen |
+| magerwiese anlegen nabu | 70 | 0,33 $ | 23 | 26 | I | dto. | offen |
+| blumenwiese statt rasen | 70 | 0,41 $ | 92 | 15 | K | dto. | offen |
+| blumenwiese anlegen kosten / förderung | je 30 | 0 | – | 43 / 13 | K | dto. (Kosten/Förderung) | offen |
+
+Kein Volumen (0): magerwiese im garten anlegen, wildblumenwiese anlegen lassen, blumenwiese anlegen lassen, wildblumenwiese fetter boden.
+Nicht passend: Malen/Bilder/Torte/Tattoo/Kostüm, Saatgut-Marken, Ortsnamen.
+
+**Erkenntnis Wiese:** Größtes Volumen im gesamten Fokus bei **sehr niedriger SEO-Schwierigkeit** („wildblumenwiese“ 14.800 / SD 13).
+Suchende wollen meist selbst säen, aber viele scheitern an fettem Boden und falscher Mahd → genau Vincents Expertise
+(Ausmagerung, Mahdregime). **Verbindet Artenvielfalt, Boden und die Leistung Mähen/Pflege.**
+
+## 9. Wildbienen, Bienenweide, Biotop
+
+| Keyword | Volumen | CPC | PD | SD | Absicht | Verwendung | Status |
+|---|---|---|---|---|---|---|---|
+| **biotop garten** | 210 | 0,90 $ | 3 | **12** | K | Seite Biotope / Gartenteich-Feuchtbiotop | offen |
+| biotop teich | 90 | 1,02 $ | 28 | 15 | K | dto. | offen |
+| biotop anlegen | 70 | 0,31 $ | 26 | 21 | K | dto. (H2) | offen |
+| biotop pflege | 90 | 0 | 3 | 17 | I/K | dto. / Pflege | offen |
+| biotop im garten anlegen | 30 | 0 | 42 | 18 | K | dto. | offen |
+| biotop schwimmteich | 70 | 3,05 $ | 40 | 9 | K | ggf. später (Schwimmteich) | – |
+| wildbienen garten | 110 | 0 | 25 | 30 | I | Blog Artenvielfalt im Garten | offen |
+| wildbienen lebensraum | 40 | 0 | 10 | 22 | I | dto. | offen |
+| wildbienen sandarium | 50 | 2,70 $ | 15 | 15 | K | dto. (Element) | offen |
+| wildbienen nisthilfe | 1.600 | 0,51 $ | 100 | 26 | Kauf/DIY | dto. (kurz erwähnen) | – |
+| bienenweide | 2.900 | 0,26 $ | 83 | 14 | I/Kauf | Blog Wildblumenwiese / Artenvielfalt (Neben-Keyword) | offen |
+| naturschutz im garten | 40 | 2,26 $ | 10 | 17 | K | Blog Artenvielfalt im Garten | offen |
+
+Allgemein/nicht passend: wildbienen (12.100, Bestimmung/Schule), biotop (12.100, Definition/Schule), biotop im glas,
+biotopia, Haarpflege-Marke „Biotop“, Wildbienen-Produkte, bestäuber (Obstsorten, Parfum).
+
+## 10. Sukzession & Wildnis
+
+| Keyword | Volumen | CPC | SD | Bewertung |
+|---|---|---|---|---|
+| sukzession | 2.400 | 0 | 20 | Informativ (Schule/Ökologie) → Blogartikel möglich, Brücke zu „Natur arbeiten lassen“ |
+| sukzessionsfläche | 320 | 0 | 18 | Blog (Fachbegriff, passt zu extensiver Gestaltung) |
+| sukzession wald | 110 | 0 | 18 | Blog |
+| sukzession definition / bedeutung | 170 / 320 | 0 | 25 / 35 | Blog |
+| wildnis in deutschland | 70 | 4,20 $ | 12 | Blog-Aufhänger |
+| naturschutz | 4.400 | 3,50 $ | 46 | Zu allgemein |
+
+Nicht passend: Succession (Serie), apostolische Sukzession, Universalsukzession (Recht), Wildnis-Filme/Reisen, Naturschutzgebiete.
+
+**Erkenntnis:** Sukzession ist rein informativ, aber Kern der extensiven Gestaltung („Natur arbeiten lassen“) → später Blogthema
+für Fachtiefe und Glaubwürdigkeit, keine Leistungsseite.
+
 ---
 
 ## Umsetzungsplan (Reihenfolge nach Abschluss der Recherche)
@@ -293,9 +357,12 @@ Wird nach Abschluss aller Ubersuggest-Suchen priorisiert. Vorläufiger Stand:
 0. **Entscheidung offen:** Leistungsseite **„Naturgarten anlegen“** (880, CPC 2,04 $; stärkster kommerzieller Begriff)
    und Blog/Seite **„Pflegeleichter Garten – naturnah statt Schotter“** (~1.900 inkl. Senioren). Passt zur Zielgruppe
    „wenig Aufwand, viel Wirkung“, aber Gartenmaßstab statt größere Flächen → mit Vincent klären.
+0a. **Seite/Blog „Wildblumenwiese anlegen & pflegen“** – größtes Volumen im Fokus (wildblumenwiese 14.800, SD 13;
+   blumenwiese anlegen 2.400; wildblumenwiese anlegen 1.600; magerwiese anlegen 110, CPC 2,29 $). Schwerpunkt: fetter Boden,
+   Ausmagerung, richtige Mahd → Brücke zur Leistung Mähen/Pflege.
 0b. **Quick Win:** Blogartikel **Humusaufbau** um „bodenverbesserung“ (320) und Varianten ergänzen (rankt schon Pos. ~21).
 1. **Leistungsseite „Naturnaher Gartenteich & Feuchtbiotop anlegen“** – Haupt-Keywords „feuchtbiotop im garten“,
-   „gartenteich anlegen“, „gartenteich naturnah“; Nebenkeywords siehe Tabellen Wasser und Gartenteich.
+   „gartenteich anlegen“, „gartenteich naturnah“, „biotop garten“, „biotop anlegen“; Nebenkeywords siehe Tabellen Wasser und Gartenteich.
 2. **Blogartikel** „Warum trockenheitsresistente Pflanzen allein nicht reichen – und wie die Fläche selbst Wasser hält“
    (fängt Suchende zu trockenheitsresistenten Pflanzen ab, verlinkt auf Beratung/Planung).
 3. **Blogartikel** „Renaturierung: Was ist das – und was kannst du auf deiner eigenen Fläche tun?“
@@ -306,7 +373,8 @@ Wird nach Abschluss aller Ubersuggest-Suchen priorisiert. Vorläufiger Stand:
 6. **Blog/Seite „Wildhecke pflanzen“** (140 Suchen/Monat, kommerziell; Hecke als Lebensraum, Wasser- und Erosionsschutz).
 7. **Blogartikel „Artenvielfalt im Garten fördern“** (bündelt Garten-Varianten zu Biodiversität/Artenvielfalt, SD niedrig).
 8. Prüfen: Blogartikel oder Seite **Moorrenaturierung** (regional, Oberland).
-9. Weitere Punkte nach Recherche Magerwiese und Naturteich.
+9. Später: Blogartikel **Sukzession** („Natur arbeiten lassen“, 2.400 + 320 Sukzessionsfläche).
+10. Noch offen zu recherchieren: naturteich, streuobstwiese anlegen, benjeshecke, waldgarten anlegen, permakultur garten, permakultur planung.
 
 Parallel offen (aus Ubersuggest-Seitenaudit, 26.11.2026): 6 Seiten mit zu langem Title, 3 Seiten mit
 niedriger Wortanzahl, 2 Seiten nicht in den Suchergebnissen.
