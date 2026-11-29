@@ -1,7 +1,7 @@
 # SEO-Keywords – Recherche & Umsetzungsplan
 
 Interne Arbeitsdatei, wird nicht veröffentlicht (`docs/` ist im Build ausgeschlossen).
-Quelle: Ubersuggest, Deutsch/Deutschland, Suchvolumen pro Monat. Stand: 29.11.2026.
+Quelle: Ubersuggest, Deutsch/Deutschland, Suchvolumen pro Monat. Stand: 29.11.2026 (Recherche abgeschlossen: 15 Themenbereiche).
 
 ## Fokus (Grundlage für alle Keywords)
 
@@ -435,6 +435,68 @@ und „firma in der nähe“ zeigen Auftragsabsicht. **„obstbaumschnitt kurs�
 
 ---
 
+## 14. Permakultur (Methode & Marke)
+
+| Keyword | Volumen | CPC | PD | SD | Absicht | Verwendung | Status |
+|---|---|---|---|---|---|---|---|
+| **permakultur** | **5.400** | 2,21 $ | 11 | **15** | I/K | Startseite (Title/H1 behalten!) + Blog „Was ist Permakultur?“ | offen |
+| **permakultur im garten** | **1.900** | 1,00 $ | 38 | 25 | I/K | Leistungsseite Permakultur-Planung / Blog | offen |
+| **permakultur garten** | **1.600** | 1,31 $ | 31 | 36 | I/K | dto. | offen |
+| permakultur garten anlegen | 210 | 1,45 $ | 98 | 27 | **K** | Leistungsseite Permakultur-Planung (H1/H2) | offen |
+| permakultur anbau | 210 | 2,76 $ | 34 | 15 | K | dto. / Blog | offen |
+| permakultur anbauplan | 170 | 1,07 $ | 56 | 14 | K | dto. (Planung) | offen |
+| **permakultur pflanzenliste pdf** | 110 | **4,00 $** | 18 | **11** | K | **Lead-Magnet: vorhandene Pflanzenliste als PDF anbieten** | offen |
+| permakultur definition / prinzip | 110 / 90 | 4,01 / 0 $ | – | 35 / 21 | I | Abschnitt „Was ist Permakultur?“ | offen |
+| permakultur hügelbeet | 110 | 1,21 $ | 14 | 29 | I | Blog | – |
+| permakultur beet anlegen | 90 | 3,19 $ | 24 | 31 | K | Blog | – |
+| permakultur waldgarten | 90 | 1,76 $ | 28 | 19 | K | Blog Waldgarten | offen |
+| permakultur ausbildung | 90 | 2,47 $ | 41 | 20 | K | Kursseite | offen |
+| permakultur allgäu | 70 | 0 | 1 | **10** | K | Startseite / Leistungsseite (Region) | offen |
+| permakultur in der nähe | 70 | 0,28 $ | 3 | 20 | K | Google-Unternehmensprofil, Region | offen |
+| permakultur im kleingarten | 70 | 1,29 $ | 83 | 20 | K | Blog | – |
+| permakultur hochbeet (pflanzplan) | je 70 | 0,2–0,3 $ | – | 13–16 | I | eher nicht (Selbstversorgung) | – |
+| permakultur plan | 50 | 0 | 13 | 29 | K | Leistungsseite (Planung) | offen |
+| permakultur kurs | 50 | 1,58 $ | 37 | 30 | K | Kursseite | offen |
+| permakultur beispiele | 40 | 0 | 35 | 29 | I | Galerie/Projekte | offen |
+| permakultur landwirtschaft | 40 | 9,75 $ | 8 | 21 | K | Blog Agroforst | offen |
+| permakultur designer | 30 | 0 | 1 | 19 | K | Über mich | offen |
+| permakultur design kurs | 30 | 1,69 $ | 30 | 23 | K | Kursseite | offen |
+| permakultur ausbildung bayern | 20 | 0 | 13 | 17 | K | Kursseite (Region) | offen |
+| permakultur-planung | 10 | 0 | 4 | 33 | K | Leistungsseite (bestehender Name) | offen |
+
+Kein Volumen (0): permakultur planungsbüro, permakultur zonierung, permakultur 12 prinzipien.
+Nicht passend: Ortsnamen anderer Regionen, Andernach, Bücher, Jobs, Balkon, Gemüse-Details.
+
+**Erkenntnis Permakultur (Korrektur der bisherigen Annahme):** „Permakultur“ ist **kein Nischenbegriff** – 5.400 Suchen bei
+SD 15, dazu „permakultur im garten“ (1.900) und „permakultur garten“ (1.600). Die Startseite rankt bereits Pos. ~8.
+→ **Permakultur bleibt SEO-Säule** (Title/H1 nicht ersetzen, sondern um Probleme/Nutzen ergänzen). Kundensprache-Seiten
+(Wiese, Teich, Hecke …) kommen **zusätzlich**. Achtung: „permakultur garten“ zieht auch Selbstversorger an (nicht Fokus).
+
+## 15. Totholz & Totholzhecke (Benjeshecke)
+
+| Keyword | Volumen | CPC | PD | SD | Absicht | Verwendung | Status |
+|---|---|---|---|---|---|---|---|
+| **totholz hecke** | **2.400** | 0 | 1 | **18** | I/K | Seite/Blog „Totholzhecke anlegen“ (Haupt-Keyword) | offen |
+| totholz | 1.900 | 0,05 $ | 1 | 17 | I | dto. (Neben-Keyword) | offen |
+| **totholzhecke anlegen** | 720 | **2,69 $** | 1 | 41 | **K** | dto. (H1) | offen |
+| **totholzhaufen** | 590 | **3,14 $** | 1 | **13** | K | dto. (Abschnitt) | offen |
+| totholzhecke nachteile | 480 | 0 | 1 | 33 | I | dto. (FAQ: Ratten, Unordnung …) | offen |
+| totholz im garten | 390 | 0 | 1 | 17 | I | dto. / Blog Artenvielfalt | offen |
+| totholz im garten ideen | 260 | 0 | 1 | 20 | I | dto. | offen |
+| totholzzaun | 260 | 0,49 $ | 6 | 15 | K | dto. | offen |
+| **totholzhaufen anlegen** | 140 | **9,74 $** | 3 | **12** | K | dto. | offen |
+| totholz im garten anlegen | 110 | 0,90 $ | 2 | 16 | K | dto. | offen |
+| totholzhecke genehmigung | 110 | 0 | 1 | 26 | I | dto. (FAQ) | offen |
+| totholzhecke ratten | 90 | 0 | 1 | 14 | I | dto. (FAQ) | offen |
+| totholzhecke bauen | 70 | 0 | 1 | 17 | K | dto. | offen |
+| totholzhaufen im garten | 50 | 0 | 1 | 13 | K | dto. | offen |
+| totholz im garten gestalten | 30 | 0 | 4 | 7 | K | dto. | offen |
+
+Nicht passend: Rosenheim Cops/Krimis „Totholz“, Bonsai, Landwirtschafts-Simulator, Totholz kaufen/Deko.
+
+**Erkenntnis Totholz:** Rund **4.000 Suchen/Monat** mit niedriger SD und teils hohem CPC. Passt perfekt zum Fokus:
+Lebensraum, extensiv, „Material bleibt im System“ (Schnittgut aus Pflege & Obstbaumschnitt wird zur Totholzhecke).
+
 ## Umsetzungsplan (Stand 29.11.2026, nach Abschluss der Recherche)
 
 ### Offene Entscheidung (Vincent)
@@ -453,7 +515,10 @@ und „firma in der nähe“ zeigen Auftragsabsicht. **„obstbaumschnitt kurs�
 | 4 | Blog **Wasserrückhaltung** | wasser speichern garten (30, CPC 0,84 $) | wasserrückhaltung, wasserrückhalt, wasser speichern | Kleines Volumen, aber passend |
 | 5 | Leistungsseite **Pflege & Schnitt** | obstbaumschnitt (2.400) | obstbaumschnitt in der nähe (140, SD 7), obstbaumschnitt firma in der nähe, obstbaumschnitt kosten (pro baum), wildblumenwiese mähen, streuobstwiese mähen, biotop pflege + Region Weilheim/Oberland | Stärkste lokale Auftragsabsicht |
 | 6 | **Technisches SEO** | – | 6 zu lange Titles kürzen, 3 Seiten mit wenig Text ergänzen, 2 nicht indexierte Seiten prüfen (Ubersuggest-Audit 26.11.2026) | Grundlage |
-| 7 | **Startseite** | Title/H1 problem- statt methodenorientiert | z. B. Boden, Wasser, Artenvielfalt, naturnah, pflegeleicht; „Permakultur“ als Methode im Text | Bisher wird die Methode verkauft |
+| 7 | **Startseite** | permakultur (5.400, SD 15) – **im Title/H1 behalten** | um Nutzen/Probleme ergänzen (Boden, Wasser, Artenvielfalt, naturnah, pflegeleicht); permakultur allgäu (SD 10), Oberbayern | Rankt bereits Pos. ~8; Permakultur ist starkes Keyword |
+| 7b | Leistungsseite **Permakultur-Planung** | permakultur im garten (1.900) / permakultur garten (1.600) | permakultur garten anlegen (210), permakultur anbauplan, permakultur plan, permakultur beispiele, permakultur designer | Viel Volumen, Planungsabsicht |
+| 7c | **Lead-Magnet Pflanzenliste** | permakultur pflanzenliste pdf (110, CPC 4 $, SD 11) | waldgarten pflanzen liste, naturgarten pflanzen liste | Vorhandene Pflanzenliste gegen E-Mail anbieten → Kontakte |
+| 7d | **Kursseite** | permakultur ausbildung (90) / obstbaumschnitt kurs (390) | permakultur kurs, permakultur design kurs, permakultur ausbildung bayern, obstbaumschnitt kurs in der nähe | Kurse gezielt auffindbar machen |
 
 ### Phase 2 – Neue Leistungs-/Themenseiten
 
@@ -463,7 +528,7 @@ und „firma in der nähe“ zeigen Auftragsabsicht. **„obstbaumschnitt kurs�
 | 9 | **Naturnaher Gartenteich & Feuchtbiotop** | feuchtbiotop im garten (480) / gartenteich anlegen (1.900) | feuchtbiotop (1.600), feuchtbiotop anlegen, gartenteich naturnah, gartenteich anlegen kosten, biotop garten (210, SD 12), biotop teich, biotop anlegen, trockenbiotop, teich naturnah |
 | 10 | **Streuobstwiese anlegen & pflegen** | streuobstwiese anlegen (260) | streuobstwiese (8.100), streuobstwiese förderung (390) / bayern (170), streuobstwiese kaufen (320) → „gekauft – was nun?“, streuobstwiese mähen, plan, abstände, genehmigung, apfelsorten |
 | 11 | **Erosionsschutz durch Begrünung** | erosionsschutz (320) | erosionsschutzmatte(n) (~800), mit saatgut, kokos, erosionsschutz böschung/hang, hangbegrünung, begrünungsmatten, trockenmauern als erosionsschutz |
-| 12 | **Wildhecke pflanzen** | wildhecke pflanzen (140) | hecke naturnah (110), naturnahe hecke pflanzplan (90), wildhecke pflanzen kaufen |
+| 12 | **Totholzhecke & Wildhecke anlegen** | totholz hecke (2.400, SD 18) / totholzhecke anlegen (720) | totholz (1.900), totholzhaufen (anlegen), totholz im garten (ideen), totholzzaun, totholzhecke nachteile/genehmigung/ratten (FAQ), wildhecke pflanzen (140), hecke naturnah, naturnahe hecke pflanzplan |
 | 13 | *(nach Entscheidung)* **Naturgarten anlegen** / **Pflegeleichter Garten – naturnah statt Schotter** | naturgarten anlegen (880) / pflegeleicht garten (880) | naturgarten ideen, beispiele, pflanzplan, planen; pflegeleichter garten senioren, pflegeleicht vorgarten gestalten (1.900, SD 17), kiesgarten naturnah, klimafit |
 
 ### Phase 3 – Blogartikel (Reichweite, Information → Beratung)
@@ -493,3 +558,19 @@ und „firma in der nähe“ zeigen Auftragsabsicht. **„obstbaumschnitt kurs�
 - **Interne Verlinkung** zwischen verwandten Seiten (z. B. Wildblumenwiese ↔ Pflege & Schnitt ↔ Artenvielfalt).
 - **Messen:** Search-Console-Vergleich ca. 3 Monate nach Umsetzung jeder Phase; Ausgangswerte siehe Memory (GSC 28.07.–28.10.2026).
 - Keywords nur verfolgen, wenn sie zum Fokus passen (**erst Fokus, dann Lücke**).
+- **Permakultur bleibt Säule:** Kundensprache-Seiten ergänzen die Permakultur-Begriffe, sie ersetzen sie nicht.
+
+### Top 10 nach Potenzial (Volumen × niedrige SD × Fokus)
+
+| Rang | Keyword | Volumen | SD | Ziel |
+|---|---|---|---|---|
+| 1 | wildblumenwiese | 14.800 | 13 | Neue Seite Wildblumenwiese |
+| 2 | permakultur | 5.400 | 15 | Startseite (besteht) |
+| 3 | renaturierung | 3.600 | 21 | Blogartikel |
+| 4 | totholz hecke | 2.400 | 18 | Neue Seite Totholzhecke |
+| 5 | obstbaumschnitt | 2.400 | 24 | Pflege & Schnitt (besteht) |
+| 6 | permakultur im garten | 1.900 | 25 | Permakultur-Planung (besteht) |
+| 7 | gartenteich anlegen | 1.900 | 32 | Neue Seite Gartenteich & Feuchtbiotop |
+| 8 | feuchtbiotop | 1.600 | – | Neue Seite Gartenteich & Feuchtbiotop |
+| 9 | waldgarten | 1.300 | 14 | Blog Waldgarten (besteht) |
+| 10 | naturnaher garten | 1.300 | 38 | Blog Naturnaher Garten (besteht) |
