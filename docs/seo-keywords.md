@@ -70,19 +70,38 @@ die Konkurrenz schwach ist (z. B. „Hang befestigen“ → Stützmauer-Suchende
 
 ## 2. Boden
 
-*Humusaufbau noch nicht recherchiert.* Geplante Suche: `humusaufbau, bodenverbesserung, magerwiese anlegen`
+| Keyword | Volumen | CPC | PD | SD | Absicht | Verwendung | Status |
+|---|---|---|---|---|---|---|---|
+| bodenverbesserung | 320 | 0,65 $ | 100 | 25 | I/K | Blogartikel Humusaufbau optimieren (Neben-Keyword, H2) | offen |
+| **humusaufbau** | 140 | **2,40 $** | 3 | 26 | I/K | Blogartikel Humusaufbau (Haupt-Keyword, rankt bereits Pos. ~21) | offen |
+| bodenverbesserung pflanzen | 170 | 0,45 $ | 97 | 14 | I | Blog Humusaufbau (Abschnitt Gründüngung/Pflanzen) | offen |
+| bodenverbesserung kalk | 170 | 0,26 $ | 83 | 9 | I/Kauf | eher nicht (Kalkung), ggf. kurz erwähnen | – |
+| bodenverbesserung lehmboden | 70 | 0,47 $ | 97 | 18 | I | Blog Humusaufbau (Abschnitt Bodenarten) | offen |
+| bodenverbesserung rasen | 70 | 0,13 $ | 81 | 10 | I | eher nicht | – |
+| bodenqualität verbessern | 50 | 0 | 43 | 31 | I | Blog Humusaufbau (Text) | offen |
+| humusaufbau landwirtschaft | 30 | 1,36 $ | 11 | 31 | I | Text (Landwirte nicht Zielgruppe) | – |
+| torf zur bodenverbesserung | 70 | 0 | 69 | 14 | I | Abschnitt „Warum kein Torf“ | offen |
+
+Kein Volumen (0): humusaufbau rasen, wiese, kompost, wald, mulchen, gründüngung humusaufbau, pflanzenkohle,
+boden verbessern ohne umgraben, bodenverbesserung bayern.
+Nicht passend: qualifizierte bodenverbesserung (Bauwesen), zeolith/lavagranulat (Produkte).
+
+Bekannt aus Search Console (28.07.–28.10.2026, Klicks / Impressionen / Position):
+humusaufbau 1 / 83 / 21,1 · humus aufbauen 0 / 49 / 35,4 · humusbildung 0 / 33 / 50,4
 
 **„Bodenaufbau“ ist als SEO-Begriff unbrauchbar:** 1.300 Suchen/Monat, aber fast ausschließlich Bauwesen
-(Estrich, Fußbodenheizung, Holzbalkendecke). Für das Bodenthema stattdessen **„Humusaufbau“** verwenden.
+(Estrich, Fußbodenheizung, Holzbalkendecke). Für das Bodenthema **„Humusaufbau“ + „Bodenverbesserung“** verwenden.
 
 | Keyword | Volumen | CPC | PD | Absicht | Verwendung | Status |
 |---|---|---|---|---|---|---|
 | bodenaufbau für rasen | 170 | 0,35 $ | 36 | I | ggf. Blog (Nebenaspekt) | offen |
 | bodenaufbau garten | 30 | 0 | 1 | I | Blog Humusaufbau (Text) | offen |
-| bodenaufbau hochbeet | 20 | 0,18 $ | 44 | I | eher nicht (Selbstversorgung nicht im Fokus) | – |
 
-Bekannt aus Search Console (28.07.–28.10.2026, Klicks / Impressionen / Position):
-humusaufbau 1 / 83 / 21,1 · humus aufbauen 0 / 49 / 35,4 · humusbildung 0 / 33 / 50,4
+**Erkenntnis Boden:** Kleines, aber passendes Volumen mit niedriger SD. **Quick Win:** Der bestehende Blogartikel
+Humusaufbau rankt schon auf Pos. ~21 → mit „bodenverbesserung“, „bodenverbesserung pflanzen“, „lehmboden“,
+„bodenqualität verbessern“ ergänzen, um auf Seite 1 zu kommen. Hoher CPC bei „humusaufbau“ (2,40 $) = kommerzielles Interesse.
+
+*Noch offen:* `magerwiese anlegen`
 
 ## 3. Renaturierung & Begrünung
 
@@ -212,7 +231,9 @@ Klimaanpassung = Kommunen-Thema (Konzept, Manager) → für Kommunen-Konzeptpapi
 Nicht passend: gartenteich (5.400) / gartenteiche (6.600) allgemein, Wanne, Pumpe, Filter, Fische, Koi, Deko –
 überwiegend Produktkauf und Technik.
 
-*Noch offen:* `naturteich, trockenbiotop`
+| trockenbiotop | 70 | 0 | 1 | 15 | K | Seite Biotope (Gegenstück zu Feuchtbiotop) oder Naturgarten | offen |
+
+*Noch offen:* `naturteich`
 
 ## 6. Naturgarten & pflegeleicht (Kundensprache!)
 
@@ -272,6 +293,7 @@ Wird nach Abschluss aller Ubersuggest-Suchen priorisiert. Vorläufiger Stand:
 0. **Entscheidung offen:** Leistungsseite **„Naturgarten anlegen“** (880, CPC 2,04 $; stärkster kommerzieller Begriff)
    und Blog/Seite **„Pflegeleichter Garten – naturnah statt Schotter“** (~1.900 inkl. Senioren). Passt zur Zielgruppe
    „wenig Aufwand, viel Wirkung“, aber Gartenmaßstab statt größere Flächen → mit Vincent klären.
+0b. **Quick Win:** Blogartikel **Humusaufbau** um „bodenverbesserung“ (320) und Varianten ergänzen (rankt schon Pos. ~21).
 1. **Leistungsseite „Naturnaher Gartenteich & Feuchtbiotop anlegen“** – Haupt-Keywords „feuchtbiotop im garten“,
    „gartenteich anlegen“, „gartenteich naturnah“; Nebenkeywords siehe Tabellen Wasser und Gartenteich.
 2. **Blogartikel** „Warum trockenheitsresistente Pflanzen allein nicht reichen – und wie die Fläche selbst Wasser hält“
@@ -284,7 +306,7 @@ Wird nach Abschluss aller Ubersuggest-Suchen priorisiert. Vorläufiger Stand:
 6. **Blog/Seite „Wildhecke pflanzen“** (140 Suchen/Monat, kommerziell; Hecke als Lebensraum, Wasser- und Erosionsschutz).
 7. **Blogartikel „Artenvielfalt im Garten fördern“** (bündelt Garten-Varianten zu Biodiversität/Artenvielfalt, SD niedrig).
 8. Prüfen: Blogartikel oder Seite **Moorrenaturierung** (regional, Oberland).
-9. Weitere Punkte nach Recherche Humusaufbau, Naturteich und Trockenbiotop.
+9. Weitere Punkte nach Recherche Magerwiese und Naturteich.
 
 Parallel offen (aus Ubersuggest-Seitenaudit, 26.11.2026): 6 Seiten mit zu langem Title, 3 Seiten mit
 niedriger Wortanzahl, 2 Seiten nicht in den Suchergebnissen.
