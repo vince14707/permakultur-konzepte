@@ -70,14 +70,49 @@ die Konkurrenz schwach ist (z. B. „Hang befestigen“ → Stützmauer-Suchende
 
 ## 2. Boden
 
-*Noch nicht recherchiert.* Geplante Suche: `humusaufbau, bodenverbesserung, magerwiese anlegen`
+*Humusaufbau noch nicht recherchiert.* Geplante Suche: `humusaufbau, bodenverbesserung, magerwiese anlegen`
+
+**„Bodenaufbau“ ist als SEO-Begriff unbrauchbar:** 1.300 Suchen/Monat, aber fast ausschließlich Bauwesen
+(Estrich, Fußbodenheizung, Holzbalkendecke). Für das Bodenthema stattdessen **„Humusaufbau“** verwenden.
+
+| Keyword | Volumen | CPC | PD | Absicht | Verwendung | Status |
+|---|---|---|---|---|---|---|
+| bodenaufbau für rasen | 170 | 0,35 $ | 36 | I | ggf. Blog (Nebenaspekt) | offen |
+| bodenaufbau garten | 30 | 0 | 1 | I | Blog Humusaufbau (Text) | offen |
+| bodenaufbau hochbeet | 20 | 0,18 $ | 44 | I | eher nicht (Selbstversorgung nicht im Fokus) | – |
 
 Bekannt aus Search Console (28.07.–28.10.2026, Klicks / Impressionen / Position):
 humusaufbau 1 / 83 / 21,1 · humus aufbauen 0 / 49 / 35,4 · humusbildung 0 / 33 / 50,4
 
 ## 3. Renaturierung & Begrünung
 
-*Noch nicht recherchiert.* Geplante Suche: `renaturierung, wiederbegrünung, erosionsschutz`
+| Keyword | Volumen | CPC | PD | Absicht | Verwendung | Status |
+|---|---|---|---|---|---|---|
+| renaturierung | 4.400 | 3,70 $ | 1 | I (v. a. Flüsse/Behörden) | Blogartikel (Haupt-Keyword) | offen |
+| renaturierung bedeutung | 480 | 0 | 1 | I | Blogartikel (H1/Intro) | offen |
+| was bedeutet renaturierung | 170 | 0 | 1 | I | Blogartikel | offen |
+| was ist renaturierung | 140 | 0 | 1 | I | Blogartikel | offen |
+| renaturierung definition | 90 | 0 | 1 | I | Blogartikel | offen |
+| renaturierung vorher nachher | 70 | 0 | 1 | I | Blogartikel (Bilder) | offen |
+| renaturierung beispiele | 70 | 0 | 1 | I | Blogartikel | offen |
+| **moor renaturierung** | 170 | 1,53 $ | 24 | K | Blog/Seite Moorrenaturierung (regional) | offen |
+| renaturierung moore | 110 | 1,48 $ | 19 | K | dto. | offen |
+| moor renaturierung projekte | 30 | 1,92 $ | 36 | K | dto. | offen |
+| renaturierung vorteile | 10 | 0 | 1 | I | Blogartikel | offen |
+| wüstenbegrünung | 30 | 0 | 1 | I | später: Blogartikel Jordanien/Geoff Lawton | offen |
+
+Kein Volumen (0): renaturierung grundstück, renaturierung garten, renaturierung wiese, renaturierung einer wiese,
+renaturierung flächen, planung renaturierung, renaturierung firma, was kostet eine renaturierung, renaturierung boden.
+
+**Erkenntnis Renaturierung:** Großes Interesse, aber informativ und öffentlich (Fließgewässer, Tagebau, EU-Gesetz).
+Privatleute suchen nicht „Renaturierung“ für die eigene Fläche → **Blogthema, keine Leistungsseite.**
+Moorrenaturierung = regionale Nische mit CPC > 0, meist öffentliche Projekte (eher Umsetzung als Auftragnehmer).
+
+**Achtung Datenqualität:** Eine zweite Abfrage (renaturierung, wüstenbegrünung, wiederbegrünung) lieferte für
+„renaturierung“ 0 → vermutlich falsche Einstellung (Sprache/Standort). **„wiederbegrünung“ mit Deutsch/Deutschland neu abfragen.**
+Noch offen: `erosionsschutz`
+
+Bekannt aus Search Console: renaturierung hang 0 / 33 / 44,9 · hydrosaat hang 0 / 28 / 35,5
 
 Bekannt aus Search Console: renaturierung hang 0 / 33 / 44,9 · hydrosaat hang 0 / 28 / 35,5
 
@@ -98,8 +133,11 @@ Wird nach Abschluss aller Ubersuggest-Suchen priorisiert. Vorläufiger Stand:
 1. **Leistungsseite „Feuchtbiotop anlegen“** – Haupt-Keyword „feuchtbiotop im garten“, Nebenkeywords siehe Tabelle Wasser.
 2. **Blogartikel** „Warum trockenheitsresistente Pflanzen allein nicht reichen – und wie die Fläche selbst Wasser hält“
    (fängt Suchende zu trockenheitsresistenten Pflanzen ab, verlinkt auf Beratung/Planung).
-3. Bestehenden Blogartikel **Wasserrückhaltung** um „wasser speichern garten“, „wasserrückhalt“ ergänzen.
-4. Weitere Punkte nach Recherche Boden, Renaturierung, Artenvielfalt, Wasser-Elemente.
+3. **Blogartikel** „Renaturierung: Was ist das – und was kannst du auf deiner eigenen Fläche tun?“
+   (fängt ~900 Suchen/Monat zu Bedeutung/Definition ab, Brücke zu Privatflächen; Bilder vorher/nachher).
+4. Bestehenden Blogartikel **Wasserrückhaltung** um „wasser speichern garten“, „wasserrückhalt“ ergänzen.
+5. Prüfen: Blogartikel oder Seite **Moorrenaturierung** (regional, Oberland).
+6. Weitere Punkte nach Recherche Humusaufbau, Erosionsschutz, Artenvielfalt, Wasser-Elemente.
 
 Parallel offen (aus Ubersuggest-Seitenaudit, 26.11.2026): 6 Seiten mit zu langem Title, 3 Seiten mit
 niedriger Wortanzahl, 2 Seiten nicht in den Suchergebnissen.
