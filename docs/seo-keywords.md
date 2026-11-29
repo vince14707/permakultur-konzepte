@@ -348,33 +348,148 @@ Nicht passend: Succession (Serie), apostolische Sukzession, Universalsukzession 
 **Erkenntnis:** Sukzession ist rein informativ, aber Kern der extensiven Gestaltung („Natur arbeiten lassen“) → später Blogthema
 für Fachtiefe und Glaubwürdigkeit, keine Leistungsseite.
 
+## 11. Streuobstwiese & Agroforst
+
+| Keyword | Volumen | CPC | PD | SD | Absicht | Verwendung | Status |
+|---|---|---|---|---|---|---|---|
+| **streuobstwiese** | **8.100** | 3,40 $ | 2 | 40 | I/K | Seite „Streuobstwiese anlegen & pflegen“ (Neben-Keyword) | offen |
+| streuobstwiesen | 9.900 | 9,15 $ | 1 | 41 | I/K | dto. | offen |
+| **streuobstwiese anlegen** | 260 | 1,76 $ | 8 | 30 | **K** | dto. (Haupt-Keyword) | offen |
+| **streuobstwiese förderung** | 390 | **4,39 $** | 1 | 36 | **K** | dto. (Abschnitt Förderung) | offen |
+| streuobstwiese förderung bayern | 170 | 1,44 $ | 11 | 33 | K | dto. (Bayern-Bezug) | offen |
+| streuobstwiese anlegen förderung | 50 | 0 | 1 | 36 | K | dto. | offen |
+| **streuobstwiese kaufen** | 320 | 0,04 $ | 1 | **13** | K | Zielgruppe Käufer → Abschnitt „Streuobstwiese gekauft – was nun?“ | offen |
+| streuobstwiese kaufen bayern | 40 | 0 | 2 | 14 | K | dto. | offen |
+| streuobstwiese pachten | 50 | 0,02 $ | 2 | 12 | K | dto. | offen |
+| streuobstwiese mähen | 50 | 0 | 12 | 12 | K | dto. / Pflege-Seite | offen |
+| streuobstwiese plan | 50 | 0 | 1 | 12 | K | dto. (Planung) | offen |
+| streuobstwiese abstände / abstand bäume | 30 / 20 | 0 | – | 14–19 | I | dto. | offen |
+| streuobstwiese anlegen genehmigung | 30 | 0 | 1 | 14 | I | dto. (FAQ) | offen |
+| streuobstwiese apfelsorten | 30 | 3,99 $ | 35 | 29 | I | dto. | offen |
+| streuobstwiese nabu | 210 | 0 | 2 | 8 | I | Text | offen |
+| **agroforst** | 1.600 | **6,86 $** | 7 | 41 | I/K | Blogartikel Agroforst (Haupt-Keyword) | offen |
+| agroforstwirtschaft | 1.900 | 10,12 $ | 5 | 37 | I | dto. | offen |
+| agroforstsysteme / agroforstsystem | 590 / 260 | 7,22 / 3,96 $ | 4–8 | 31–37 | I/K | dto. | offen |
+| agroforst förderung | 90 | 5,63 $ | 13 | 33 | K | dto. (Förderung) | offen |
+| agroforst förderung bayern | 30 | 0 | 9 | 16 | K | dto. | offen |
+| dynamischer agroforst | 40 | 9,88 $ | 36 | 29 | K | dto. | offen |
+
+Nicht passend: Streuobstwiesen-Ortsnamen, „in der nähe“ (Ausflüge), Schnaps, Agro-Forst-Firmennamen, Agroforst Regenwald/Tropen.
+
+**Erkenntnis:** Streuobstwiese ist groß, kommerziell (CPC bis 9 $) und in Bayern gefördert. **„Streuobstwiese kaufen“ (320, SD 13)**
+zeigt eine eigene Zielgruppe: Leute, die eine Wiese kaufen und dann Planung, Pflanzung, Schnitt und Mahd brauchen.
+Agroforst: sehr hoher CPC (Landwirte/Förderung) → Blogartikel, Zielgruppe Hofbesitzer/Quereinsteiger.
+
+## 12. Waldgarten
+
+| Keyword | Volumen | CPC | PD | SD | Absicht | Verwendung | Status |
+|---|---|---|---|---|---|---|---|
+| **waldgarten** | **1.300** | 0,41 $ | 9 | **14** | I/K | **Bestehenden Blogartikel Waldgarten optimieren** (Haupt-Keyword) | offen |
+| waldgarten permakultur | 90 | 1,76 $ | 28 | 13 | K | dto. | offen |
+| waldgarten pflanzen liste | 50 | 0,16 $ | 22 | 12 | I | dto. (Abschnitt + Pflanzenliste-PDF) | offen |
+| waldgarten pflanzen | 50 | 0,37 $ | 97 | 12 | I | dto. | offen |
+| waldgarten ideen | 50 | 0,47 $ | 41 | 16 | I | dto. | offen |
+| waldgarten plan | 50 | 0 | 10 | 12 | K | dto. (Planung) | offen |
+| waldgarten gestalten | 50 | 0 | 80 | 43 | K | dto. | offen |
+| mini waldgarten | 50 | 0 | 17 | 24 | I | dto. (kleine Flächen) | offen |
+| waldgarten pflanzplan | 40 | 0 | 90 | 46 | K | dto. | offen |
+| essbaren waldgarten anlegen | 20 | 0 | 50 | 29 | K | dto. | offen |
+
+Bekannt aus Search Console: waldgarten anlegen 0 / 53 / 52,2 · waldgarten 0 / 28 / 54,9
+Nicht passend: Gasthaus/Restaurant/Therme/Straßen „Waldgarten“, urbane Waldgärten (Ortsnamen).
+
+**Erkenntnis:** „waldgarten“ hat 1.300 Suchen bei SD 14 und Vincent hat schon einen Artikel → **Quick Win**.
+
+## 13. Naturnah & Obstbaumschnitt
+
+| Keyword | Volumen | CPC | PD | SD | Absicht | Verwendung | Status |
+|---|---|---|---|---|---|---|---|
+| **naturnaher garten** | **1.300** | 1,41 $ | 28 | 38 | I/K | **Bestehenden Blogartikel Naturnaher Garten optimieren** | offen |
+| **naturnahe gartenwege** | 880 | 0,51 $ | 31 | **19** | I/K | dto. (eigener Abschnitt) oder eigener Artikel | offen |
+| naturnah | 720 | 1,76 $ | 7 | 24 | I | Text (viel Rätsel/Marken) | – |
+| naturnah garten | 210 | 1,24 $ | 26 | 26 | K | Blog Naturnaher Garten | offen |
+| naturnah gärtnern | 140 | 0,87 $ | 100 | 38 | I | dto. | offen |
+| hecke naturnah | 110 | 0,42 $ | 100 | 49 | K | Seite Wildhecke | offen |
+| naturnahe hecke pflanzplan | 90 | 0,10 $ | 83 | 33 | K | Seite Wildhecke (Pflanzplan) | offen |
+| naturnahen garten anlegen | 70 | 0,56 $ | 80 | 37 | K | Blog Naturnaher Garten / Seite Naturgarten | offen |
+| vorgarten naturnah gestalten | 70 | 1,00 $ | 34 | 14 | K | dto. / Artikel Vorgarten | offen |
+| teich naturnah | 50 | 0 | 7 | 21 | K | Seite Gartenteich & Feuchtbiotop | offen |
+| kiesgarten naturnah | 30 | 0 | 1 | 18 | K | Artikel Pflegeleichter Garten | offen |
+| **obstbaumschnitt** | **2.400** | 1,15 $ | 28 | 24 | I/K | Seite Pflege & Schnitt (Haupt-Keyword Obstbaumschnitt) | offen |
+| obstbaumschnitt wann | 590 | 0,50 $ | 25 | 19 | I | dto. (Abschnitt Zeitpunkt) / Blog | offen |
+| **obstbaumschnitt kurs** | 390 | **2,94 $** | 3 | **16** | **K** | Kursseite: Obstbaumschnitt-Kurs (Winter) | offen |
+| obstbaumschnitt apfel | 320 | 0,42 $ | 17 | 24 | I | Blog | offen |
+| obstbaumschnitt kurs in der nähe | 170 | 0 | 3 | 16 | K | Kursseite (Region) | offen |
+| **obstbaumschnitt in der nähe** | 140 | **2,58 $** | 59 | **7** | **K** | Seite Pflege & Schnitt (lokal: Weilheim, Oberland) | offen |
+| obstbaumschnitt kosten | 90 | 1,16 $ | 42 | 31 | K | dto. (Preise) | offen |
+| obstbaumschnitt firma in der nähe | 70 | 1,23 $ | 49 | 14 | K | dto. | offen |
+| obstbaumschnitt im sommer / herbst | je 70 | 0,81 / 0 | – | 17–22 | I | Blog / Seite | offen |
+| obstbaumschnitt kosten pro baum | 30 | 0,82 $ | 25 | 13 | K | dto. (Preise) | offen |
+| obstbaumschnitt kirsche | 50 | 1,33 $ | 15 | 22 | I | Blog | offen |
+
+Nicht passend: naturnah (Kreuzworträtsel, Hundefutter, Möbel, Camping), Obstbaumschnitt-Städte außerhalb der Region.
+
+**Erkenntnis:** Obstbaumschnitt ist die **stärkste lokale Dienstleistung**: „obstbaumschnitt in der nähe“ (CPC 2,58 $, SD 7)
+und „firma in der nähe“ zeigen Auftragsabsicht. **„obstbaumschnitt kurs“ (390, CPC 2,94 $, SD 16)** passt zu Vincents Kursangebot.
+„naturnaher garten“ (1.300) und „naturnahe gartenwege“ (880) stärken den bestehenden Blogartikel.
+
 ---
 
-## Umsetzungsplan (Reihenfolge nach Abschluss der Recherche)
+## Umsetzungsplan (Stand 29.11.2026, nach Abschluss der Recherche)
 
-Wird nach Abschluss aller Ubersuggest-Suchen priorisiert. Vorläufiger Stand:
+### Offene Entscheidung (Vincent)
 
-0. **Entscheidung offen:** Leistungsseite **„Naturgarten anlegen“** (880, CPC 2,04 $; stärkster kommerzieller Begriff)
-   und Blog/Seite **„Pflegeleichter Garten – naturnah statt Schotter“** (~1.900 inkl. Senioren). Passt zur Zielgruppe
-   „wenig Aufwand, viel Wirkung“, aber Gartenmaßstab statt größere Flächen → mit Vincent klären.
-0a. **Seite/Blog „Wildblumenwiese anlegen & pflegen“** – größtes Volumen im Fokus (wildblumenwiese 14.800, SD 13;
-   blumenwiese anlegen 2.400; wildblumenwiese anlegen 1.600; magerwiese anlegen 110, CPC 2,29 $). Schwerpunkt: fetter Boden,
-   Ausmagerung, richtige Mahd → Brücke zur Leistung Mähen/Pflege.
-0b. **Quick Win:** Blogartikel **Humusaufbau** um „bodenverbesserung“ (320) und Varianten ergänzen (rankt schon Pos. ~21).
-1. **Leistungsseite „Naturnaher Gartenteich & Feuchtbiotop anlegen“** – Haupt-Keywords „feuchtbiotop im garten“,
-   „gartenteich anlegen“, „gartenteich naturnah“, „biotop garten“, „biotop anlegen“; Nebenkeywords siehe Tabellen Wasser und Gartenteich.
-2. **Blogartikel** „Warum trockenheitsresistente Pflanzen allein nicht reichen – und wie die Fläche selbst Wasser hält“
-   (fängt Suchende zu trockenheitsresistenten Pflanzen ab, verlinkt auf Beratung/Planung).
-3. **Blogartikel** „Renaturierung: Was ist das – und was kannst du auf deiner eigenen Fläche tun?“
-   (fängt ~900 Suchen/Monat zu Bedeutung/Definition ab, Brücke zu Privatflächen; Bilder vorher/nachher).
-4. Bestehenden Blogartikel **Wasserrückhaltung** um „wasser speichern garten“, „wasserrückhalt“ ergänzen.
-5. **Seite/Blogartikel „Erosionsschutz durch Begrünung“** (Matte + Pflanzung; fängt ~800 Suchen/Monat zu
-   Erosionsschutzmatten ab; Haupt-Keyword „erosionsschutz“).
-6. **Blog/Seite „Wildhecke pflanzen“** (140 Suchen/Monat, kommerziell; Hecke als Lebensraum, Wasser- und Erosionsschutz).
-7. **Blogartikel „Artenvielfalt im Garten fördern“** (bündelt Garten-Varianten zu Biodiversität/Artenvielfalt, SD niedrig).
-8. Prüfen: Blogartikel oder Seite **Moorrenaturierung** (regional, Oberland).
-9. Später: Blogartikel **Sukzession** („Natur arbeiten lassen“, 2.400 + 320 Sukzessionsfläche).
-10. Noch offen zu recherchieren: naturteich, streuobstwiese anlegen, benjeshecke, waldgarten anlegen, permakultur garten, permakultur planung.
+- **Naturgarten & pflegeleichter Garten als eigene Leistung?** Stärkste kommerzielle Garten-Begriffe
+  („naturgarten anlegen“ 880, CPC 2,04 $; „pflegeleicht garten“ 880; „pflegeleichter garten senioren“ 1.000),
+  aber Gartenmaßstab statt größere Flächen. Option: Einstieg für Privatkunden → Weg zu größeren Projekten.
 
-Parallel offen (aus Ubersuggest-Seitenaudit, 26.11.2026): 6 Seiten mit zu langem Title, 3 Seiten mit
-niedriger Wortanzahl, 2 Seiten nicht in den Suchergebnissen.
+### Phase 1 – Quick Wins: bestehende Seiten optimieren
+
+| # | Seite | Haupt-Keyword | Neben-Keywords | Warum |
+|---|---|---|---|---|
+| 1 | Blog **Humusaufbau** | humusaufbau (140, CPC 2,40 $) | bodenverbesserung (320), bodenverbesserung pflanzen (170), bodenverbesserung lehmboden (70), bodenqualität verbessern (50), torf zur bodenverbesserung (70) | Rankt schon Pos. ~21 |
+| 2 | Blog **Waldgarten** | waldgarten (1.300, SD 14) | waldgarten permakultur, waldgarten pflanzen (liste), waldgarten plan, waldgarten ideen, mini waldgarten, essbaren waldgarten anlegen | Viel Volumen, niedrige SD, Artikel existiert (Pos. ~52) |
+| 3 | Blog **Naturnaher Garten** | naturnaher garten (1.300) | naturnahe gartenwege (880, SD 19), naturnah garten, naturnah gärtnern, naturnahen garten anlegen, vorgarten naturnah gestalten, biodiversität garten | Artikel existiert |
+| 4 | Blog **Wasserrückhaltung** | wasser speichern garten (30, CPC 0,84 $) | wasserrückhaltung, wasserrückhalt, wasser speichern | Kleines Volumen, aber passend |
+| 5 | Leistungsseite **Pflege & Schnitt** | obstbaumschnitt (2.400) | obstbaumschnitt in der nähe (140, SD 7), obstbaumschnitt firma in der nähe, obstbaumschnitt kosten (pro baum), wildblumenwiese mähen, streuobstwiese mähen, biotop pflege + Region Weilheim/Oberland | Stärkste lokale Auftragsabsicht |
+| 6 | **Technisches SEO** | – | 6 zu lange Titles kürzen, 3 Seiten mit wenig Text ergänzen, 2 nicht indexierte Seiten prüfen (Ubersuggest-Audit 26.11.2026) | Grundlage |
+| 7 | **Startseite** | Title/H1 problem- statt methodenorientiert | z. B. Boden, Wasser, Artenvielfalt, naturnah, pflegeleicht; „Permakultur“ als Methode im Text | Bisher wird die Methode verkauft |
+
+### Phase 2 – Neue Leistungs-/Themenseiten
+
+| # | Seite | Haupt-Keyword | Neben-Keywords |
+|---|---|---|---|
+| 8 | **Wildblumenwiese anlegen & pflegen** | wildblumenwiese (14.800, SD 13) / wildblumenwiese anlegen (1.600) | blumenwiese anlegen (2.400), blumenwiese mehrjährig, blumenwiese anlegen auf rasen, blumenwiese wann mähen, magerwiese anlegen (CPC 2,29 $), wildblumenwiese pflegen/mähen, blumenwiese statt rasen, bienenweide |
+| 9 | **Naturnaher Gartenteich & Feuchtbiotop** | feuchtbiotop im garten (480) / gartenteich anlegen (1.900) | feuchtbiotop (1.600), feuchtbiotop anlegen, gartenteich naturnah, gartenteich anlegen kosten, biotop garten (210, SD 12), biotop teich, biotop anlegen, trockenbiotop, teich naturnah |
+| 10 | **Streuobstwiese anlegen & pflegen** | streuobstwiese anlegen (260) | streuobstwiese (8.100), streuobstwiese förderung (390) / bayern (170), streuobstwiese kaufen (320) → „gekauft – was nun?“, streuobstwiese mähen, plan, abstände, genehmigung, apfelsorten |
+| 11 | **Erosionsschutz durch Begrünung** | erosionsschutz (320) | erosionsschutzmatte(n) (~800), mit saatgut, kokos, erosionsschutz böschung/hang, hangbegrünung, begrünungsmatten, trockenmauern als erosionsschutz |
+| 12 | **Wildhecke pflanzen** | wildhecke pflanzen (140) | hecke naturnah (110), naturnahe hecke pflanzplan (90), wildhecke pflanzen kaufen |
+| 13 | *(nach Entscheidung)* **Naturgarten anlegen** / **Pflegeleichter Garten – naturnah statt Schotter** | naturgarten anlegen (880) / pflegeleicht garten (880) | naturgarten ideen, beispiele, pflanzplan, planen; pflegeleichter garten senioren, pflegeleicht vorgarten gestalten (1.900, SD 17), kiesgarten naturnah, klimafit |
+
+### Phase 3 – Blogartikel (Reichweite, Information → Beratung)
+
+| # | Artikel | Haupt-Keyword | Neben-Keywords |
+|---|---|---|---|
+| 14 | Renaturierung: Was ist das – und was kannst du auf deiner eigenen Fläche tun? | renaturierung (3.600, SD 21) | bedeutung, maßnahmen, definition, beispiele, vorher nachher, einfach erklärt |
+| 15 | Warum trockenheitsresistente Pflanzen allein nicht reichen | trockenheitsresistente pflanzen (590) | trockenheitsresistente stauden/bäume/sträucher, trockenheit boden, wasser speichern garten |
+| 16 | Artenvielfalt im Garten fördern | artenvielfalt im garten fördern / biodiversität garten | biodiversität im garten, wildbienen garten, wildbienen sandarium, naturschutz im garten, bienenweide |
+| 17 | Agroforst: Bäume auf Acker und Weide (inkl. Förderung) | agroforst (1.600, CPC 6,86 $) | agroforstwirtschaft, agroforstsysteme, agroforst förderung (bayern), dynamischer agroforst |
+| 18 | Sukzession – die Natur arbeiten lassen | sukzession (2.400) | sukzessionsfläche, sukzession wald, wildnis in deutschland |
+| 19 | Moorrenaturierung im Oberland | moor renaturierung (170) | renaturierung moore, moor renaturierung projekte |
+| 20 | Wüstenbegrünung (Erfahrung Jordanien/Geoff Lawton) | wüstenbegrünung | begrünung sahara, wüstenbegrünung china |
+
+### Weitere Chancen aus der Recherche (kein SEO-Seitenbau)
+
+- **Obstbaumschnitt-Kurs** im Winter anbieten (obstbaumschnitt kurs 390, CPC 2,94 $, SD 16; kurs in der nähe 170) → Kursseite.
+- **Streuobstwiesen-Käufer** gezielt ansprechen (Makler, Landkreis-Streuobstberatung, Obst- und Gartenbauvereine).
+- **Kommunen:** „Klimaanpassungskonzept“ (210) als Aufhänger für das Kommunen-Konzeptpapier.
+- **Solarpark-Betreiber:** Biodiversitätsmaßnahmen als B2B-Idee prüfen.
+
+### Regeln für die Umsetzung
+
+- Pro Seite **ein Haupt-Keyword** in Title, H1, URL und erstem Absatz; Neben-Keywords in H2 und Text.
+- **Kundensprache zuerst** (Garten, Wiese, Teich, Hecke, pflegeleicht), Fachbegriffe/Permakultur in der Vertiefung.
+- **Region** (Weilheim, Oberland, Oberbayern, Allgäu) nur bei lokalen Leistungen (Obstbaumschnitt, Pflege, Umsetzung).
+- **Interne Verlinkung** zwischen verwandten Seiten (z. B. Wildblumenwiese ↔ Pflege & Schnitt ↔ Artenvielfalt).
+- **Messen:** Search-Console-Vergleich ca. 3 Monate nach Umsetzung jeder Phase; Ausgangswerte siehe Memory (GSC 28.07.–28.10.2026).
+- Keywords nur verfolgen, wenn sie zum Fokus passen (**erst Fokus, dann Lücke**).
