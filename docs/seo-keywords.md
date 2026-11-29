@@ -374,7 +374,17 @@ für Fachtiefe und Glaubwürdigkeit, keine Leistungsseite.
 | agroforst förderung bayern | 30 | 0 | 9 | 16 | K | dto. | offen |
 | dynamischer agroforst | 40 | 9,88 $ | 36 | 29 | K | dto. | offen |
 
-Nicht passend: Streuobstwiesen-Ortsnamen, „in der nähe“ (Ausflüge), Schnaps, Agro-Forst-Firmennamen, Agroforst Regenwald/Tropen.
+| **trüffelplantage** | 170 | 0 | 1 | **8** | I/K | Blogartikel „Trüffelplantage anlegen“ oder Abschnitt im Agroforst-Artikel | offen |
+| trüffelplantage in der nähe | 20 | 0 | 1 | 5 | K | dto. (Region) | offen |
+| trüffelplantage bayern | 10 | 0 | 1 | 18 | K | dto. | offen |
+| **wertholz** | 110 | 0,64 $ | 6 | **13** | I/K | Agroforst-Artikel (Abschnitt Wertholz) | offen |
+| wertholz preise | 20 | 0 | 1 | 18 | I | dto. | offen |
+| wertholz allgäu | 10 | 0 | 26 | 26 | K | dto. (Region) | offen |
+| agroforstwirtschaft vorteile und nachteile | 30 | 0 | 5 | 7 | I | Agroforst-Artikel (Abschnitt) | offen |
+
+Kein Volumen (0): trüffelplantage anlegen voraussetzungen, trüffelplantage kosten, wertholz pflanzen, wertholz baumarten, agroforst wertholz, agroforst planung.
+Nicht passend: Streuobstwiesen-Ortsnamen, „in der nähe“ (Ausflüge), Schnaps, Agro-Forst-Firmennamen, Agroforst Regenwald/Tropen,
+Wertholzsubmission/-versteigerung (Forstauktionen), U-/Lambda-Wert Holz (Bauphysik), Werth Holz (Firma).
 
 **Erkenntnis:** Streuobstwiese ist groß, kommerziell (CPC bis 9 $) und in Bayern gefördert. **„Streuobstwiese kaufen“ (320, SD 13)**
 zeigt eine eigene Zielgruppe: Leute, die eine Wiese kaufen und dann Planung, Pflanzung, Schnitt und Mahd brauchen.
@@ -538,7 +548,8 @@ Lebensraum, extensiv, „Material bleibt im System“ (Schnittgut aus Pflege & O
 | 14 | Renaturierung: Was ist das – und was kannst du auf deiner eigenen Fläche tun? | renaturierung (3.600, SD 21) | bedeutung, maßnahmen, definition, beispiele, vorher nachher, einfach erklärt |
 | 15 | Warum trockenheitsresistente Pflanzen allein nicht reichen | trockenheitsresistente pflanzen (590) | trockenheitsresistente stauden/bäume/sträucher, trockenheit boden, wasser speichern garten |
 | 16 | Artenvielfalt im Garten fördern | artenvielfalt im garten fördern / biodiversität garten | biodiversität im garten, wildbienen garten, wildbienen sandarium, naturschutz im garten, bienenweide |
-| 17 | Agroforst: Bäume auf Acker und Weide (inkl. Förderung) | agroforst (1.600, CPC 6,86 $) | agroforstwirtschaft, agroforstsysteme, agroforst förderung (bayern), dynamischer agroforst |
+| 17 | Agroforst: Bäume auf Acker und Weide (inkl. Förderung, Wertholz) | agroforst (1.600, CPC 6,86 $) | agroforstwirtschaft, agroforstsysteme, agroforst förderung (bayern), dynamischer agroforst, wertholz (110, SD 13), wertholz preise, agroforstwirtschaft vorteile und nachteile |
+| 17b | Trüffelplantage anlegen | trüffelplantage (170, SD 8) | trüffelplantage bayern, trüffelplantage in der nähe; Verlinkung zu Agroforst |
 | 18 | Sukzession – die Natur arbeiten lassen | sukzession (2.400) | sukzessionsfläche, sukzession wald, wildnis in deutschland |
 | 19 | Moorrenaturierung im Oberland | moor renaturierung (170) | renaturierung moore, moor renaturierung projekte |
 | 20 | Wüstenbegrünung (Erfahrung Jordanien/Geoff Lawton) | wüstenbegrünung | begrünung sahara, wüstenbegrünung china |
