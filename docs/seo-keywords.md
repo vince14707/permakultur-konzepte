@@ -560,6 +560,35 @@ Lebensraum, extensiv, „Material bleibt im System“ (Schnittgut aus Pflege & O
 - Keywords nur verfolgen, wenn sie zum Fokus passen (**erst Fokus, dann Lücke**).
 - **Permakultur bleibt Säule:** Kundensprache-Seiten ergänzen die Permakultur-Begriffe, sie ersetzen sie nicht.
 
+### Untertitel / Claim „für regenerative Flächennutzung“
+
+- Steht im Header (Partials, Blog) und im Rechnungskopf. **Nicht recherchiert**, Suchvolumen vermutlich nahe 0
+  („regenerative flächennutzung/-gestaltung“ ist Fachsprache; Wasser- und Renaturierungs-Fachbegriffe hatten ebenfalls ~0).
+- Header-Text hat für Google wenig Gewicht. → **Als Marken-Claim behalten, nicht als SEO-Begriff behandeln.**
+- SEO-relevant sind Title, H1, Meta-Description und Seiteninhalt (siehe Phase 1).
+- Optional prüfen: `regenerative gartengestaltung`, `regenerative flächengestaltung` in Ubersuggest.
+
+### Reihenfolge nach Wirksamkeit × Einfachheit
+
+| Prio | Maßnahme | Aufwand | Wirkung | Warum jetzt |
+|---|---|---|---|---|
+| 1 | **Google-Unternehmensprofil:** Leistungen ergänzen (Obstbaumschnitt, Wildblumenwiese, Totholzhecke, Gartenteich/Feuchtbiotop, Streuobstwiese, Permakultur-Planung) | 30 Min. | hoch (lokal, schnell) | Wirkt sofort in der lokalen Suche |
+| 2 | **Startseite:** Title, Meta-Description, H1 schärfen (Permakultur + Allgäu/Oberbayern + Nutzen) | 30 Min. | hoch | Rankt schon Pos. ~8 für „permakultur“ |
+| 3 | **Pflege & Schnitt:** Obstbaumschnitt-Abschnitt mit Region, Preisen, „in der nähe“ | 1–2 Std. | hoch (Aufträge) | **Schnittsaison Dez–März = jetzt** |
+| 4 | **Blog Humusaufbau** um Bodenverbesserung ergänzen | 1–2 Std. | mittel–hoch | Pos. ~21 → Seite 1 realistisch |
+| 5 | **Blog Waldgarten** auf „waldgarten“ (1.300, SD 14) optimieren | 1–2 Std. | mittel–hoch | Artikel existiert |
+| 6 | **Technisches SEO:** 6 Titles kürzen, 3 dünne Seiten ergänzen, 2 nicht indexierte prüfen | 1–2 Std. | mittel (Grundlage) | Hilft allen Seiten |
+| 7 | **Blog Naturnaher Garten** (+ naturnahe gartenwege 880) | 1–2 Std. | mittel | Artikel existiert |
+| 8 | **Kursseite:** Obstbaumschnitt-Kurs + Permakultur-Ausbildung | 1–2 Std. | mittel | Kursnachfrage im Winter |
+| 9 | **Neue Seite Wildblumenwiese** | 4–6 Std. | **sehr hoch** | **Spätestens Februar live** – Suchen steigen im Frühjahr, Ranking braucht Wochen |
+| 10 | **Neue Seite Totholzhecke & Wildhecke** | 4–6 Std. | hoch | Winter = Schnittgut-Saison, Hecken-Pflanzzeit |
+| 11 | **Neue Seite Gartenteich & Feuchtbiotop** | 4–6 Std. | hoch | Frühjahr = Teichbau-Saison |
+| 12 | **Lead-Magnet Pflanzenliste** (PDF gegen E-Mail, Formspree) | 2–3 Std. | mittel | PDF existiert schon |
+| 13 | **Neue Seite Streuobstwiese** | 4–6 Std. | mittel–hoch | Pflanzzeit Herbst/Frühjahr |
+| 14 | **Seite Erosionsschutz** | 3–4 Std. | mittel | |
+| 15 | **Blogartikel** (Renaturierung, Trockenheit, Artenvielfalt, Agroforst, Sukzession, Moor, Wüste) | je 3–4 Std. | mittel, langfristig | Reichweite & Vertrauen |
+| 16 | Naturgarten / pflegeleichter Garten | 4–6 Std. | hoch | Erst nach Entscheidung |
+
 ### Top 10 nach Potenzial (Volumen × niedrige SD × Fokus)
 
 | Rang | Keyword | Volumen | SD | Ziel |
