@@ -155,6 +155,27 @@ Nicht passend: elmex erosionsschutz (Zahnpasta, 210 + Varianten).
 die ein Produkt suchen. Chance: Seite, die erklärt, warum die Matte allein nicht reicht und wie Matte + Pflanzung
 dauerhaft schützt (= naturnahe Lösung, passt zum Fokus). Niedrige SEO-Schwierigkeit (10–21).
 
+### Aufforstung
+
+| Keyword | Volumen | CPC | PD | SD | Absicht | Verwendung | Status |
+|---|---|---|---|---|---|---|---|
+| **aufforsten** | 140 | 1,46 $ | 17 | 21 | I/K | Blog/Seite „Fläche aufforsten“ (Haupt-Keyword) | offen |
+| aufforsten deutschland | 90 | 5,01 $ | 35 | 32 | I (oft Spenden) | Text | – |
+| aufforsten förderung | 70 | 1,34 $ | 21 | 38 | K | dto. (Abschnitt Förderung) | offen |
+| wald aufforsten förderung | 50 | 1,14 $ | 26 | 38 | K | dto. | offen |
+| aufforsten kosten | 20 | 0 | 14 | 23 | K | dto. (Kosten) | offen |
+| mischwald aufforsten | 20 | 0 | 1 | 19 | K | dto. (klimaresilienter Mischwald) | offen |
+| grundstück aufforsten / wald selbst aufforsten / richtig aufforsten | je 10 | 0 | 1 | 13–18 | K | dto. | offen |
+| bäume zum aufforsten | 10 | 0 | 14 | 18 | K | dto. (Baumarten) | offen |
+| aufforsten bayern | 10 | 0 | 26 | 26 | K | dto. (Region, Erstaufforstungserlaubnis) | offen |
+
+Kein Volumen (0): wiese/fläche/ackerfläche/landwirtschaftliche fläche aufforsten, wald aufforsten lassen, aufforstungspflicht.
+Nicht passend: regenwald aufforsten, Aufforderung/Aufstellung (Wortähnlichkeit), Spiele (Anno, Manor Lords).
+*Noch offen:* `aufforstung, erstaufforstung, waldumbau` (Nomen meist volumenstärker).
+
+**Erkenntnis:** Kleines, aber konkretes Volumen mit Förder- und Kosteninteresse. Passt als Abschnitt in „Ökosystem-Wiederherstellung“
+oder eigener Blogartikel „Fläche aufforsten: Mischwald, Förderung, Erlaubnis“ (Hinweis: Erstaufforstung braucht in Bayern eine Erlaubnis).
+
 ### Wiederbegrünung / Wüstenbegrünung
 
 | Keyword | Volumen | CPC | PD | SD | Bewertung |
@@ -560,6 +581,7 @@ Lebensraum, extensiv, „Material bleibt im System“ (Schnittgut aus Pflege & O
 | 18 | Sukzession – die Natur arbeiten lassen | sukzession (2.400) | sukzessionsfläche, sukzession wald, wildnis in deutschland |
 | 19 | Moorrenaturierung im Oberland | moor renaturierung (170) | renaturierung moore, moor renaturierung projekte |
 | 20 | Wüstenbegrünung (Erfahrung Jordanien/Geoff Lawton) | wüstenbegrünung | begrünung sahara, wüstenbegrünung china |
+| 21 | Fläche aufforsten: Mischwald, Förderung, Erlaubnis | aufforsten (140) | aufforsten förderung, wald aufforsten förderung, aufforsten kosten, mischwald aufforsten, aufforsten bayern |
 
 ### Weitere Chancen aus der Recherche (kein SEO-Seitenbau)
 
