@@ -472,7 +472,14 @@ und „firma in der nähe“ zeigen Auftragsabsicht. **„obstbaumschnitt kurs�
 | permakultur designer | 30 | 0 | 1 | 19 | K | Über mich | offen |
 | permakultur design kurs | 30 | 1,69 $ | 30 | 23 | K | Kursseite | offen |
 | permakultur ausbildung bayern | 20 | 0 | 13 | 17 | K | Kursseite (Region) | offen |
-| permakultur-planung | 10 | 0 | 4 | 33 | K | Leistungsseite (bestehender Name) | offen |
+| permakultur-planung / permakultur planung | 10 / 20 | 0 | 4 / 37 | 33 / 30 | K | Leistungsseite (bestehender Name) | offen |
+| **permakultur design** | 90 | 0,19 $ | 64 | **9** | K | **Title/Eyebrow behalten** (= GBP-Name), Leistungsseite | offen |
+| permakultur-design | 90 | 0 | 48 | 46 | K | dto. | offen |
+| permakultur beratung / permakulturberatung | je 10 | 0 | 7–14 | 23–34 | K | Leistungsseite Beratung | offen |
+| permakultur kurse | 50 | 0,76 $ | 17 | 29 | K | Kursseite | offen |
+| permakultur design ausbildung / kurs online | je 10 | 0 | – | 5–18 | K | Kursseite | offen |
+| permakultur gestalter / konzept | je 10 | 0 | – | 18–27 | K | Text | – |
+| permakultur konzepte (Markenname) | 0 | – | – | – | – | Markenname wird nicht gesucht → kein SEO-Hebel | – |
 
 Kein Volumen (0): permakultur planungsbüro, permakultur zonierung, permakultur 12 prinzipien.
 Nicht passend: Ortsnamen anderer Regionen, Andernach, Bücher, Jobs, Balkon, Gemüse-Details.
@@ -525,7 +532,7 @@ Lebensraum, extensiv, „Material bleibt im System“ (Schnittgut aus Pflege & O
 | 4 | Blog **Wasserrückhaltung** | wasser speichern garten (30, CPC 0,84 $) | wasserrückhaltung, wasserrückhalt, wasser speichern | Kleines Volumen, aber passend |
 | 5 | Leistungsseite **Pflege & Schnitt** | obstbaumschnitt (2.400) | obstbaumschnitt in der nähe (140, SD 7), obstbaumschnitt firma in der nähe, obstbaumschnitt kosten (pro baum), wildblumenwiese mähen, streuobstwiese mähen, biotop pflege + Region Weilheim/Oberland | Stärkste lokale Auftragsabsicht |
 | 6 | **Technisches SEO** | – | 6 zu lange Titles kürzen, 3 Seiten mit wenig Text ergänzen, 2 nicht indexierte Seiten prüfen (Ubersuggest-Audit 26.11.2026) | Grundlage |
-| 7 | **Startseite** | permakultur (5.400, SD 15) – **im Title/H1 behalten** | um Nutzen/Probleme ergänzen (Boden, Wasser, Artenvielfalt, naturnah, pflegeleicht); permakultur allgäu (SD 10), Oberbayern | Rankt bereits Pos. ~8; Permakultur ist starkes Keyword |
+| 7 | **Startseite** | permakultur (5.400, SD 15) – **im Title/H1 behalten**; „Permakultur Design“ (90, SD 9) schlägt „Permakultur Planung“ (20) → Title/Eyebrow „Permakultur Design & Beratung“ beibehalten, Allgäu ergänzen; „permakultur im garten“ in Meta-Description | um Nutzen/Probleme ergänzen (Boden, Wasser, Artenvielfalt, naturnah, pflegeleicht); permakultur allgäu (SD 10), Oberbayern | Rankt bereits Pos. ~8; Permakultur ist starkes Keyword |
 | 7b | Leistungsseite **Permakultur-Planung** | permakultur im garten (1.900) / permakultur garten (1.600) | permakultur garten anlegen (210), permakultur anbauplan, permakultur plan, permakultur beispiele, permakultur designer | Viel Volumen, Planungsabsicht |
 | 7c | **Lead-Magnet Pflanzenliste** | permakultur pflanzenliste pdf (110, CPC 4 $, SD 11) | waldgarten pflanzen liste, naturgarten pflanzen liste | Vorhandene Pflanzenliste gegen E-Mail anbieten → Kontakte |
 | 7d | **Kursseite** | permakultur ausbildung (90) / obstbaumschnitt kurs (390) | permakultur kurs, permakultur design kurs, permakultur ausbildung bayern, obstbaumschnitt kurs in der nähe | Kurse gezielt auffindbar machen |
