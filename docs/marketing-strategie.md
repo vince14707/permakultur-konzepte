@@ -97,6 +97,19 @@ Quellen: LBV, Ausgleichsflächen in Bayern (2021); BayKompV § 10 (gesetze-bayer
 | 5 | Gewerbliche Ökokontobetreiber: SchoHa GmbH (Greifenberg) oder ÖkoAgentur Bayern (BBV LandSiedlung, München) | müssen Flächen herstellen und i. d. R. 25 Jahre pflegen → brauchen Umsetzer | SchoHa: Hauptstraße 46, 86926 Greifenberg (Tel. über Website/Impressum) · ÖkoAgentur: Karolinenplatz 2, 80333 München, Dr. Tobias Zehetmair 089 590682949 (Stand unklar) | offen |
 | opt. | Planungsbüro U-Plan, Königsdorf | Landschaftsplanung/Umweltberichte für Gemeinden im Landkreis | 08179 925540 · mail@buero-u-plan.de (Stand 2016) | – |
 
+**Begriff:** „Herstellung“ (BayKompV) = Umsetzung der geplanten Maßnahme vor Ort (Boden, Pflanzung, Ansaat, Wasserelemente). Bilanzierung und Maßnahmenplan macht i. d. R. der Landschaftsarchitekt. Mögliche Rolle Vincent: Ausführungs-/Pflanzplanung + Umsetzung (mit Tilia) + Pflege- und Entwicklungskonzept + Pflege/Kontrolle über die Jahre.
+
+**Was die Validierung klären soll (3 Fragen):**
+1. Bedarf: Gibt es hier genug Ausgleichs-/Ökokontoflächen, die schlecht umgesetzt oder gepflegt werden?
+2. Zugang: Wer zahlt und entscheidet (Bauherr, Gemeinde, Ökokontobetreiber, Landschaftsarchitekt), und über wen komme ich an die Aufträge?
+3. Eintritt: Was muss ich vorweisen, um beauftragt zu werden, und zu welchen Preisen?
+
+**Schreibtisch-Recherche (ohne Anruf, klärt v. a. Frage 1 und teilweise 2):**
+- Ökoflächenkataster im UmweltAtlas Bayern: Anzahl/Lage der Ausgleichs- und Ökokontoflächen im Landkreis
+- Bebauungspläne/Umweltberichte der Gemeinden: welche Ausgleichsmaßnahmen, welche Planungsbüros
+- Ausschreibungsportale (auftraege.bayern.de, TED): Schnellsuche 08.12.2026 ergab keine eigenen Ausschreibungen für Ausgleichsflächen im Landkreis (Einschätzung: kleine Aufträge werden eher direkt vergeben oder stecken in größeren GaLaBau-Losen)
+- Fragen 2 und 3 (zahlt jemand **mir** dafür?) lassen sich nur im Gespräch klären → Anrufe auf 2 reduzierbar: ein Ökokontobetreiber + ein Landschaftsarchitekt.
+
 **Ablauf:** Erst Jonas. Dann anrufen (nicht nur mailen), um 20 Minuten bitten; Mail nur als Vorbereitung/Nachgang. Es ist ein **Recherchegespräch, kein Verkauf**.
 
 **Fragen:**
