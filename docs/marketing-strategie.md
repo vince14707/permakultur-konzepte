@@ -20,6 +20,17 @@ Stand: 08.12.2026
 - Frühere Kunden: bereits abgeschlossen bzw. mehrfach um Rezensionen gebeten → **kein kurzfristiger Hebel mehr**.
 - Konsequenz: Sichtbarkeit allein reicht nicht. Erst Positionierung und Zielgruppe schärfen, sonst verstärkt mehr Reichweite eine unklare Botschaft.
 
+### Marktzweifel (08.12.2026)
+
+Daten (Vincent): Kreislauf-Gärten/Jonas seit 26.11.2026 keine Anfragen; warme Anfragen werden zu ca. 20–30 % Aufträge, dann meist für Ø ca. 45 €/Std.
+
+Einordnung:
+- 2 Wochen ohne Anfragen Ende Nov/Dez sind vermutlich saisonal (Garten-/Pflanzthemen haben ihre Hochphase im Frühjahr) – erst über 12 Monate aussagekräftig.
+- KG-Publikum (Jonas' Bücher/Videos) ist eher Selbermacher und preissensibel; dazu Bezahlung nach Selbsteinschätzung → niedriger Stundensatz ist großteils ein **Preis-/Modell-Problem**, nicht nur ein Markt-Problem.
+- Preis ist der größere Hebel als Menge: Planung 25 Std. × 45 € = 1.125 € vs. × 95 € = 2.375 €.
+- Warnsignal aus SEO: „… anlegen lassen“/„planen lassen“ hat ~0 Suchvolumen, Selbermacher-Begriffe dagegen viel (z. B. „wildblumenwiese“ 14.800). → Nachfrage nach Wissen ist groß, nach Dienstleistung klein. Spricht dafür, die Option **Bildungsanbieter** (Kurse, ggf. online, skalierbar) ernsthaft neben der Planung zu prüfen.
+- Test: Frühjahr 2027 (Feb–Mai) mit fester Preisangabe auf permakultur-konzepte.de, einer Problemseite, GBP und Instagram; Anfragen, Abschlussquote und erzielter Stundensatz messen. Optional kleiner Google-Ads-Test (wenige hundert Euro, 4 Wochen) für schnelle Nachfrage-Messung.
+
 ## 1. Leitprinzipien (Grundlage: Anja Antropov, „Marketing für leise Menschen“)
 
 1. **Du:** Nur Maßnahmen, die Energie geben und Spaß machen – sonst hält man sie nicht durch.
