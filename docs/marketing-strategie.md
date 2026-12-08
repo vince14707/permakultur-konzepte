@@ -17,6 +17,7 @@ Stand: 08.12.2026
 - 2025/26: über 90 % des Umsatzes über Kreislauf-Gärten (Anfragen kommen wegen Jonas), nur 2 bezahlte Aufträge über permakultur-konzepte.de.
 - Ca. 25 Std./Woche in der Selbstständigkeit, davon ca. 5 Std. abgerechnet.
 - **Engpass:** zu wenige eigene Anfragen **und** Anfragen, die nicht zu Aufträgen werden.
+- Stand 08.12.2026: **keine Mail-Liste, keine offenen Interessenten, keine offenen Erstgespräche** (Kaltstart). Telegram-Kanal: 4 Abonnenten – nach einmaliger direkter Ansprache von 6 Vortragsteilnehmern (≈ 2/3 Quote → Vorträge sind der beste Zubringer).
 - Frühere Kunden: bereits abgeschlossen bzw. mehrfach um Rezensionen gebeten → **kein kurzfristiger Hebel mehr**.
 - Konsequenz: Sichtbarkeit allein reicht nicht. Erst Positionierung und Zielgruppe schärfen, sonst verstärkt mehr Reichweite eine unklare Botschaft.
 
@@ -246,15 +247,21 @@ Status: Recherche abgeschlossen (29.11.2026), Umsetzung offen. GSC-Vergleich zum
 - Erst verkaufen, dann bauen: nichts Neues bauen, was nicht innerhalb von 4 Wochen Anfragen bringen kann.
 - Mindestens die Hälfte der unbezahlten Zeit (~10 Std./Woche) in Akquise und Nachfassen, nicht in Strategie/Website-Feinschliff.
 
-### Phase 1 – Dez 2026 bis Jan 2027: Geld für Januar (Saison: Schnitt, Kursanmeldungen)
+### Phase 1 – Dez 2026 bis Jan 2027: Kaltstart (Saison: Schnitt, Kursanmeldungen)
+
+Kein warmer Bestand → neue Kontakte erzeugen. Vorträge sind der nachweislich beste Zubringer (6 Teilnehmer → 4 Telegram-Abos).
 
 | Maßnahme | Kanal | Aufwand | Ziel |
 |---|---|---|---|
-| Obstbaumschnitt & Gehölzpflege aktiv anbieten (Region Weilheim/Oberland) | GBP-Beitrag + Angebot, Pflege-&-Schnitt-Seite (SEO-Quick-Win #3), Telegram, Aushang/Flyer (Gemeindeblatt, Hofläden), Kreislauf-Gärten-Weiterleitungen | 3–4 Std. einmalig | 30+ abrechenbare Std. bis März |
-| Planungskurs März 2027 füllen (Frühbucher bis 31.01.) | Telegram-Kanal, Einwilligungsliste (Mail), Vortragsteilnehmer, persönliche Nachrichten an Interessenten, Permakultur-Institut-Kurskalender, Gartenbauvereine | 3 Std. + 1 Erinnerung im Januar | mind. 4 TN bis 31.01. |
-| Pressemitteilung Planungskurs / Thema „Flächen pflegeleicht und naturnah“ | Weilheimer Tagblatt, Kreisbote Weilheim & Schongau (je einzeln anschreiben) | 1–2 Std. | Sichtbarkeit regional, kostenlos |
-| Nachfass-Routine starten | E-Mail/Telefon an alle offenen Interessenten und Erstgespräche ohne Auftrag – mit konkretem Angebot | 1 Std./Woche | 1 zusätzlicher Auftrag/Monat |
+| Obstbaumschnitt & Gehölzpflege anbieten (lokal, schnell) | GBP-Beitrag + Angebot, Pflege-&-Schnitt-Seite, nebenan.de, Kleinanzeigen (Dienstleistung, Region), Aushang Hofläden/Gemeindeblatt, KG-Weiterleitungen | 3–4 Std. einmalig | erste Schnittaufträge bis März |
+| 2 Einführungsvorträge im Januar (1 online, 1 Präsenz) als Pipeline-Motor; am Ende: QR/Telegram live beitreten lassen, Planungskurs März mit Frühbucherpreis, Flächen-Check | Telegram-Kanal, regionale Telegram-Gruppen, GBP-Veranstaltung, Presse | 4 Std. + Vorträge | 10–20 Teilnehmer, Kursanmeldungen |
+| Planungskurs März füllen (Frühbucher bis 31.01.) | Vorträge, Telegram, Permakultur-Institut-Kurskalender, Gartenbauvereine (Referentenverzeichnis), Presse | 2–3 Std. | mind. 4 TN; sonst Absage bis 22.02. |
+| Pressemitteilung (Vortrag + Planungskurs) | Weilheimer Tagblatt, Kreisbote Weilheim & Schongau (einzeln) | 1–2 Std. | regionale Reichweite, kostenlos |
+| Die 4 Telegram-Abonnenten bitten, den Kanal an 1–2 Interessierte weiterzuleiten | Telegram | 10 Min. | Empfehlungen |
+| Kontaktliste ab jetzt führen: jede Anfrage, jeder Vortragsgast mit Einwilligung | Tabelle/Einwilligungsliste | laufend | Basis für Nachfassen |
 | Instagram-Account anlegen, 1 Video/Woche | Instagram → Telegram/Kurse | 1–2 Std./Woche | Test läuft |
+
+Ehrliche Einschätzung: Das Minimum von 2.600 €/Monat ist im Januar mit Marketing allein kaum erreichbar; Phase 1 baut die Pipeline für Feb–Mai auf.
 
 ### Phase 2 – Feb bis Mai 2027: Saison-Test Planung (Hauptsaison für Flächenplanung)
 
@@ -316,6 +323,7 @@ GSC-Ausgangswerte (28.07.–28.10.2026): 74 Klicks, 2.540 Impressionen, CTR 2,9 
 - **08.12.2026:** Kurzfristige Reaktivierung früherer Kunden gestrichen (bereits erledigt).
 - **08.12.2026:** Instagram-Test (3 Monate, eigene Kurzvideos, locker/amateurhaft) beschlossen; Telegram bleibt Bindungskanal.
 - **08.12.2026:** Fremde Inhalte nur über Teilen-Funktionen, kein Re-Upload.
+- **08.12.2026:** Kaltstart festgestellt (keine Liste/Interessenten/Erstgespräche); Phase 1 auf Vorträge als Pipeline-Motor + lokale Schnitt-Akquise umgestellt.
 - **08.12.2026:** Zielgruppe B festgelegt (A' nicht weiterverfolgt, sofern Vincent nicht widerspricht); Marketing- & Werbeplan Dez 2026 – Mai 2027 erstellt (6.4).
 - **08.12.2026:** Kein reiner Umsetzungsbetrieb; Rolle Planung/Beratung. Ausgleich-Hypothese umgestellt auf Variante A' (Planung von Ökokonto-/Ausgleichsmaßnahmen).
 - **08.12.2026:** Nur eine Zielgruppe aktiv bewerben; Wahl zwischen A (Ausgleichsflächen) und B (Privat, Pflegeaufwand) nach Validierungsgesprächen bis ca. Mitte Januar 2027.
