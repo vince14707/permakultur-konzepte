@@ -29,6 +29,16 @@ Einordnung:
 - KG-Publikum (Jonas' Bücher/Videos) ist eher Selbermacher und preissensibel; dazu Bezahlung nach Selbsteinschätzung → niedriger Stundensatz ist großteils ein **Preis-/Modell-Problem**, nicht nur ein Markt-Problem.
 - Preis ist der größere Hebel als Menge: Planung 25 Std. × 45 € = 1.125 € vs. × 95 € = 2.375 €.
 - Warnsignal aus SEO: „… anlegen lassen“/„planen lassen“ hat ~0 Suchvolumen, Selbermacher-Begriffe dagegen viel (z. B. „wildblumenwiese“ 14.800). → Nachfrage nach Wissen ist groß, nach Dienstleistung klein. Spricht dafür, die Option **Bildungsanbieter** (Kurse, ggf. online, skalierbar) ernsthaft neben der Planung zu prüfen.
+- **Finanzziele (aus früheren Chats, Nov 2026):** Minimum ca. 2.600 €/Monat Umsatz ab Ende Gründungszuschuss (ca. Jan 2027); Ziel ca. 5.000–5.200 €/Monat; bisher ca. 945–1.300 €/Monat.
+- **Benötigte Anfragen** (Planung ~25 Std., Abschlussquote 25 %):
+
+  | | 45 €/Std. (1.125 €/Planung) | 95 €/Std. (2.375 €/Planung) |
+  |---|---|---|
+  | Minimum 2.600 €/Monat | ~2,3 Planungen → ~9 Anfragen/Monat | ~1,1 Planungen → ~4–5 Anfragen/Monat |
+  | Ziel 5.200 €/Monat | ~4,6 Planungen → ~18 Anfragen/Monat | ~2,2 Planungen → ~9 Anfragen/Monat |
+
+  → Zum bisherigen Preis ist das Ziel mit dem Markt praktisch nicht erreichbar; zum Richtwert braucht das Minimum ~4–5 ernsthafte Anfragen/Monat. Ergänzt durch Kurse (z. B. Planungskurs 6 × 450 € = 2.700 € alle 2 Monate ≈ 1.350 €/Monat) und Obstbaumschnitt/Pflege im Winter sinkt der Bedarf weiter.
+- **Dringend:** Das Minimum wird ab Januar 2027 gebraucht – kurzfristig zählen Schnittsaison (Dez–März) und Frühbucher für den Planungskurs März 2027 (bis 31.01.).
 - Test: Frühjahr 2027 (Feb–Mai) mit fester Preisangabe auf permakultur-konzepte.de, einer Problemseite, GBP und Instagram; Anfragen, Abschlussquote und erzielter Stundensatz messen. Optional kleiner Google-Ads-Test (wenige hundert Euro, 4 Wochen) für schnelle Nachfrage-Messung.
 
 ## 1. Leitprinzipien (Grundlage: Anja Antropov, „Marketing für leise Menschen“)
