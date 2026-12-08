@@ -78,6 +78,12 @@ Stand: 08.12.2026
 
 Quellen: LBV, Ausgleichsflächen in Bayern (2021); BayKompV § 10 (gesetze-bayern.de).
 
+**Entscheidung: nur EINE Zielgruppe aktiv bewerben** (Entscheidung bis ca. Mitte Januar 2027)
+- Kandidat A (Hypothese): Ausgleichs-/Ökokontoflächen, Geschäftskunden über Landschaftsarchitekten.
+- Kandidat B (bekannt): private Grundbesitzer 0,5–5 ha, Einstieg „Pflegeaufwand reduzieren“.
+- Kriterium: Bestätigen in den 3–5 Gesprächen mindestens 2 Stellen (Landschaftsarchitekten/UNB/Bauamt) echten Bedarf **und** Bereitschaft, mit Vincent zu arbeiten → A wird Hauptzielgruppe, B bleibt auf der Website, wird aber nicht aktiv beworben. Sonst → B.
+- Bis zur Entscheidung: keine neuen Problemseiten bauen; Instagram-Test und SEO-Quick-Wins laufen trotzdem (passen zu beiden bzw. stärken Kurse).
+
 **Steckbrief (für den gewählten Kandidaten ausfüllen):**
 - Wer genau? (Lebenssituation, Alter, Beruf, Fläche, Region)
 - Auslöser: Wann wird das Problem dringend?
@@ -187,6 +193,7 @@ GSC-Ausgangswerte (28.07.–28.10.2026): 74 Klicks, 2.540 Impressionen, CTR 2,9 
 - **08.12.2026:** Kurzfristige Reaktivierung früherer Kunden gestrichen (bereits erledigt).
 - **08.12.2026:** Instagram-Test (3 Monate, eigene Kurzvideos, locker/amateurhaft) beschlossen; Telegram bleibt Bindungskanal.
 - **08.12.2026:** Fremde Inhalte nur über Teilen-Funktionen, kein Re-Upload.
+- **08.12.2026:** Nur eine Zielgruppe aktiv bewerben; Wahl zwischen A (Ausgleichsflächen) und B (Privat, Pflegeaufwand) nach Validierungsgesprächen bis ca. Mitte Januar 2027.
 - **08.12.2026:** Markenbotschaft „Hoffnung und Mut – mit Beleg“ festgelegt (v. a. Privatkunden, Instagram, Vorträge).
 - **08.12.2026:** Private Motive (Natur, Pflege) als Wünsche statt Notfälle erkannt; Feuerwehr-Hypothese Ausgleichs-/Ökokontoflächen (B2B) aufgenommen, Privat-Einstieg über „Pflegeaufwand reduzieren“.
 - **08.12.2026:** Zentrale Marketing-Datei angelegt; Feuerwehr-Prinzip als Leitlinie für Zielgruppenarbeit.
