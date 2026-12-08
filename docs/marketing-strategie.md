@@ -270,6 +270,8 @@ Kein warmer Bestand → neue Kontakte erzeugen. Vorträge sind der nachweislich 
 - Rhythmus: online ca. alle 6–8 Wochen statt monatlich.
 - Neue Kanäle für Online-Vorträge (überregional möglich): Volkshochschulen (bewerben selbst, zahlen Honorar; Programme werden ein Semester im Voraus geplant), Kurskalender Permakultur-Institut, große Permakultur-/Naturgarten-Gruppen auf Facebook, Partner mit eigener Reichweite (Jonas/Kreislauf-Gärten, bayerisch-for-nature), GBP-Veranstaltung, Blog/Website, später Instagram.
 
+**Format 2027: Die meisten Vorträge sind online (Zoom); nur 2 in Präsenz bei Weilheim** – Empfehlung 08.05. + 23.10. (Alternative 03.07.); 28.08. liegt in den bayerischen Sommerferien (02.08.–13.09.2027). Entscheidung offen.
+
 **Vortragstermine 2027 (Entwurf, 8-Wochen-Turnus, abwechselnd Einführung/Thema):**
 Sa 16.01. Einführung, 10:00–11:30 online (live seit 08.12.2026 via PR #2; alle Termine 16.01.–23.10. online 10:00–11:30 auf /kurse/#vortraege, Themen der Themenvorträge noch offen; kostenlos, freiwilliger Energieausgleich willkommen; Anmeldelink für alle Ankündigungen: https://permakultur-konzepte.de/kurse/#einfuehrungsvortrag) (speist Planungskurs März, Frühbucher bis 31.01.) · Sa 13.03. Thema · Sa 08.05. Einführung (speist Planungskurs Juli, Frühbucher bis 22.05.) · Sa 03.07. Thema · Sa 28.08. Einführung · Sa 23.10. Thema · Sa 18.12. offen (Weihnachtszeit).
 Kein zusätzlicher Themenvortrag vor dem 16.01. (Feiertage, kleines Publikum würde sich aufteilen).
