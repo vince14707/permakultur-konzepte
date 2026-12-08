@@ -227,6 +227,7 @@ Telegram empfiehlt Kanäle kaum → Wachstum nur über eigene Kontaktpunkte:
 - [ ] Instagram-Profil-Link
 - [ ] Beitrittsgrund: **Mitmach-Baustellen** (exklusiv/zuerst im Kanal) – stärkster Köder
 - **Posten (08.12.2026):** Inhalte immer zuerst im eigenen Kanal veröffentlichen, dann in fremde Gruppen **weiterleiten** (zeigt „Weitergeleitet von …“ mit Link → ein Tipp zum Beitreten). Privates Profil nur für persönliche Antworten/Gespräche. Gruppenregeln zu Werbung beachten.
+- **Beitragsregel:** 1 Beitrag = 1 Botschaft = 1 Handlungsaufforderung. Inhaltsbeiträge enden mit einem passenden Link (Blogartikel/Problemseite oder Erstgespräch), Terminbeiträge nennen nur diesen Termin. Alle Angebote + nächste Termine + Website stehen in der Kanalbeschreibung und einer **angepinnten Übersichtsnachricht** (bei Änderungen aktualisieren). Verhältnis ca. 3–4 Inhalte : 1 Werbung.
 - **Keine eigene Strategie je Kanal/Format/Angebot** – eine Strategie (Zielgruppe, Botschaft, Angebot); je Kanal nur Rolle, Inhalt, Frequenz, Kennzahl (Tabelle Abschnitt 6).
 - Realistische Größe: einige Dutzend bis wenige hundert warme Kontakte → gut für Kurse, nicht für Planungsaufträge.
 
