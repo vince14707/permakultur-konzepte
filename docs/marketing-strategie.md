@@ -73,6 +73,7 @@ Stand: 08.12.2026
 - Passt zu Kompetenz (Pflanzung, Pflegekonzepte, Ökopunkte-Optimierung) und Fokus (Renaturierung, Boden, Wasser) – ohne eigenes Land oder Kapital. Bilanzierung macht der Landschaftsarchitekt, Vincent plant Herstellung/Pflege, Umsetzung über Tilia/Partner.
 - Mögliche Kunden: Bauherren mit Ausgleichsauflage (Gewerbe, Hallen, Stallbau), Gemeinden (Bebauungspläne, Ökokonten), Ökokonto-Betreiber; Kooperationspartner: Landschaftsarchitekturbüros (z. B. Goller, Uffing), Bauämter.
 - Offen: Konkurrenz (GaLaBau, Landschaftspflegeverbände), Präsenzpflicht bei Umsetzung/Pflege, Vertriebsweg B2B.
+- Realistischer Einstieg (Einschätzung 08.12.2026): kleine Ausgleichsflächen (einzelne Gewerbe-/Hallenbauten, Bauherren im Außenbereich) über Landschaftsarchitekten, mit Tilia als ausführendem Betrieb. Große kommunale Ausschreibungen derzeit unrealistisch (Präqualifikation, Referenzen, Kapazität).
 - Validierung: 3–5 Gespräche (Untere Naturschutzbehörde Weilheim-Schongau, 2 Landschaftsarchitekten, 1–2 Gemeinde-Bauämter): Wo hakt es bei Ausgleichsflächen? Wer setzt um und pflegt? Was fehlt?
 
 Quellen: LBV, Ausgleichsflächen in Bayern (2021); BayKompV § 10 (gesetze-bayern.de).
@@ -89,6 +90,14 @@ Quellen: LBV, Ausgleichsflächen in Bayern (2021); BayKompV § 10 (gesetze-bayer
 - Was ist das konkrete Ergebnis, das er von dir bekommt?
 
 ## 4. Kommunikation – Regeln
+
+**Haltung / Markenbotschaft (08.12.2026): Hoffnung und Mut verkaufen** – trotz Dürre, Extremwetter und Bodenverlust:
+Es gibt wirksame Lösungen, und jede Fläche zählt.
+- Hoffnung nur **mit Beleg**: Vorher/Nachher, Zeitverläufe, Messwerte (Humus, Versickerung, Artenzahl), konkrete Beispiele (z. B. eigene Projekte, Kloster Arenberg, Jordanien/Geoff Lawton). Ohne Beleg wirkt es wie Schönfärberei.
+- Kein Weltrettungs-Pathos, keine Heilsversprechen; Problem nüchtern benennen, dann zeigen, was wirkt.
+- Gilt für Privatkunden, Instagram, Vorträge, Blog. **Geschäftskunden** (Ausgleichsflächen) kaufen dagegen Pflichterfüllung: rechtssicher, abnahmefähig, zuverlässig gepflegt, ökologisch wirksam – Hoffnung dort höchstens als Nebenton.
+- Instagram eignet sich besonders: Veränderung über Zeit zeigen („gleiche Stelle, 1 Jahr später“).
+
 
 - **Kundensprache zuerst**, Fachbegriffe in der Vertiefung (siehe Startseite: „Was das konkret bedeutet“ vor „Was ist Permakultur?“).
 - Aufbau jeder Seite / jedes Beitrags: **Problem → Nutzen → wie ich es löse → Ablauf → Erstgespräch**.
@@ -178,6 +187,7 @@ GSC-Ausgangswerte (28.07.–28.10.2026): 74 Klicks, 2.540 Impressionen, CTR 2,9 
 - **08.12.2026:** Kurzfristige Reaktivierung früherer Kunden gestrichen (bereits erledigt).
 - **08.12.2026:** Instagram-Test (3 Monate, eigene Kurzvideos, locker/amateurhaft) beschlossen; Telegram bleibt Bindungskanal.
 - **08.12.2026:** Fremde Inhalte nur über Teilen-Funktionen, kein Re-Upload.
+- **08.12.2026:** Markenbotschaft „Hoffnung und Mut – mit Beleg“ festgelegt (v. a. Privatkunden, Instagram, Vorträge).
 - **08.12.2026:** Private Motive (Natur, Pflege) als Wünsche statt Notfälle erkannt; Feuerwehr-Hypothese Ausgleichs-/Ökokontoflächen (B2B) aufgenommen, Privat-Einstieg über „Pflegeaufwand reduzieren“.
 - **08.12.2026:** Zentrale Marketing-Datei angelegt; Feuerwehr-Prinzip als Leitlinie für Zielgruppenarbeit.
 - **Ende Nov 2026:** Fokus Renaturierung / Bodenaufbau / Wasser; „erst Fokus, dann Lücke“ für Keywords.
