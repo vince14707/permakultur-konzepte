@@ -27,7 +27,8 @@ Stand: 08.12.2026
 3. **Wertschöpfung:** Menschen kaufen keine Methode (Permakultur), sondern die Lösung eines Problems.
 4. **Feuerwehr werden:** Für ein dringendes, konkretes Problem einer bestimmten Zielgruppe die naheliegende Anlaufstelle sein. Dringendes Problem → Zahlungsbereitschaft, weniger Preisvergleich.
 5. **Resonanz statt Lautstärke:** Wenige, dauerhaft wirkende Kanäle statt Dauerposten.
-6. **Pro Zeitraum (kurz/mittel/langfristig) nur eine Maßnahme** fokussiert umsetzen.
+6. **Angebot und Zielgruppe zusammen denken:** Das eigene Können und die eigene Lust legen fest, welche Zielgruppen infrage kommen (Filter). Welche davon es wird, entscheidet der Markt (Dringlichkeit, Budget). Danach wird das Angebot auf diese Zielgruppe zugeschnitten (gleiche Kompetenz, anderes Paket, andere Sprache).
+7. **Pro Zeitraum (kurz/mittel/langfristig) nur eine Maßnahme** fokussiert umsetzen.
 
 ## 2. Positionierung
 
