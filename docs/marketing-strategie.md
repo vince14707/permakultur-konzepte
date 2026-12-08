@@ -129,6 +129,12 @@ Quellen: LBV, Ausgleichsflächen in Bayern (2021); BayKompV § 10 (gesetze-bayer
 
 **Auswertung:** Antworten je Gespräch hier stichpunktartig festhalten; Kriterium siehe Entscheidungsregel oben.
 
+**Botschaft für Zielgruppe B (Vorschlag 08.12.2026): Schmerz vorne, Hoffnung als Haltung**
+- Einstieg/Überschrift = konkreter Schmerz: Pflegeaufwand (und Folgen von Trockenheit/Starkregen) → bringt die Anfrage.
+- Haltung/Geschichte = Hoffnung und Mut, selbst beizutragen → unterscheidet von Gärtner/Schotter-Lösung, zieht die Richtigen an.
+- Wunschkunde = Schnittmenge: will weniger Arbeit **und** etwas Sinnvolles für die Natur tun.
+- Formulierungsideen: „Weniger Arbeit. Mehr Leben auf Ihrer Fläche.“ · „Ihre Fläche kann sich größtenteils selbst versorgen – und dabei Wasser halten, Boden aufbauen und Artenvielfalt schaffen.“ · „Jede Fläche zählt. Ihre kann damit anfangen.“
+
 **Steckbrief (für den gewählten Kandidaten ausfüllen):**
 - Wer genau? (Lebenssituation, Alter, Beruf, Fläche, Region)
 - Auslöser: Wann wird das Problem dringend?
