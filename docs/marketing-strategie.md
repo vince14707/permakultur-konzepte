@@ -237,6 +237,54 @@ Reihenfolge nach Wirksamkeit × Einfachheit (Auszug):
 
 Status: Recherche abgeschlossen (29.11.2026), Umsetzung offen. GSC-Vergleich zum Startseiten-Update vom 29.10. fällig (ca. 26.11.–10.12.2026).
 
+## 6.4 Marketing- & Werbeplan Dez 2026 – Mai 2027 (Stand 08.12.2026)
+
+**Ausgangspunkt:** Zielgruppe B (private Grundbesitzer 0,5–5 ha, keine Landwirte; wollen weniger Pflege **und** etwas Sinnvolles für die Natur). Botschaft: Schmerz vorne (Pflegeaufwand, Trockenheit/Starkregen), Haltung Hoffnung & Mut mit Beleg. Rolle: Planung/Beratung, Umsetzung vermittelt (Tilia/Partner). Zweites Standbein: Kurse. Minimum 2.600 €/Monat ab Jan 2027, Ziel 5.000 €/Monat.
+
+**Grundregeln**
+- Feste Preise auf permakultur-konzepte.de (Planung 95 €/Std. bzw. Festpreis-Pakete); keine Selbsteinschätzung ohne Untergrenze. Kurse: Spanne mit Untergrenze.
+- Erst verkaufen, dann bauen: nichts Neues bauen, was nicht innerhalb von 4 Wochen Anfragen bringen kann.
+- Mindestens die Hälfte der unbezahlten Zeit (~10 Std./Woche) in Akquise und Nachfassen, nicht in Strategie/Website-Feinschliff.
+
+### Phase 1 – Dez 2026 bis Jan 2027: Geld für Januar (Saison: Schnitt, Kursanmeldungen)
+
+| Maßnahme | Kanal | Aufwand | Ziel |
+|---|---|---|---|
+| Obstbaumschnitt & Gehölzpflege aktiv anbieten (Region Weilheim/Oberland) | GBP-Beitrag + Angebot, Pflege-&-Schnitt-Seite (SEO-Quick-Win #3), Telegram, Aushang/Flyer (Gemeindeblatt, Hofläden), Kreislauf-Gärten-Weiterleitungen | 3–4 Std. einmalig | 30+ abrechenbare Std. bis März |
+| Planungskurs März 2027 füllen (Frühbucher bis 31.01.) | Telegram-Kanal, Einwilligungsliste (Mail), Vortragsteilnehmer, persönliche Nachrichten an Interessenten, Permakultur-Institut-Kurskalender, Gartenbauvereine | 3 Std. + 1 Erinnerung im Januar | mind. 4 TN bis 31.01. |
+| Pressemitteilung Planungskurs / Thema „Flächen pflegeleicht und naturnah“ | Weilheimer Tagblatt, Kreisbote Weilheim & Schongau (je einzeln anschreiben) | 1–2 Std. | Sichtbarkeit regional, kostenlos |
+| Nachfass-Routine starten | E-Mail/Telefon an alle offenen Interessenten und Erstgespräche ohne Auftrag – mit konkretem Angebot | 1 Std./Woche | 1 zusätzlicher Auftrag/Monat |
+| Instagram-Account anlegen, 1 Video/Woche | Instagram → Telegram/Kurse | 1–2 Std./Woche | Test läuft |
+
+### Phase 2 – Feb bis Mai 2027: Saison-Test Planung (Hauptsaison für Flächenplanung)
+
+| Maßnahme | Kanal | Aufwand | Ziel |
+|---|---|---|---|
+| Startseite & Leistungen auf Zielgruppe B ausrichten: Überschrift Schmerz + Nutzen, Festpreise, Ablauf, Google-Rezensionen, Erstgespräch-Button | Website | 4–6 Std. | Anfragequote steigern |
+| 1 Problemseite „Fläche pflegeleicht & naturnah umgestalten“ (Kundensprache: Wiese/Hecke/Gehölze statt Rasen, weniger Mähen, Wasser halten); verlinkt mit Wildblumenwiese-Seite aus SEO-Plan | Website/SEO | 6–8 Std. | bis Ende Feb live |
+| Festpreis-Paket „Flächen-Check“ (auch online) als Einstieg, wird bei Planung angerechnet | Website, Erstgespräch | 2 Std. | niedrige Einstiegshürde |
+| Google-Ads-Test (Suchanzeigen, Oberbayern/Allgäu, Begriffe z. B. „naturgarten anlegen“, „garten pflegeleicht umgestalten“, „streuobstwiese anlegen“) auf die Problemseite | Google Ads | Budget ca. 300–500 € über 4 Wochen (März/April) | Messen: Klicks, Anfragen, Kosten je Anfrage |
+| Vortrag bei 2–3 Gartenbauvereinen / Naturschutz-Ortsgruppen mit klarem Abschluss-Angebot (Flächen-Check, Kurs, Telegram) | Referentenverzeichnis, direkte Anfrage | 2 Std. Akquise + Vorträge | 1–2 Aufträge je Vortrag |
+| Vorher/Nachher-Dokumentation eigener und Kundenflächen (Fotos, kurze Videos) | Instagram, Website, GBP | laufend | Belege für „Hoffnung mit Beleg“ |
+| Kooperation: 1 Landschaftsarchitekt (z. B. Goller) und Tilia als Umsetzungspartner sichtbar machen | Gespräch, Website | 2 Std. | gegenseitige Empfehlungen |
+
+### Phase 3 – Juni 2027: Auswerten und entscheiden
+- Welche Kanäle haben Anfragen gebracht, zu welchen Kosten und Abschlussquoten? Was bleibt, was fällt weg?
+- Reicht die Nachfrage für Planung zu 95 €/Std. (Minimum ~4–5 ernsthafte Anfragen/Monat)? Sonst Gewicht stärker auf Kurse/Bildung verlagern.
+- Instagram-Test (Ende März) und Ads-Test in die Entscheidung einbeziehen.
+
+### Erstgespräch → Auftrag (Conversion)
+1. Erstgespräch (30 Min.): Problem und Ziel des Kunden klären, Ablauf erklären, nächsten Schritt vorschlagen (Flächen-Check oder Planung) – mit Preis.
+2. Schriftliches Angebot innerhalb von 48 Std.
+3. Nachfassen nach 7 und nach 21 Tagen (kurz, mit konkretem Termin- oder Startvorschlag).
+4. Nach Abschluss: um Google-Rezension und Fotos bitten.
+
+### Wochenroutine (Vorschlag, ~10 Std. Akquise/Woche)
+- Mo: Anfragen & Nachfassen (1 Std.)
+- Di/Do: 1 Instagram-Video drehen/posten, Telegram bei Bedarf (1–2 Std.)
+- Mi: 1 Akquise-Aktion (Verein/Partner/Presse anschreiben oder anrufen) (2 Std.)
+- Fr: Website/SEO-Baustein der Woche (3–4 Std.), Kennzahlen eintragen (15 Min.)
+
 ## 7. Maßnahmenplan
 
 | # | Maßnahme | Zeitraum | Status |
@@ -247,7 +295,10 @@ Status: Recherche abgeschlossen (29.11.2026), Umsetzung offen. GSC-Vergleich zum
 | 4 | Telegram-Kontaktpunkte einbauen (6.2) | Dez 2026 – Jan 2027 | offen |
 | 5 | GSC-Vergleich Startseiten-Update | bis 10.12.2026 | offen |
 | 6 | SEO Phase 1 (Quick Wins) | Dez 2026 – Jan 2027 | offen |
-| 7 | Erste Problemseite (abgestimmt auf Feuerwehr-Problem) | bis Ende Feb 2027 | offen |
+| 7 | Erste Problemseite „Fläche pflegeleicht & naturnah umgestalten“ | bis Ende Feb 2027 | offen |
+| 7a | Obstbaumschnitt aktiv anbieten; Planungskurs März füllen (Frühbucher bis 31.01.); Pressemitteilung | Dez 2026 – Jan 2027 | offen |
+| 7b | Google-Ads-Test (300–500 €) | März/April 2027 | offen |
+| 7c | Auswertung Saison-Test, Entscheidung Planung vs. Bildung | Juni 2027 | offen |
 | 8 | Nachfass-Routine nach Erstgesprächen | ab sofort, monatlich | offen |
 | 9 | Eine Kooperation aktiv angehen (z. B. Gartenbauvereine mit konkretem Vortragstitel, Permakultur Institut) | Q1 2027 | offen |
 | 10 | Instagram-Test auswerten | Ende März 2027 | offen |
@@ -265,6 +316,7 @@ GSC-Ausgangswerte (28.07.–28.10.2026): 74 Klicks, 2.540 Impressionen, CTR 2,9 
 - **08.12.2026:** Kurzfristige Reaktivierung früherer Kunden gestrichen (bereits erledigt).
 - **08.12.2026:** Instagram-Test (3 Monate, eigene Kurzvideos, locker/amateurhaft) beschlossen; Telegram bleibt Bindungskanal.
 - **08.12.2026:** Fremde Inhalte nur über Teilen-Funktionen, kein Re-Upload.
+- **08.12.2026:** Zielgruppe B festgelegt (A' nicht weiterverfolgt, sofern Vincent nicht widerspricht); Marketing- & Werbeplan Dez 2026 – Mai 2027 erstellt (6.4).
 - **08.12.2026:** Kein reiner Umsetzungsbetrieb; Rolle Planung/Beratung. Ausgleich-Hypothese umgestellt auf Variante A' (Planung von Ökokonto-/Ausgleichsmaßnahmen).
 - **08.12.2026:** Nur eine Zielgruppe aktiv bewerben; Wahl zwischen A (Ausgleichsflächen) und B (Privat, Pflegeaufwand) nach Validierungsgesprächen bis ca. Mitte Januar 2027.
 - **08.12.2026:** Markenbotschaft „Hoffnung und Mut – mit Beleg“ festgelegt (v. a. Privatkunden, Instagram, Vorträge).
