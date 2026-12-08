@@ -60,6 +60,23 @@ Stand: 08.12.2026
 | Pflege wächst über den Kopf (verbuscht, Mähen zu aufwendig) | Dauerlast | mittel | „pflegeleicht“-Begriffe stark |
 | Trockenschäden (Bäume sterben, Wiese verbrennt) | nach Dürresommer | mittel | „trockenheitsresistente pflanzen“ 590/Monat |
 
+**Erkenntnisse aus bisherigen Anfragen (08.12.2026):**
+- Private Kunden: viele wollen „etwas Sinnvolles für Natur und Umwelt“ tun, viele wollen **Pflegeaufwand reduzieren**, einige wollen Richtung Selbstversorgung.
+- „Etwas Gutes für die Natur tun“ ist ein **Wunsch, kein Notfall** → keine Frist, kein Druck, Preis wird verglichen, Entscheidung wird vertagt. Wahrscheinliche Mitursache für den Conversion-Engpass.
+- „Pflegeaufwand reduzieren“ ist ein echter, wiederkehrender Schmerz → stärkster Einstieg bei Privatkunden.
+- Selbstversorgung: nicht Fokus, nicht aktiv bewerben.
+- Erfahrungen mit Pflicht/Budget (B2B): Ausgleichsfläche für Hallenneubau (dennree, Anfrage an Jonas/Tilia); Stadt Zierenberg (Ökopunkte für gepflanzte Bäume) – ökologisches Pflegekonzept für 10 Beispielflächen, u. a. Maximierung der Baumzahl für Ökopunkte.
+
+**Hypothese Feuerwehr (zu validieren): Ausgleichs- und Ökokontoflächen herstellen und pflegen**
+- Pflicht mit Kontrolle: Herstellung und Erreichen des Entwicklungsziels sind der Behörde anzuzeigen; Pflegeverpflichtung i. d. R. bis 25 Jahre (§ 10 BayKompV) → wiederkehrender Umsatz.
+- Großes Defizit: laut LBV wird in Bayern etwa jede vierte Ausgleichsfläche gar nicht umgesetzt; LfU-Studie Landkreis Ebersberg mit ähnlich schlechtem Ergebnis → Bedarf an Leuten, die es fachgerecht umsetzen.
+- Passt zu Kompetenz (Pflanzung, Pflegekonzepte, Ökopunkte-Optimierung) und Fokus (Renaturierung, Boden, Wasser) – ohne eigenes Land oder Kapital. Bilanzierung macht der Landschaftsarchitekt, Vincent plant Herstellung/Pflege, Umsetzung über Tilia/Partner.
+- Mögliche Kunden: Bauherren mit Ausgleichsauflage (Gewerbe, Hallen, Stallbau), Gemeinden (Bebauungspläne, Ökokonten), Ökokonto-Betreiber; Kooperationspartner: Landschaftsarchitekturbüros (z. B. Goller, Uffing), Bauämter.
+- Offen: Konkurrenz (GaLaBau, Landschaftspflegeverbände), Präsenzpflicht bei Umsetzung/Pflege, Vertriebsweg B2B.
+- Validierung: 3–5 Gespräche (Untere Naturschutzbehörde Weilheim-Schongau, 2 Landschaftsarchitekten, 1–2 Gemeinde-Bauämter): Wo hakt es bei Ausgleichsflächen? Wer setzt um und pflegt? Was fehlt?
+
+Quellen: LBV, Ausgleichsflächen in Bayern (2021); BayKompV § 10 (gesetze-bayern.de).
+
 **Steckbrief (für den gewählten Kandidaten ausfüllen):**
 - Wer genau? (Lebenssituation, Alter, Beruf, Fläche, Region)
 - Auslöser: Wann wird das Problem dringend?
@@ -137,7 +154,7 @@ Status: Recherche abgeschlossen (29.11.2026), Umsetzung offen. GSC-Vergleich zum
 
 | # | Maßnahme | Zeitraum | Status |
 |---|---|---|---|
-| 1 | Zielgruppe & Feuerwehr-Problem festlegen (Steckbrief) | Dez 2026 | in Arbeit |
+| 1 | Zielgruppe & Feuerwehr-Problem festlegen (Steckbrief); Hypothese Ausgleichs-/Ökokontoflächen validieren (3–5 Gespräche) | Dez 2026 – Jan 2027 | in Arbeit |
 | 2 | Außenbezeichnung / Positionierungssatz festlegen | Dez 2026 | offen |
 | 3 | Instagram-Account anlegen, Profiltext, erstes Video | Dez 2026 | offen |
 | 4 | Telegram-Kontaktpunkte einbauen (6.2) | Dez 2026 – Jan 2027 | offen |
@@ -161,6 +178,7 @@ GSC-Ausgangswerte (28.07.–28.10.2026): 74 Klicks, 2.540 Impressionen, CTR 2,9 
 - **08.12.2026:** Kurzfristige Reaktivierung früherer Kunden gestrichen (bereits erledigt).
 - **08.12.2026:** Instagram-Test (3 Monate, eigene Kurzvideos, locker/amateurhaft) beschlossen; Telegram bleibt Bindungskanal.
 - **08.12.2026:** Fremde Inhalte nur über Teilen-Funktionen, kein Re-Upload.
+- **08.12.2026:** Private Motive (Natur, Pflege) als Wünsche statt Notfälle erkannt; Feuerwehr-Hypothese Ausgleichs-/Ökokontoflächen (B2B) aufgenommen, Privat-Einstieg über „Pflegeaufwand reduzieren“.
 - **08.12.2026:** Zentrale Marketing-Datei angelegt; Feuerwehr-Prinzip als Leitlinie für Zielgruppenarbeit.
 - **Ende Nov 2026:** Fokus Renaturierung / Bodenaufbau / Wasser; „erst Fokus, dann Lücke“ für Keywords.
 - **Nov 2026:** Permakultur bleibt SEO-Säule; Kundensprache-Seiten ergänzen.
