@@ -271,7 +271,7 @@ Kein warmer Bestand → neue Kontakte erzeugen. Vorträge sind der nachweislich 
 - Neue Kanäle für Online-Vorträge (überregional möglich): Volkshochschulen (bewerben selbst, zahlen Honorar; Programme werden ein Semester im Voraus geplant), Kurskalender Permakultur-Institut, große Permakultur-/Naturgarten-Gruppen auf Facebook, Partner mit eigener Reichweite (Jonas/Kreislauf-Gärten, bayerisch-for-nature), GBP-Veranstaltung, Blog/Website, später Instagram.
 
 **Vortragstermine 2027 (Entwurf, 8-Wochen-Turnus, abwechselnd Einführung/Thema):**
-Sa 16.01. Einführung (speist Planungskurs März, Frühbucher bis 31.01.) · Sa 13.03. Thema · Sa 08.05. Einführung (speist Planungskurs Juli, Frühbucher bis 22.05.) · Sa 03.07. Thema · Sa 28.08. Einführung · Sa 23.10. Thema · Sa 18.12. offen (Weihnachtszeit).
+Sa 16.01. Einführung, 10:00–11:30 online (Website-PR #2; Anmeldelink für alle Ankündigungen: https://permakultur-konzepte.de/kurse/#einfuehrungsvortrag) (speist Planungskurs März, Frühbucher bis 31.01.) · Sa 13.03. Thema · Sa 08.05. Einführung (speist Planungskurs Juli, Frühbucher bis 22.05.) · Sa 03.07. Thema · Sa 28.08. Einführung · Sa 23.10. Thema · Sa 18.12. offen (Weihnachtszeit).
 Kein zusätzlicher Themenvortrag vor dem 16.01. (Feiertage, kleines Publikum würde sich aufteilen).
 
 Ehrliche Einschätzung: Das Minimum von 2.600 €/Monat ist im Januar mit Marketing allein kaum erreichbar; Phase 1 baut die Pipeline für Feb–Mai auf.
