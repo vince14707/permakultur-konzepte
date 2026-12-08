@@ -89,7 +89,7 @@ Quellen: LBV, Ausgleichsflächen in Bayern (2021); BayKompV § 10 (gesetze-bayer
 
 | # | Wen | Warum | Kontakt | Status |
 |---|---|---|---|---|
-| 0 | Jonas / Tilia | Wäre ausführender Betrieb; dennree & Zierenberg als Referenz nennen dürfen? | – | offen |
+| 0 | Jonas / Tilia | Wäre ausführender Betrieb; dennree & Zierenberg als Referenz nennen dürfen? Zierenberg-Planung lag bei Vincent | – | passt laut Vincent (08.12.2026), kurz bestätigen |
 | 1 | Untere Naturschutzbehörde, LRA Weilheim-Schongau (Fachlicher Naturschutz) | kennt Zustand und Defizite der Ausgleichsflächen im Landkreis | Pütrichstr. 8, 82362 Weilheim · 0881 681-0 · umweltverwaltung@lra-wm.bayern.de (2024 genannt: Johannes Wölfl) | offen |
 | 2 | LA-Büro Goller, Stefan Goller | Landschaftsarchitekt vor Ort, macht Bilanzierung/Grünordnung | Hechenrainer Str. 12, 82449 Uffing · 08846 914473 | offen |
 | 3 | AGL – Arbeitsgruppe für Landnutzungsplanung (Prof. Pröbstl-Haider) | hat Ökokonto Stadtwald Weilheim erstellt | St. Andrästr. 8a, 82398 Etting-Polling · 08802 91091 · office@agl-proebstl.de (Stand 2017) | offen |
