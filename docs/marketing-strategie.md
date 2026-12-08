@@ -254,12 +254,18 @@ Kein warmer Bestand → neue Kontakte erzeugen. Vorträge sind der nachweislich 
 | Maßnahme | Kanal | Aufwand | Ziel |
 |---|---|---|---|
 | Obstbaumschnitt & Gehölzpflege anbieten (lokal, schnell) | GBP-Beitrag + Angebot, Pflege-&-Schnitt-Seite, nebenan.de, Kleinanzeigen (Dienstleistung, Region), Aushang Hofläden/Gemeindeblatt, KG-Weiterleitungen | 3–4 Std. einmalig | erste Schnittaufträge bis März |
-| 2 Einführungsvorträge im Januar (1 online, 1 Präsenz) als Pipeline-Motor; am Ende: QR/Telegram live beitreten lassen, Planungskurs März mit Frühbucherpreis, Flächen-Check | Telegram-Kanal, regionale Telegram-Gruppen, GBP-Veranstaltung, Presse | 4 Std. + Vorträge | 10–20 Teilnehmer, Kursanmeldungen |
+| 1 Online-Themenvortrag im Januar als Pipeline-Motor; am Ende: QR/Telegram live beitreten lassen, Planungskurs März mit Frühbucherpreis, Flächen-Check | Telegram-Kanal, regionale Telegram-Gruppen, GBP-Veranstaltung, Presse | 4 Std. + Vorträge | 10–20 Teilnehmer, Kursanmeldungen |
 | Planungskurs März füllen (Frühbucher bis 31.01.) | Vorträge, Telegram, Permakultur-Institut-Kurskalender, Gartenbauvereine (Referentenverzeichnis), Presse | 2–3 Std. | mind. 4 TN; sonst Absage bis 22.02. |
 | Pressemitteilung (Vortrag + Planungskurs) | Weilheimer Tagblatt, Kreisbote Weilheim & Schongau (einzeln) | 1–2 Std. | regionale Reichweite, kostenlos |
 | Die 4 Telegram-Abonnenten bitten, den Kanal an 1–2 Interessierte weiterzuleiten | Telegram | 10 Min. | Empfehlungen |
 | Kontaktliste ab jetzt führen: jede Anfrage, jeder Vortragsgast mit Einwilligung | Tabelle/Einwilligungsliste | laufend | Basis für Nachfassen |
 | Instagram-Account anlegen, 1 Video/Woche | Instagram → Telegram/Kurse | 1–2 Std./Woche | Test läuft |
+
+**Vorträge 2027 (Vincent, 08.12.2026):** v. a. online, 2–4× im Jahr Präsenz. Telegram-Gruppen wirken gesättigt (zuletzt Werbung für Online-Vortrag Ende Nov und 03.12.).
+- Fremde Telegram-Gruppen: keine Einzel-Termin-Werbung mehr, sondern 3–4×/Jahr gebündelt + zwischendurch nützliche Inhalte (Tipp, Blogartikel) mit Kanal-Link.
+- **Themen-Vorträge statt immer „Einführung“**: wechselnde, problemorientierte Themen passend zu Zielgruppe B und SEO-Seiten (z. B. „Wasser auf der eigenen Fläche halten“, „Wiese statt Rasen – weniger mähen, mehr Leben“, „Hecken und Gehölze, die sich selbst versorgen“). Neue Themen sprechen neue Leute an und geben Stammpublikum einen Grund wiederzukommen.
+- Rhythmus: online ca. alle 6–8 Wochen statt monatlich.
+- Neue Kanäle für Online-Vorträge (überregional möglich): Volkshochschulen (bewerben selbst, zahlen Honorar; Programme werden ein Semester im Voraus geplant), Kurskalender Permakultur-Institut, große Permakultur-/Naturgarten-Gruppen auf Facebook, Partner mit eigener Reichweite (Jonas/Kreislauf-Gärten, bayerisch-for-nature), GBP-Veranstaltung, Blog/Website, später Instagram.
 
 Ehrliche Einschätzung: Das Minimum von 2.600 €/Monat ist im Januar mit Marketing allein kaum erreichbar; Phase 1 baut die Pipeline für Feb–Mai auf.
 
@@ -323,6 +329,7 @@ GSC-Ausgangswerte (28.07.–28.10.2026): 74 Klicks, 2.540 Impressionen, CTR 2,9 
 - **08.12.2026:** Kurzfristige Reaktivierung früherer Kunden gestrichen (bereits erledigt).
 - **08.12.2026:** Instagram-Test (3 Monate, eigene Kurzvideos, locker/amateurhaft) beschlossen; Telegram bleibt Bindungskanal.
 - **08.12.2026:** Fremde Inhalte nur über Teilen-Funktionen, kein Re-Upload.
+- **08.12.2026:** Vorträge 2027 v. a. online (+2–4× Präsenz), Themen-Vorträge statt Einführung, Telegram-Werbung in fremden Gruppen reduzieren, neue Kanäle (VHS, Facebook-Gruppen, Partner).
 - **08.12.2026:** Kaltstart festgestellt (keine Liste/Interessenten/Erstgespräche); Phase 1 auf Vorträge als Pipeline-Motor + lokale Schnitt-Akquise umgestellt.
 - **08.12.2026:** Zielgruppe B festgelegt (A' nicht weiterverfolgt, sofern Vincent nicht widerspricht); Marketing- & Werbeplan Dez 2026 – Mai 2027 erstellt (6.4).
 - **08.12.2026:** Kein reiner Umsetzungsbetrieb; Rolle Planung/Beratung. Ausgleich-Hypothese umgestellt auf Variante A' (Planung von Ökokonto-/Ausgleichsmaßnahmen).
