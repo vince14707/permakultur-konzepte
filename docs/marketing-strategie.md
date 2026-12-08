@@ -85,6 +85,30 @@ Quellen: LBV, Ausgleichsflächen in Bayern (2021); BayKompV § 10 (gesetze-bayer
 - Kriterium: Bestätigen in den 3–5 Gesprächen mindestens 2 Stellen (Landschaftsarchitekten/UNB/Bauamt) echten Bedarf **und** Bereitschaft, mit Vincent zu arbeiten → A wird Hauptzielgruppe, B bleibt auf der Website, wird aber nicht aktiv beworben. Sonst → B.
 - Bis zur Entscheidung: keine neuen Problemseiten bauen; Instagram-Test und SEO-Quick-Wins laufen trotzdem (passen zu beiden bzw. stärken Kurse).
 
+**Validierungsgespräche (Dez 2026 – Mitte Jan 2027)** – Kontaktdaten öffentlich recherchiert, vor Anruf auf Aktualität prüfen
+
+| # | Wen | Warum | Kontakt | Status |
+|---|---|---|---|---|
+| 0 | Jonas / Tilia | Wäre ausführender Betrieb; dennree & Zierenberg als Referenz nennen dürfen? | – | offen |
+| 1 | Untere Naturschutzbehörde, LRA Weilheim-Schongau (Fachlicher Naturschutz) | kennt Zustand und Defizite der Ausgleichsflächen im Landkreis | Pütrichstr. 8, 82362 Weilheim · 0881 681-0 · umweltverwaltung@lra-wm.bayern.de (2024 genannt: Johannes Wölfl) | offen |
+| 2 | LA-Büro Goller, Stefan Goller | Landschaftsarchitekt vor Ort, macht Bilanzierung/Grünordnung | Hechenrainer Str. 12, 82449 Uffing · 08846 914473 | offen |
+| 3 | AGL – Arbeitsgruppe für Landnutzungsplanung (Prof. Pröbstl-Haider) | hat Ökokonto Stadtwald Weilheim erstellt | St. Andrästr. 8a, 82398 Etting-Polling · 08802 91091 · office@agl-proebstl.de (Stand 2017) | offen |
+| 4 | Stadt Weilheim (Stadtbauamt / Klimaschutzmanagement) | Stadt führt eigenes Ökokonto | 0881 682-0 · klimaschutz@weilheim.bayern.de, 0881 682-4400 (Stand 2023) | offen |
+| 5 | Gewerbliche Ökokontobetreiber: SchoHa GmbH (Greifenberg) oder ÖkoAgentur Bayern (BBV LandSiedlung, München) | müssen Flächen herstellen und i. d. R. 25 Jahre pflegen → brauchen Umsetzer | SchoHa: Hauptstraße 46, 86926 Greifenberg (Tel. über Website/Impressum) · ÖkoAgentur: Karolinenplatz 2, 80333 München, Dr. Tobias Zehetmair 089 590682949 (Stand unklar) | offen |
+| opt. | Planungsbüro U-Plan, Königsdorf | Landschaftsplanung/Umweltberichte für Gemeinden im Landkreis | 08179 925540 · mail@buero-u-plan.de (Stand 2016) | – |
+
+**Ablauf:** Erst Jonas. Dann anrufen (nicht nur mailen), um 20 Minuten bitten; Mail nur als Vorbereitung/Nachgang. Es ist ein **Recherchegespräch, kein Verkauf**.
+
+**Fragen:**
+1. Wo hakt es bei Ausgleichsflächen in der Praxis am meisten – Herstellung, Pflege, Kontrolle, Dokumentation?
+2. Wer setzt sie bei Ihnen um und pflegt sie? Sind Sie damit zufrieden?
+3. Was fehlt am Markt bzw. was würden Sie sich von einem Umsetzer wünschen?
+4. Welche Größenordnung haben typische Flächen und Budgets für Herstellung und Pflege?
+5. Was müsste jemand wie ich vorweisen, damit Sie mit ihm arbeiten oder ihn empfehlen?
+6. Abschluss: Wen sollte ich noch fragen? Darf ich mich melden, wenn ich ein konkretes Angebot habe?
+
+**Auswertung:** Antworten je Gespräch hier stichpunktartig festhalten; Kriterium siehe Entscheidungsregel oben.
+
 **Steckbrief (für den gewählten Kandidaten ausfüllen):**
 - Wer genau? (Lebenssituation, Alter, Beruf, Fläche, Region)
 - Auslöser: Wann wird das Problem dringend?
