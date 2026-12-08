@@ -1,5 +1,7 @@
 # SEO-Keywords – Recherche & Umsetzungsplan
 
+> Übergeordnete Strategie (Positionierung, Zielgruppe, Kanäle, Maßnahmen): `docs/marketing-strategie.md`. Diese Datei enthält die SEO-Details.
+
 Interne Arbeitsdatei, wird nicht veröffentlicht (`docs/` ist im Build ausgeschlossen).
 Quelle: Ubersuggest, Deutsch/Deutschland, Suchvolumen pro Monat. Stand: 29.11.2026 (Recherche abgeschlossen: 15 Themenbereiche).
 

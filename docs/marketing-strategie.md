@@ -1,0 +1,173 @@
+# Marketingstrategie permakultur-konzepte.de
+
+Interne Arbeitsdatei, wird nicht veröffentlicht (`docs/` ist im Build ausgeschlossen).
+**Zentrale Datei für alles Marketing-Relevante.** Wird laufend aktualisiert: Positionierung, Zielgruppe,
+Kommunikation, Website-Aufbau, Kanäle, Maßnahmen, Kennzahlen, Entscheidungen.
+
+Detail-Dateien (hier nur zusammengefasst):
+- `docs/seo-keywords.md` – Keyword-Recherche (Ubersuggest) und SEO-Umsetzungsplan
+- `docs/kurse-und-kanaele.md` – Regeln zu Vorträgen, Kursen, Einwilligungsliste, Telegram-Kanal
+
+Stand: 08.12.2026
+
+---
+
+## 0. Ausgangslage & Engpass
+
+- 2025/26: über 90 % des Umsatzes über Kreislauf-Gärten (Anfragen kommen wegen Jonas), nur 2 bezahlte Aufträge über permakultur-konzepte.de.
+- Ca. 25 Std./Woche in der Selbstständigkeit, davon ca. 5 Std. abgerechnet.
+- **Engpass:** zu wenige eigene Anfragen **und** Anfragen, die nicht zu Aufträgen werden.
+- Frühere Kunden: bereits abgeschlossen bzw. mehrfach um Rezensionen gebeten → **kein kurzfristiger Hebel mehr**.
+- Konsequenz: Sichtbarkeit allein reicht nicht. Erst Positionierung und Zielgruppe schärfen, sonst verstärkt mehr Reichweite eine unklare Botschaft.
+
+## 1. Leitprinzipien (Grundlage: Anja Antropov, „Marketing für leise Menschen“)
+
+1. **Du:** Nur Maßnahmen, die Energie geben und Spaß machen – sonst hält man sie nicht durch.
+2. **Wunschkunde:** Nicht allen gefallen. Klar definieren, wer wirklich passt und gern zahlt.
+3. **Wertschöpfung:** Menschen kaufen keine Methode (Permakultur), sondern die Lösung eines Problems.
+4. **Feuerwehr werden:** Für ein dringendes, konkretes Problem einer bestimmten Zielgruppe die naheliegende Anlaufstelle sein. Dringendes Problem → Zahlungsbereitschaft, weniger Preisvergleich.
+5. **Resonanz statt Lautstärke:** Wenige, dauerhaft wirkende Kanäle statt Dauerposten.
+6. **Pro Zeitraum (kurz/mittel/langfristig) nur eine Maßnahme** fokussiert umsetzen.
+
+## 2. Positionierung
+
+**Stand:**
+- Fokus (Ende Nov 2026): Renaturierung / Wiederbegrünung / regenerative Flächengestaltung, Bodenaufbau, Wasser speichern.
+- Kernprobleme: Extremwetter (Dürre, Starkregen, Erosion), ausgelaugter oder artenarmer Boden, fehlende Lebensräume.
+- Kernbotschaft: Multifunktionalität – „Eine Ursache. Viele Wirkungen.“ Gehölze und mehrjährige Pflanzen als wirksamstes Element.
+- Permakultur = Methode im Hintergrund. **SEO-Säule bleibt** („permakultur“ 5.400 Suchen/Monat, Startseite Pos. ~8).
+- Hauptangebot: Planung (auch online) → Umsetzung über Tilia / Partnerbetriebe. Kurse als zweites Standbein.
+- Marken-Claim „für regenerative Flächennutzung“ (kein SEO-Begriff).
+
+**Offene Entscheidungen:**
+- [ ] Außenbezeichnung für 6+ Monate festlegen: „Permakultur Design & Beratung“ vs. z. B. „Landschaftsgestaltung für Renaturierung und Wasserrückhalt“ (Vorschlag: Problem außen, Permakultur als Methode/SEO-Begriff behalten).
+- [ ] Feuerwehr-Problem festlegen (siehe Abschnitt 3).
+- [ ] Naturgarten / pflegeleichter Garten als eigene Leistung? (aus SEO-Recherche, Gartenmaßstab)
+
+## 3. Zielgruppe & Feuerwehr-Problem (in Arbeit)
+
+**Stand:** Grundbesitzer mit 0,5–5 ha, die keine Landwirte sind. Wollen etwas für die Natur tun (Wasser, Boden, Artenvielfalt), extensiv, wenig Pflege. Haltung: „Ihr macht das schon, ihr seid die Experten.“ Selbstversorgung nicht im Fokus.
+
+**Widerspruch, der aufzulösen ist:** Die stärksten SEO-Begriffe sind Garten-Begriffe (Wildblumenwiese, Gartenteich, Naturgarten) und ziehen oft Selbermacher mit kleinen Gärten an. Die Zielgruppe hat aber Flächen von 0,5–5 ha und will es machen lassen. → Pro Seite prüfen: Wen zieht das an, und führt es zu einem Auftrag?
+
+**Feuerwehr-Kandidaten (Hypothesen, zu prüfen):**
+
+| Kandidat | Auslöser / Dringlichkeit | Zahlungsbereitschaft | Hinweise aus Daten |
+|---|---|---|---|
+| Ausgleichsfläche umsetzen (Auflage aus Bau-/Eingriffsgenehmigung) | Pflicht mit Frist, Behörde prüft | hoch, Budget vorgesehen | Planung/Beratung/Umsetzung dazu im Angebot (Bilanzierung nicht) |
+| Fläche gekauft/geerbt – was nun? (Wiese, Streuobstwiese, Resthof) | neue Verantwortung, Pflegepflicht | mittel–hoch | „streuobstwiese kaufen“ 320/Monat, SD 13 |
+| Hang erodiert / Wasser läuft bei Starkregen ab | Schaden sichtbar, wiederholt sich | mittel–hoch | GSC: „renaturierung hang“, „hydrosaat hang“; „erosionsschutzmatte“ ~800/Monat |
+| Pflege wächst über den Kopf (verbuscht, Mähen zu aufwendig) | Dauerlast | mittel | „pflegeleicht“-Begriffe stark |
+| Trockenschäden (Bäume sterben, Wiese verbrennt) | nach Dürresommer | mittel | „trockenheitsresistente pflanzen“ 590/Monat |
+
+**Steckbrief (für den gewählten Kandidaten ausfüllen):**
+- Wer genau? (Lebenssituation, Alter, Beruf, Fläche, Region)
+- Auslöser: Wann wird das Problem dringend?
+- Problem in **Kundensprache** (wie würde er es selbst googeln / erzählen?)
+- Was hat er schon versucht, warum hat es nicht funktioniert?
+- Wünsche / Ziel-Zustand
+- Ängste, Einwände (Kosten, Genehmigung, Pflegeaufwand, „bringt das was?“)
+- Budget, Entscheider (allein, Partner, Erbengemeinschaft, Firma?)
+- Wo informiert er sich? Wer berät ihn vorher/nachher? (→ Kooperationspartner)
+- Was ist das konkrete Ergebnis, das er von dir bekommt?
+
+## 4. Kommunikation – Regeln
+
+- **Kundensprache zuerst**, Fachbegriffe in der Vertiefung (siehe Startseite: „Was das konkret bedeutet“ vor „Was ist Permakultur?“).
+- Aufbau jeder Seite / jedes Beitrags: **Problem → Nutzen → wie ich es löse → Ablauf → Erstgespräch**.
+- Kontrast statt Superlative („aufwendige technische Lösungen“ vs. „die richtige Pflanzung schafft das gleichzeitig“).
+- Nüchtern, ehrlich, keine Übertreibungen; keine „echten Flächenbeispiele“, solange Fotos fehlen („praxisnahe Beispiele“).
+- Keine Isha/Sadhguru-Methoden vermarkten oder verkaufen.
+
+## 5. Kundenorientierter Website-Aufbau
+
+**Prinzip:** Eine Seite pro Kundenproblem (Einstieg über Google) → Vertrauen (Ablauf, Beispiele, Stimmen) → Erstgespräch.
+
+Offene Punkte:
+- [ ] Problemseiten nach SEO-Plan (Phase 2 in `seo-keywords.md`), Auswahl abstimmen mit dem Feuerwehr-Problem
+- [ ] Startseite: kurze, sachliche Nutzen-Liste (Wassersicherheit, weniger Pflege, Ertrag …)
+- [ ] Kundenstimmen / Rezensionen sichtbar einbauen (Google-Rezensionen)
+- [ ] Projektvorstellungen (Problem → Lösung → Ergebnis) für Galerie oder Blog
+- [ ] Lead-Magnet Pflanzenliste (PDF gegen E-Mail)
+- [ ] Preisstaffel Soli – Richtwert – Unterstützer
+- [ ] Elegantere Kursanmeldung pro Termin
+- [ ] Erstgespräch → konkretes Angebot: Nachfass-Routine nach jedem Erstgespräch ohne Auftrag (Conversion-Engpass)
+
+## 6. Kanäle
+
+| Kanal | Rolle | Status | Aufwand |
+|---|---|---|---|
+| Google-Suche (Website/SEO) | **Anfragen** von Leuten, die aktiv suchen; wirkt dauerhaft | aktiv, Plan in `seo-keywords.md` | einmalig pro Seite 3–6 Std. |
+| Google-Unternehmensprofil | lokale Sichtbarkeit, Rezensionen | aktiv, Beiträge alle 2 Wochen automatisch | gering |
+| Instagram | **Reichweite**: neue Leute erreichen → Telegram, Vorträge, Kurse | neu, Test (6.1) | 1–2 Std./Woche |
+| Telegram-Kanal | **Bindung** warmer Kontakte, Termine | aktiv, wenig Abonnenten | gering |
+| Vorträge & Kurse | Vertrauen aufbauen, Kursumsatz, Brücke zu Aufträgen | aktiv | mittel |
+| Kooperationen | Vertrauensvorsprung über Partner mit gleicher Zielgruppe | Referentenverzeichnis Gartenbauvereine, Permakultur Institut (geplant), Tilia/KG | mittel |
+| Blog | Fachtiefe, SEO, Material für Instagram/Telegram | 5 Artikel, 3–5 neue/Jahr | 3–4 Std./Artikel |
+
+### 6.1 Instagram – Test Dez 2026 bis März 2027
+
+- Ziel: Leute in Telegram-Kanal, Vorträge und Kurse bringen – nicht direkt Planungsaufträge.
+- Format: **1 eigenes Kurzvideo pro Woche** (30–60 Sek.), mit dem Handy vor Ort, ohne Schnitt, locker. Etwas zeigen + ein Satz Erklärung (z. B. Wasser bei Starkregen halten).
+- Fremde Inhalte (z. B. zu baumbasierter Landwirtschaft): nur über Instagram-Funktionen teilen (Story, Remix, Collab), **nie herunterladen und neu hochladen**. Sadhguru-Inhalte: nur, wenn mit der Isha-Freiwilligenrolle vereinbar (selbst klären). Geteilte Inhalte bringen keine neuen Follower, nur eigene Beiträge.
+- Profil: Link zu Telegram-Kanal und Kursen; Videos verlinken passende Problemseiten.
+- Auswertung Ende März 2027: neue Follower, Telegram-Beitritte, Vortrags-/Kursanmeldungen, Anfragen → weitermachen oder einstellen.
+
+### 6.2 Telegram – Abonnenten gewinnen
+
+Telegram empfiehlt Kanäle kaum → Wachstum nur über eigene Kontaktpunkte:
+- [ ] Anmeldebestätigung (bereits vorgesehen), E-Mail-Signatur, Danke-Seite nach Kontaktformular, Ende jedes Blogartikels, Kurse-Seite, GBP-Beiträge
+- [ ] QR-Code auf letzter Vortragsfolie und Handout, mit einem Satz Begründung
+- [ ] QR-Code auf Flyern
+- [ ] Instagram-Profil-Link
+- [ ] Beitrittsgrund: **Mitmach-Baustellen** (exklusiv/zuerst im Kanal) – stärkster Köder
+- Realistische Größe: einige Dutzend bis wenige hundert warme Kontakte → gut für Kurse, nicht für Planungsaufträge.
+
+### 6.3 SEO – Kurzfassung (Details: `seo-keywords.md`)
+
+Reihenfolge nach Wirksamkeit × Einfachheit (Auszug):
+1. GBP-Leistungen ergänzen · 2. Startseite Title/Meta/H1 · 3. Pflege & Schnitt (Obstbaumschnitt, Saison jetzt)
+4. Blog Humusaufbau · 5. Blog Waldgarten · 6. Technisches SEO · 7. Blog Naturnaher Garten · 8. Kursseite
+9. **Neue Seite Wildblumenwiese (spätestens Februar live)** · 10. Totholz-/Wildhecke · 11. Gartenteich & Feuchtbiotop
+12. Lead-Magnet Pflanzenliste · 13. Streuobstwiese · 14. Erosionsschutz · 15. Blogartikel · 16. Naturgarten (nach Entscheidung)
+
+Status: Recherche abgeschlossen (29.11.2026), Umsetzung offen. GSC-Vergleich zum Startseiten-Update vom 29.10. fällig (ca. 26.11.–10.12.2026).
+
+## 7. Maßnahmenplan
+
+| # | Maßnahme | Zeitraum | Status |
+|---|---|---|---|
+| 1 | Zielgruppe & Feuerwehr-Problem festlegen (Steckbrief) | Dez 2026 | in Arbeit |
+| 2 | Außenbezeichnung / Positionierungssatz festlegen | Dez 2026 | offen |
+| 3 | Instagram-Account anlegen, Profiltext, erstes Video | Dez 2026 | offen |
+| 4 | Telegram-Kontaktpunkte einbauen (6.2) | Dez 2026 – Jan 2027 | offen |
+| 5 | GSC-Vergleich Startseiten-Update | bis 10.12.2026 | offen |
+| 6 | SEO Phase 1 (Quick Wins) | Dez 2026 – Jan 2027 | offen |
+| 7 | Erste Problemseite (abgestimmt auf Feuerwehr-Problem) | bis Ende Feb 2027 | offen |
+| 8 | Nachfass-Routine nach Erstgesprächen | ab sofort, monatlich | offen |
+| 9 | Eine Kooperation aktiv angehen (z. B. Gartenbauvereine mit konkretem Vortragstitel, Permakultur Institut) | Q1 2027 | offen |
+| 10 | Instagram-Test auswerten | Ende März 2027 | offen |
+
+## 8. Kennzahlen (monatlich festhalten)
+
+| Monat | Anfragen PK | davon über | Erstgespräche | Aufträge | Umsatz PK | Telegram-Abos | Instagram-Follower | GSC Klicks |
+|---|---|---|---|---|---|---|---|---|
+| Dez 2026 | | | | | | | | |
+
+GSC-Ausgangswerte (28.07.–28.10.2026): 74 Klicks, 2.540 Impressionen, CTR 2,9 %, Ø Position 15,6.
+
+## 9. Entscheidungslog
+
+- **08.12.2026:** Kurzfristige Reaktivierung früherer Kunden gestrichen (bereits erledigt).
+- **08.12.2026:** Instagram-Test (3 Monate, eigene Kurzvideos, locker/amateurhaft) beschlossen; Telegram bleibt Bindungskanal.
+- **08.12.2026:** Fremde Inhalte nur über Teilen-Funktionen, kein Re-Upload.
+- **08.12.2026:** Zentrale Marketing-Datei angelegt; Feuerwehr-Prinzip als Leitlinie für Zielgruppenarbeit.
+- **Ende Nov 2026:** Fokus Renaturierung / Bodenaufbau / Wasser; „erst Fokus, dann Lücke“ für Keywords.
+- **Nov 2026:** Permakultur bleibt SEO-Säule; Kundensprache-Seiten ergänzen.
+
+## 10. Bewusst nicht / pausiert
+
+- Bezahlte SEO-Agentur (Kosten > Nutzen bei Nischen-Keywords)
+- Permakultur-Hotline (pausiert)
+- Weitere neue Kanäle (YouTube, Podcast, Buch) – frühestens nach Auswertung des Instagram-Tests
+- Fremde Videos herunterladen und neu hochladen
