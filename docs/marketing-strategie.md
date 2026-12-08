@@ -68,7 +68,14 @@ Stand: 08.12.2026
 - Selbstversorgung: nicht Fokus, nicht aktiv bewerben.
 - Erfahrungen mit Pflicht/Budget (B2B): Ausgleichsfläche für Hallenneubau (dennree, Anfrage an Jonas/Tilia); Stadt Zierenberg (Ökopunkte für gepflanzte Bäume) – ökologisches Pflegekonzept für 10 Beispielflächen, u. a. Maximierung der Baumzahl für Ökopunkte.
 
-**Hypothese Feuerwehr (zu validieren): Ausgleichs- und Ökokontoflächen herstellen und pflegen**
+**Korrektur 08.12.2026:** Vincent will **kein reiner Umsetzungsbetrieb** sein (genug gute Betriebe am Markt). Rolle = Planung/Beratung; Umsetzung vermitteln. → Die Hypothese unten in der Umsetzungs-Variante ist damit weitgehend hinfällig; Ökokontobetreiber als Auftraggeber nur relevant, falls sie Planung/Pflegekonzepte einkaufen.
+
+**Neue Variante A' (zu prüfen): Planung von Ökokonto-/Ausgleichsmaßnahmen** – Maßnahmen- und Pflege-/Entwicklungskonzept, Ökopunkte-Optimierung (wie Zierenberg); Umsetzung durch Tilia/andere.
+- Kunden: Grundbesitzer, die auf eigener Fläche Ökopunkte erzeugen und verkaufen wollen (Natur + Einnahme), Gemeinden mit eigenem Ökokonto.
+- Voraussetzung: Bewertung nach BayKompV (Biotopwertliste) beherrschen – bisher nicht im Angebot, wäre Weiterbildung.
+- Risiko: Ökokonto-Agenturen bieten Grundbesitzern Planung oft als Komplettpaket an; Landschaftsplanungsbüros sind etabliert.
+
+**Ursprüngliche Hypothese (Umsetzungs-Variante, Stand vor Korrektur): Ausgleichs- und Ökokontoflächen herstellen und pflegen**
 - Pflicht mit Kontrolle: Herstellung und Erreichen des Entwicklungsziels sind der Behörde anzuzeigen; Pflegeverpflichtung i. d. R. bis 25 Jahre (§ 10 BayKompV) → wiederkehrender Umsatz.
 - Großes Defizit: laut LBV wird in Bayern etwa jede vierte Ausgleichsfläche gar nicht umgesetzt; LfU-Studie Landkreis Ebersberg mit ähnlich schlechtem Ergebnis → Bedarf an Leuten, die es fachgerecht umsetzen.
 - Passt zu Kompetenz (Pflanzung, Pflegekonzepte, Ökopunkte-Optimierung) und Fokus (Renaturierung, Boden, Wasser) – ohne eigenes Land oder Kapital. Bilanzierung macht der Landschaftsarchitekt, Vincent plant Herstellung/Pflege, Umsetzung über Tilia/Partner.
@@ -231,6 +238,7 @@ GSC-Ausgangswerte (28.07.–28.10.2026): 74 Klicks, 2.540 Impressionen, CTR 2,9 
 - **08.12.2026:** Kurzfristige Reaktivierung früherer Kunden gestrichen (bereits erledigt).
 - **08.12.2026:** Instagram-Test (3 Monate, eigene Kurzvideos, locker/amateurhaft) beschlossen; Telegram bleibt Bindungskanal.
 - **08.12.2026:** Fremde Inhalte nur über Teilen-Funktionen, kein Re-Upload.
+- **08.12.2026:** Kein reiner Umsetzungsbetrieb; Rolle Planung/Beratung. Ausgleich-Hypothese umgestellt auf Variante A' (Planung von Ökokonto-/Ausgleichsmaßnahmen).
 - **08.12.2026:** Nur eine Zielgruppe aktiv bewerben; Wahl zwischen A (Ausgleichsflächen) und B (Privat, Pflegeaufwand) nach Validierungsgesprächen bis ca. Mitte Januar 2027.
 - **08.12.2026:** Markenbotschaft „Hoffnung und Mut – mit Beleg“ festgelegt (v. a. Privatkunden, Instagram, Vorträge).
 - **08.12.2026:** Private Motive (Natur, Pflege) als Wünsche statt Notfälle erkannt; Feuerwehr-Hypothese Ausgleichs-/Ökokontoflächen (B2B) aufgenommen, Privat-Einstieg über „Pflegeaufwand reduzieren“.
