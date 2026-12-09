@@ -8,7 +8,7 @@ Detail-Dateien (hier nur zusammengefasst):
 - `docs/seo-keywords.md` – Keyword-Recherche (Ubersuggest) und SEO-Umsetzungsplan
 - `docs/kurse-und-kanaele.md` – Regeln zu Vorträgen, Kursen, Einwilligungsliste, Telegram-Kanal
 
-Stand: 08.12.2026
+Stand: 09.12.2026
 
 ---
 
@@ -90,7 +90,7 @@ Einordnung:
 - Selbstversorgung: nicht Fokus, nicht aktiv bewerben.
 - Erfahrungen mit Pflicht/Budget (B2B): Ausgleichsfläche für Hallenneubau (dennree, Anfrage an Jonas/Tilia); Stadt Zierenberg (Ökopunkte für gepflanzte Bäume) – ökologisches Pflegekonzept für 10 Beispielflächen, u. a. Maximierung der Baumzahl für Ökopunkte.
 
-**Korrektur 08.12.2026:** Vincent will **kein reiner Umsetzungsbetrieb** sein (genug gute Betriebe am Markt). Rolle = Planung/Beratung; Umsetzung vermitteln. → Die Hypothese unten in der Umsetzungs-Variante ist damit weitgehend hinfällig; Ökokontobetreiber als Auftraggeber nur relevant, falls sie Planung/Pflegekonzepte einkaufen.
+**Korrektur 08.12.2026:** Vincent will **kein reiner Umsetzungsbetrieb** sein (genug gute Betriebe am Markt). Rolle = Planung/Beratung; Umsetzung vermitteln. → Die Hypothese unten in der Umsetzungs-Variante ist damit weitgehend hinfällig; **Ökokontobetreiber als Zielgruppe ausgeschlossen (09.12.2026).**
 
 **Neue Variante A' (zu prüfen): Planung von Ökokonto-/Ausgleichsmaßnahmen** – Maßnahmen- und Pflege-/Entwicklungskonzept, Ökopunkte-Optimierung (wie Zierenberg); Umsetzung durch Tilia/andere.
 - Kunden: Grundbesitzer, die auf eigener Fläche Ökopunkte erzeugen und verkaufen wollen (Natur + Einnahme), Gemeinden mit eigenem Ökokonto.
@@ -123,21 +123,21 @@ Quellen: LBV, Ausgleichsflächen in Bayern (2021); BayKompV § 10 (gesetze-bayer
 | 2 | LA-Büro Goller, Stefan Goller | Landschaftsarchitekt vor Ort, macht Bilanzierung/Grünordnung | Hechenrainer Str. 12, 82449 Uffing · 08846 914473 | offen |
 | 3 | AGL – Arbeitsgruppe für Landnutzungsplanung (Prof. Pröbstl-Haider) | hat Ökokonto Stadtwald Weilheim erstellt | St. Andrästr. 8a, 82398 Etting-Polling · 08802 91091 · office@agl-proebstl.de (Stand 2017) | offen |
 | 4 | Stadt Weilheim (Stadtbauamt / Klimaschutzmanagement) | Stadt führt eigenes Ökokonto | 0881 682-0 · klimaschutz@weilheim.bayern.de, 0881 682-4400 (Stand 2023) | offen |
-| 5 | Gewerbliche Ökokontobetreiber: SchoHa GmbH (Greifenberg) oder ÖkoAgentur Bayern (BBV LandSiedlung, München) | müssen Flächen herstellen und i. d. R. 25 Jahre pflegen → brauchen Umsetzer | SchoHa: Hauptstraße 46, 86926 Greifenberg (Tel. über Website/Impressum) · ÖkoAgentur: Karolinenplatz 2, 80333 München, Dr. Tobias Zehetmair 089 590682949 (Stand unklar) | offen |
+| ~~5~~ | ~~Gewerbliche Ökokontobetreiber (SchoHa, ÖkoAgentur Bayern)~~ | als Zielgruppe ausgeschlossen (09.12.2026) | – | entfällt |
 | opt. | Planungsbüro U-Plan, Königsdorf | Landschaftsplanung/Umweltberichte für Gemeinden im Landkreis | 08179 925540 · mail@buero-u-plan.de (Stand 2016) | – |
 
 **Begriff:** „Herstellung“ (BayKompV) = Umsetzung der geplanten Maßnahme vor Ort (Boden, Pflanzung, Ansaat, Wasserelemente). Bilanzierung und Maßnahmenplan macht i. d. R. der Landschaftsarchitekt. Mögliche Rolle Vincent: Ausführungs-/Pflanzplanung + Umsetzung (mit Tilia) + Pflege- und Entwicklungskonzept + Pflege/Kontrolle über die Jahre.
 
 **Was die Validierung klären soll (3 Fragen):**
 1. Bedarf: Gibt es hier genug Ausgleichs-/Ökokontoflächen, die schlecht umgesetzt oder gepflegt werden?
-2. Zugang: Wer zahlt und entscheidet (Bauherr, Gemeinde, Ökokontobetreiber, Landschaftsarchitekt), und über wen komme ich an die Aufträge?
+2. Zugang: Wer zahlt und entscheidet (Bauherr, Gemeinde, Landschaftsarchitekt), und über wen komme ich an die Aufträge?
 3. Eintritt: Was muss ich vorweisen, um beauftragt zu werden, und zu welchen Preisen?
 
 **Schreibtisch-Recherche (ohne Anruf, klärt v. a. Frage 1 und teilweise 2):**
 - Ökoflächenkataster im UmweltAtlas Bayern: Anzahl/Lage der Ausgleichs- und Ökokontoflächen im Landkreis
 - Bebauungspläne/Umweltberichte der Gemeinden: welche Ausgleichsmaßnahmen, welche Planungsbüros
 - Ausschreibungsportale (auftraege.bayern.de, TED): Schnellsuche 08.12.2026 ergab keine eigenen Ausschreibungen für Ausgleichsflächen im Landkreis (Einschätzung: kleine Aufträge werden eher direkt vergeben oder stecken in größeren GaLaBau-Losen)
-- Fragen 2 und 3 (zahlt jemand **mir** dafür?) lassen sich nur im Gespräch klären → Anrufe auf 2 reduzierbar: ein Ökokontobetreiber + ein Landschaftsarchitekt.
+- Fragen 2 und 3 (zahlt jemand **mir** dafür?) lassen sich nur im Gespräch klären → Anrufe auf 2 reduzierbar: ein Landschaftsarchitekt (Goller) + UNB (Ökokontobetreiber ausgeschlossen, 09.12.2026).
 
 **Ablauf:** Erst Jonas. Dann anrufen (nicht nur mailen), um 20 Minuten bitten; Mail nur als Vorbereitung/Nachgang. Es ist ein **Recherchegespräch, kein Verkauf**.
 
@@ -241,6 +241,26 @@ Reihenfolge nach Wirksamkeit × Einfachheit (Auszug):
 
 Status: Recherche abgeschlossen (29.11.2026), Umsetzung offen. GSC-Vergleich zum Startseiten-Update vom 29.10. fällig (ca. 26.11.–10.12.2026).
 
+### 6.5 Content-Prinzip: Wissen offen teilen (09.12.2026)
+
+**Entscheidung:** Wissen und Inhalte möglichst offen und kostenlos teilen statt schützen. Begründung: Nachfrage nach Wissen ist groß, nach Dienstleistung klein (SEO-Daten); offenes Wissen schafft Vertrauen und filtert passende Kunden vor. Leute zahlen nicht für Information, sondern für Anwendung auf ihre Fläche, Urteil, Verantwortung und gesparte Zeit/Fehlversuche. Vorbild: Marcus Sheridan, „They Ask, You Answer“ (jede Kundenfrage offen auf der Website beantworten, auch Preise und Nachteile).
+
+**Grenze – gratis vs. bezahlt:**
+- Gratis = 1 : viele (einmal erstellt, für alle): Blog/Problemseiten, Videos, Vorträge, Pflanzenliste, Checklisten (z. B. „Fläche selbst einschätzen“).
+- Bezahlt = 1 : 1 oder begleitet: Flächen-Check, Beratung, Planung, Planungskurs (Struktur, Begleitung, Feedback).
+- Wissen verschenken ≠ Zeit verschenken: keine kostenlose Einzelberatung über das Erstgespräch (30 Min.) hinaus.
+
+**Umsetzung (kein neuer Kanal, Prinzip für bestehende Kanäle):**
+- Fragenliste führen: jede Frage aus Erstgesprächen, Vorträgen, Anfragen notieren → jede wird offen beantwortet, auch unbequeme (Kosten, wann sich Planung nicht lohnt, was schiefgeht).
+- Ein Kernstück, mehrfach verwerten: Blog-/Problemseite → 2–3 Instagram-Videos → Telegram-Beitrag → Vortragsthema.
+- Jedes Stück endet mit genau einer Handlungsaufforderung (Telegram, Kurs oder Erstgespräch); Wirkung in Kennzahlen (Abschnitt 8) festhalten.
+- Zeitbudget: im Rahmen der Wochenroutine (Instagram + Website/SEO-Baustein), keine zusätzlichen Stunden.
+- Erstes Stück: Wildblumenwiese-Seite als vollständige Gratis-Anleitung (SEO-Plan Nr. 9, spätestens Februar).
+
+**Risiken:**
+- Content als Ersatz für Akquise („Erst verkaufen, dann bauen“ gilt weiter) – wirkt mittelfristig, löst nicht das Januar-Minimum.
+- Gratis-Inhalte ziehen v. a. Selbermacher an → bewusst als Kurskunden ansprechen (stützt zugleich die Entscheidung Planung vs. Bildung im Juni 2027).
+
 ## 6.4 Marketing- & Werbeplan Dez 2026 – Mai 2027 (Stand 08.12.2026)
 
 **Ausgangspunkt:** Zielgruppe B (private Grundbesitzer 0,5–5 ha, keine Landwirte; wollen weniger Pflege **und** etwas Sinnvolles für die Natur). Botschaft: Schmerz vorne (Pflegeaufwand, Trockenheit/Starkregen), Haltung Hoffnung & Mut mit Beleg. Rolle: Planung/Beratung, Umsetzung vermittelt (Tilia/Partner). Zweites Standbein: Kurse. Minimum 2.600 €/Monat ab Jan 2027, Ziel 5.000 €/Monat.
@@ -335,6 +355,8 @@ GSC-Ausgangswerte (28.07.–28.10.2026): 74 Klicks, 2.540 Impressionen, CTR 2,9 
 
 ## 9. Entscheidungslog
 
+- **09.12.2026:** Content-Prinzip „Wissen offen teilen“ beschlossen (6.5): gratis 1 : viele, bezahlt 1 : 1/begleitet.
+- **09.12.2026:** Ökokontobetreiber als Zielgruppe ausgeschlossen; Validierung nur noch über Landschaftsarchitekt/UNB/Gemeinde.
 - **08.12.2026:** Kurzfristige Reaktivierung früherer Kunden gestrichen (bereits erledigt).
 - **08.12.2026:** Instagram-Test (3 Monate, eigene Kurzvideos, locker/amateurhaft) beschlossen; Telegram bleibt Bindungskanal.
 - **08.12.2026:** Fremde Inhalte nur über Teilen-Funktionen, kein Re-Upload.
