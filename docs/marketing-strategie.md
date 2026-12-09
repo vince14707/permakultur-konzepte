@@ -276,7 +276,7 @@ Kein warmer Bestand → neue Kontakte erzeugen. Vorträge sind der nachweislich 
 
 | Maßnahme | Kanal | Aufwand | Ziel |
 |---|---|---|---|
-| Obstbaumschnitt & Gehölzpflege anbieten (lokal, schnell) | GBP-Beitrag + Angebot, Pflege-&-Schnitt-Seite, nebenan.de, Kleinanzeigen (Dienstleistung, Region), Aushang Hofläden/Gemeindeblatt, KG-Weiterleitungen | 3–4 Std. einmalig | erste Schnittaufträge bis März |
+| Obstbaumschnitt & Gehölzpflege anbieten (lokal, schnell) | GBP-Beitrag + Angebot, Pflege-&-Schnitt-Seite, nebenan.de, Kleinanzeigen (Dienstleistung, Region), Aushang Hofläden/Gemeindeblatt, KG-Weiterleitungen | 3–4 Std. einmalig | erste Schnittaufträge bis März · **erst nach Neudefinition der Preise/Pakete** (Veröffentlichung nach Abschluss der laufenden Planung, spätestens Anfang Jan) |
 | 1 Online-Themenvortrag im Januar als Pipeline-Motor; am Ende: QR/Telegram live beitreten lassen, Planungskurs März mit Frühbucherpreis, Flächen-Check | Telegram-Kanal, regionale Telegram-Gruppen, GBP-Veranstaltung, Presse | 4 Std. + Vorträge | 10–20 Teilnehmer, Kursanmeldungen |
 | Planungskurs März füllen (Frühbucher bis 31.01.) | Vorträge, Telegram, Permakultur-Institut-Kurskalender, Gartenbauvereine (Referentenverzeichnis), Presse | 2–3 Std. | mind. 4 TN; sonst Absage bis 22.02. |
 | Pressemitteilung (Vortrag + Planungskurs) | Weilheimer Tagblatt, Kreisbote Weilheim & Schongau (einzeln) | 1–2 Std. | regionale Reichweite, kostenlos |
