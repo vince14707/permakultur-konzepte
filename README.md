@@ -41,6 +41,14 @@ Push auf `main` = live. Cloudflare führt automatisch aus:
 Schlägt der Build fehl (z. B. Baustein fehlt), bleibt die bisherige Version online.
 Nicht veröffentlicht werden: `tools/`, `partials/`, `build.py`, `README.md`.
 
+## Spam-Schutz (automatisch)
+
+`build.py` schützt bei jedem Build alle Seiten, auch neue:
+
+- **E-Mail-Adressen** `@permakultur-konzepte.de` (Liste `OWN_DOMAINS` in `build.py`) werden im veröffentlichten Code versteckt. Besucher sehen sie normal und können sie anklicken, einfache Bots finden sie nicht. Adressen einfach ganz normal in HTML/JS schreiben.
+- **Formulare:** Jedes `<form>` bekommt ein unsichtbares Fangfeld `_gotcha`; Formspree verwirft Einsendungen, in denen es ausgefüllt ist. Zusätzlich lehnt das Kontaktformular Absenden innerhalb von 3 Sekunden nach dem Laden ab (`assets/main.js`).
+- Bleibt irgendwo eine Adresse lesbar, bricht der Build ab (alte Version bleibt online).
+
 ## Lokal ansehen
 
 ```

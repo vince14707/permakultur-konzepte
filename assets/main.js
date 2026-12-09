@@ -228,12 +228,21 @@ document.addEventListener('DOMContentLoaded', function(){
 });
 
 /* ===== FORMULAR ABSENDEN ===== */
+// Spam-Schutz: Bots senden meist sofort nach dem Laden ab
+var KF_LOADED = Date.now();
 function sendKForm(e){
   e.preventDefault();
   var form = document.getElementById('kForm');
   var msg  = document.getElementById('kfMsg');
   var data = new FormData(form);
   msg.style.display = 'none';
+  if (Date.now() - KF_LOADED < 3000) {
+    msg.style.display='block';
+    msg.style.padding='1rem';
+    msg.style.borderRadius='6px';
+    msg.textContent='Bitte prüfe deine Angaben kurz und sende dann erneut.';
+    return;
+  }
 
   fetch('https://formspree.io/f/xbdpzkye', {
     method:'POST', body:data, headers:{'Accept':'application/json'}
