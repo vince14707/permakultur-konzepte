@@ -199,6 +199,14 @@ footer{background:var(--green);color:white;padding:2.5rem 3rem;display:flex;alig
 .sources-t{font-size:0.68rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--text-light);font-weight:500;margin-bottom:0.6rem;}
 .article-body .sources li{font-size:0.8rem;line-height:1.6;}
 .hamburger{display:none;}.mobile-menu{display:none;}@media(max-width:900px){.nl:not(.cta):not(.hamburger){display:none;}.hamburger{display:flex !important;font-size:1.3rem;background:none;border:1px solid rgba(28,74,42,0.2);border-radius:6px;cursor:pointer;color:var(--text);padding:0.3rem 0.6rem;line-height:1;}.mobile-menu{display:none;position:absolute;top:100%;left:0;right:0;background:white;border-bottom:2px solid rgba(28,74,42,0.1);z-index:200;flex-direction:column;padding:0.5rem 0;box-shadow:0 8px 24px rgba(0,0,0,0.1);}.mobile-menu.open{display:flex;}.mobile-menu a{display:block;padding:0.9rem 1.5rem;font-size:0.9rem;font-family:'Jost',sans-serif;color:var(--text);text-decoration:none;border-bottom:1px solid rgba(28,74,42,0.06);}.mobile-menu a:last-child{border-bottom:none;color:var(--green);font-weight:500;}.mobile-menu a:hover{background:var(--cream);}}@media(max-width:420px){.nav-brand{font-size:0.9rem;}.nl.cta{padding:0.5rem 0.8rem;font-size:0.72rem;white-space:nowrap;}.nav-logo img{height:40px !important;}}
+/* Infokasten am Artikelende */
+.article-info{background:var(--cream-dark);border-left:4px solid var(--amber);border-radius:8px;padding:1.8rem 2rem;margin-top:4rem;}
+.article-info .ai-label{font-size:0.72rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--green-light);font-weight:500;margin-bottom:0.5rem;}
+.article-info h3{font-family:'Playfair Display',serif;font-size:1.3rem;color:var(--green);margin-bottom:0.6rem;line-height:1.3;}
+.article-info h3 em{font-style:italic;color:var(--amber);}
+.article-info p{font-size:0.92rem;color:var(--text-mid);line-height:1.75;margin-bottom:0.9rem;}
+.article-info .ai-cta{font-size:0.88rem;color:var(--text-mid);margin-bottom:1.1rem;}
+.article-info .btn-a{padding:0.6rem 1.4rem;font-size:0.85rem;box-shadow:none;}
 </style>
 
 </head>
@@ -517,10 +525,12 @@ footer{background:var(--green);color:white;padding:2.5rem 3rem;display:flex;alig
 
   </div>
 
-  <div class="article-cta">
-    <h3>Boden aufbauen, statt jedes<br><em>Jahr nachzudüngen?</em></h3>
-    <p>Ich plane Flächen so, dass der Boden von selbst Humus aufbaut, mehr Wasser speichert und mit jedem Jahr weniger Pflege braucht. Im kostenlosen Erstgespräch klären wir, was auf deiner Fläche möglich ist – vor Ort oder online.</p>
-    <a class="btn-a" href="/kontakt/?anliegen=planung">Kostenloses Erstgespräch anfragen →</a>
+  <div class="article-info">
+    <div class="ai-label">Aus der Praxis · Bodenaufbau</div>
+    <h3>Boden aufbauen, statt immer wieder <em>nachzudüngen?</em></h3>
+    <p>Mit der richtigen Planung baut die Fläche von selbst Humus auf, speichert Wasser und braucht mit jedem Jahr weniger Pflege.</p>
+    <p class="ai-cta">Im kostenlosen Erstgespräch (30 Minuten) klären wir, was auf deiner Fläche möglich ist.</p>
+    <a class="btn-a" href="/kontakt/?anliegen=planung">Erstgespräch anfragen →</a>
   </div>
 
 </div>

@@ -98,6 +98,14 @@ footer{background:var(--green);color:white;padding:2.5rem 3rem;display:flex;alig
 .ft-r{font-size:0.75rem;color:rgba(255,255,255,0.4);text-align:right;line-height:1.6;}
 @media(max-width:900px){nav{padding:1rem 1.5rem;}.nav-sub{display:none;}.nav-links{gap:1rem;}.nl{font-size:0.75rem;}.article-hero{padding:3.5rem 1.5rem 3rem;}.article-wrap{padding:3rem 1.2rem 5rem;}footer{flex-direction:column;padding:2rem 1.5rem;text-align:center;}.ft-r{text-align:center;}}
 .hamburger{display:none;}.mobile-menu{display:none;}@media(max-width:900px){.nl:not(.cta):not(.hamburger){display:none;}.hamburger{display:flex !important;font-size:1.3rem;background:none;border:1px solid rgba(28,74,42,0.2);border-radius:6px;cursor:pointer;color:var(--text);padding:0.3rem 0.6rem;line-height:1;}.mobile-menu{display:none;position:absolute;top:100%;left:0;right:0;background:white;border-bottom:2px solid rgba(28,74,42,0.1);z-index:200;flex-direction:column;padding:0.5rem 0;box-shadow:0 8px 24px rgba(0,0,0,0.1);}.mobile-menu.open{display:flex;}.mobile-menu a{display:block;padding:0.9rem 1.5rem;font-size:0.9rem;font-family:'Jost',sans-serif;color:var(--text);text-decoration:none;border-bottom:1px solid rgba(28,74,42,0.06);}.mobile-menu a:last-child{border-bottom:none;color:var(--green);font-weight:500;}.mobile-menu a:hover{background:var(--cream);}}@media(max-width:420px){.nav-brand{font-size:0.9rem;}.nl.cta{padding:0.5rem 0.8rem;font-size:0.72rem;white-space:nowrap;}.nav-logo img{height:40px !important;}}
+/* Infokasten am Artikelende */
+.article-info{background:var(--cream-dark);border-left:4px solid var(--amber);border-radius:8px;padding:1.8rem 2rem;margin-top:4rem;}
+.article-info .ai-label{font-size:0.72rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--green-light);font-weight:500;margin-bottom:0.5rem;}
+.article-info h3{font-family:'Playfair Display',serif;font-size:1.3rem;color:var(--green);margin-bottom:0.6rem;line-height:1.3;}
+.article-info h3 em{font-style:italic;color:var(--amber);}
+.article-info p{font-size:0.92rem;color:var(--text-mid);line-height:1.75;margin-bottom:0.9rem;}
+.article-info .ai-cta{font-size:0.88rem;color:var(--text-mid);margin-bottom:1.1rem;}
+.article-info .btn-a{padding:0.6rem 1.4rem;font-size:0.85rem;box-shadow:none;}
 </style>
 </head>
 <body>
@@ -144,10 +152,12 @@ footer{background:var(--green);color:white;padding:2.5rem 3rem;display:flex;alig
 <p>Mulch aus gehäckseltem Schnittgut oder Laub ist dabei nicht nur Erosionsschutz. Er füttert das Bodenleben, das seinerseits die Porosität des Bodens erhält – und damit die Versickerungsleistung. Wer diesen Kreislauf einmal in Gang gesetzt hat, merkt, dass der Hang nach ein paar Jahren deutlich mehr Wasser aufnimmt als zuvor. Das ist kein Zufall, sondern das Ergebnis <a href="/blog/humusaufbau-grundlagen/" style="color:var(--green);">aufgebauter Bodenstruktur</a>.</p>
 <p>Ein Hanggrundstück fordert anfangs mehr Planung als eine ebene Fläche. Aber wer das Wasser als Ressource begreift und nicht als Problem, hat schnell ein System, das selbst in trockenen Phasen robuster bleibt als jeder bewässerte Flachgarten.</p>
   </div>
-  <div class="article-cta">
-    <h3>Wasser auf deinem<br><em>Hang halten?</em></h3>
-    <p>Erosion, abfließender Starkregen, trockene Sommer: Ich plane die Begrünung und Renaturierung von Hängen so, dass Gehölze und Boden das Wasser dauerhaft halten – ohne aufwändige Technik und mit wenig Pflege, sobald die Pflanzung angewachsen ist.</p>
-    <a class="btn-a" href="/kontakt/?anliegen=planung">Kostenloses Erstgespräch anfragen →</a>
+  <div class="article-info">
+    <div class="ai-label">Aus der Praxis · Wasserrückhalt</div>
+    <h3>Wasser auf deiner Fläche <em>halten?</em></h3>
+    <p>Überschwemmungen, Erosion durch abfließenden Starkregen, Dürre im Sommer: Vieles davon hängt mit einem gestörten Wasserkreislauf zusammen. Viele kleine Schwammgärten und Schwammlandschaften können zusammen mit dem richtigen Bewirtschaftungskonzept das Klima ganzer Regionen verbessern. Beispiele weltweit zeigen: Wo Landschaften wieder Wasser speichern, führen sogar versiegte Bäche wieder dauerhaft Wasser.</p>
+    <p class="ai-cta">Im kostenlosen Erstgespräch (30 Minuten) klären wir, was auf deiner Fläche möglich ist.</p>
+    <a class="btn-a" href="/kontakt/?anliegen=planung">Erstgespräch anfragen →</a>
   </div>
 </div>
 <!-- @include blog-footer -->
