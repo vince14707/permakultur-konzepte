@@ -96,19 +96,30 @@
       <div class="kf-section" id="kf-block-baeume" style="display:none;">
         <h2>Deine Bäume</h2>
         <div class="ff">
-          <label for="kf-baeume">Wie viele Obstbäume? (ungefähr)</label>
-          <input type="text" id="kf-baeume" name="baeume" placeholder="z.B. 6 Apfelbäume, 2 Kirschen">
+          <label for="kf-baeume">Welche Bäume und wie viele?</label>
+          <textarea id="kf-baeume" name="baeume" rows="3" placeholder="z.B. 4 Apfelbäume (ca. 5 m hoch), 2 Kirschen, 1 junger Zwetschgenbaum"></textarea>
         </div>
         <div class="ff">
-          <label style="display:flex;gap:0.5rem;align-items:flex-start;font-weight:400;cursor:pointer;">
-            <input type="checkbox" id="kf-festpreis" name="festpreis" value="ja" style="width:auto;margin-top:0.25rem;">
-            <span>Ich möchte vorab einen Festpreis anhand von Fotos.</span>
-          </label>
+          <label for="kf-zustand">Wann wurden sie zuletzt geschnitten?</label>
+          <select id="kf-zustand" name="zuletzt_geschnitten">
+            <option value="">– bitte wählen –</option>
+            <option value="letzter Winter">Letzten Winter</option>
+            <option value="vor 2-5 Jahren">Vor 2–5 Jahren</option>
+            <option value="vor mehr als 5 Jahren">Vor mehr als 5 Jahren</option>
+            <option value="weiß nicht">Weiß ich nicht</option>
+          </select>
+        </div>
+        <div class="ff">
+          <label>Optionen</label>
+          <label style="display:flex;gap:0.5rem;align-items:flex-start;font-weight:400;cursor:pointer;margin-bottom:0.4rem;"><input type="checkbox" id="kf-opt-festpreis" name="festpreis" value="ja" style="width:auto;margin-top:0.25rem;"><span>Festpreis vorab anhand von Fotos</span></label>
+          <label style="display:flex;gap:0.5rem;align-items:flex-start;font-weight:400;cursor:pointer;margin-bottom:0.4rem;"><input type="checkbox" id="kf-opt-hecke" name="benjeshecke_totholz" value="ja" style="width:auto;margin-top:0.25rem;"><span>Benjeshecke oder Totholz-Biotop aus dem Schnittgut</span></label>
+          <label style="display:flex;gap:0.5rem;align-items:flex-start;font-weight:400;cursor:pointer;margin-bottom:0.4rem;"><input type="checkbox" id="kf-opt-sammel" name="sammeltermin" value="ja" style="width:auto;margin-top:0.25rem;"><span>Sammeltermin mit Nachbarn</span></label>
+          <label style="display:flex;gap:0.5rem;align-items:flex-start;font-weight:400;cursor:pointer;margin-bottom:0.4rem;"><input type="checkbox" id="kf-opt-jahr" name="jahrespflege" value="ja" style="width:auto;margin-top:0.25rem;"><span>Jahrespflege – jedes Jahr zur Schnittzeit melden</span></label>
         </div>
         <div class="ff">
           <label for="kf-fotos">Link zu Fotos (optional)</label>
           <input type="url" id="kf-fotos" name="fotos" placeholder="Google Drive, Dropbox, WeTransfer …">
-          <div class="hint">Oder einfach nach meiner Antwort per E-Mail oder Messenger schicken. Am besten ein Foto pro Baum, ganzer Baum von etwas weiter weg.</div>
+          <div class="hint">Oder nach meiner Antwort per E-Mail oder Messenger schicken – am besten ein Foto pro Baum, ganzer Baum von etwas weiter weg.</div>
         </div>
       </div>
 

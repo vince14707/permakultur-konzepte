@@ -138,7 +138,7 @@ document.addEventListener('keydown',function(e){
 var LS_KEY = 'pk_anfrage_v1';
 var kfFields = ['kf-anliegen','kf-name','kf-email','kf-tel','kf-ort','kf-groesse',
                 'kf-wuensche','kf-ressourcen','kf-grenzen','kf-besonderheiten',
-                'kf-dateien','kf-freitext','kf-baeume','kf-fotos'];
+                'kf-dateien','kf-freitext','kf-baeume','kf-zustand','kf-fotos'];
 
 /* ===== DYNAMISCHE FORMULARFELDER ===== */
 function updateFormFields(){
