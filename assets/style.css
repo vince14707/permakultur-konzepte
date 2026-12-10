@@ -453,3 +453,13 @@ a.btn-sm,a.ws-lnk{display:inline-block;text-decoration:none;}
 .kd-body{margin-top:0.6rem;background:white;border:1px solid rgba(28,74,42,0.1);border-radius:10px;box-shadow:0 2px 12px rgba(28,74,42,0.05);padding:1.1rem 1.5rem 0.6rem;font-size:0.82rem;color:var(--text-light);line-height:1.65;font-weight:300;}
 .kd-body p{margin:0 0 0.6rem;}
 .kd-body strong{color:var(--text);font-weight:500;}
+
+/* Klappbare Infos (Leistungen) */
+.l-more{margin-top:1rem;font-size:0.82rem;color:var(--text-mid);}
+.l-more details{border-top:1px solid rgba(28,74,42,0.15);}
+.l-more details:last-child{border-bottom:1px solid rgba(28,74,42,0.15);}
+.l-more summary{cursor:pointer;list-style:none;padding:0.6rem 0;color:var(--green);font-weight:500;display:flex;justify-content:space-between;align-items:center;}
+.l-more summary::-webkit-details-marker{display:none;}
+.l-more summary::after{content:'+';font-size:1.1rem;line-height:1;color:var(--amber);}
+.l-more details[open] summary::after{content:'–';}
+.l-more ul{padding-left:1.1rem;margin:0 0 0.8rem;line-height:1.6;}
