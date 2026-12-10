@@ -138,7 +138,7 @@ nav{position:sticky;top:0;z-index:200;background:rgba(245,240,228,0.96);backdrop
 .ws-main{grid-column:1/-1;border-color:var(--green);}
 .ws-q{font-family:'Playfair Display',serif;font-size:1.2rem;color:var(--text);margin-bottom:0.4rem;line-height:1.3;}
 .ws-s{font-size:0.85rem;color:var(--text-mid);line-height:1.7;font-weight:300;flex:1;}
-.ws-tl{display:grid;grid-template-columns:1fr 1.5fr 1fr 2fr;width:100%;margin:1.2rem 0 0.4rem;}
+.ws-tl{display:grid;grid-template-columns:1fr 1.3fr 1.5fr 1fr 2fr;width:100%;margin:1.2rem 0 0.4rem;}
 .ws-bar{display:flex;flex-direction:column;}
 .ws-bar b{display:flex;align-items:center;gap:0.4rem;height:42px;padding:0 0.8rem;color:white;font-weight:500;font-size:0.85rem;border-right:2px solid white;}
 .ws-bar:first-child b{border-radius:6px 0 0 6px;}
