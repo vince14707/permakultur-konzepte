@@ -138,7 +138,7 @@ document.addEventListener('keydown',function(e){
 var LS_KEY = 'pk_anfrage_v1';
 var kfFields = ['kf-anliegen','kf-name','kf-email','kf-tel','kf-ort','kf-groesse',
                 'kf-wuensche','kf-ressourcen','kf-grenzen','kf-besonderheiten',
-                'kf-dateien','kf-freitext'];
+                'kf-dateien','kf-freitext','kf-baeume','kf-fotos'];
 
 /* ===== DYNAMISCHE FORMULARFELDER ===== */
 function updateFormFields(){
@@ -154,6 +154,7 @@ function updateFormFields(){
   var grenzen      = document.getElementById('kf-block-grenzen');
   var besonderh    = document.getElementById('kf-block-besonderheiten');
   var dateien      = document.getElementById('kf-block-dateien');
+  var baeume       = document.getElementById('kf-block-baeume');
 
   // Standard: alles ausblenden
   flaeche.style.display    = 'none';
@@ -163,6 +164,7 @@ function updateFormFields(){
   grenzen.style.display    = 'none';
   besonderh.style.display  = 'none';
   dateien.style.display    = 'none';
+  if(baeume) baeume.style.display = 'none';
 
   if(v === 'planung' || v === 'umsetzung'){
     flaeche.style.display    = 'block';
@@ -178,6 +180,7 @@ function updateFormFields(){
     // keine Ressourcen/Grenzen/Besonderheiten
   } else if(v === 'schnitt' || v === 'pflege'){
     flaeche.style.display    = 'block';
+    if(v === 'schnitt' && baeume) baeume.style.display = 'block';
     // nur Ort, kein Größe, kein Projektblock
   } else if(v === 'kurs' || v === 'sonstiges'){
     // nur Freitext reicht
