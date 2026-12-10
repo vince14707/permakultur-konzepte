@@ -463,3 +463,5 @@ a.btn-sm,a.ws-lnk{display:inline-block;text-decoration:none;}
 .l-more summary::after{content:'+';font-size:1.1rem;line-height:1;color:var(--amber);}
 .l-more details[open] summary::after{content:'–';}
 .l-more ul{padding-left:1.1rem;margin:0 0 0.8rem;line-height:1.6;}
+
+.l-tax{font-size:0.72rem;color:rgba(255,255,255,0.75);margin-top:0.15rem;}
