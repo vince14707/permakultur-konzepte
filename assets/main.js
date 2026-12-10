@@ -178,7 +178,7 @@ function updateFormFields(){
     flaeche.style.display    = 'block';
     projekt.style.display    = 'block';
     // keine Ressourcen/Grenzen/Besonderheiten
-  } else if(v === 'schnitt' || v === 'pflege'){
+  } else if(v === 'schnitt'){
     flaeche.style.display    = 'block';
     if(v === 'schnitt' && baeume) baeume.style.display = 'block';
     // nur Ort, kein Größe, kein Projektblock

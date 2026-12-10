@@ -10,7 +10,7 @@
   if(!h) return;
   var m = {leistungen:'/leistungen/', kurse:'/kurse/', ueber:'/ueber-mich/', analyse:'/kontakt/',
            impressum:'/impressum/', datenschutz:'/datenschutz/'};
-  var a = ['planung','umsetzung','beratung','schnitt','pflege','kurs','sonstiges'];
+  var a = ['planung','umsetzung','beratung','schnitt','kurs','sonstiges'];
   if(m[h]){ location.replace(m[h]); return; }
   if(h.indexOf('analyse-') === 0 && a.indexOf(h.slice(8)) !== -1){
     location.replace('/kontakt/?anliegen=' + h.slice(8));
@@ -20,7 +20,7 @@
 <!-- @include head -->
 <title>Permakultur Design & Beratung – Vincent Hahn | Weilheim & Oberbayern</title>
 <meta name="description" content="Permakultur-Planung, Beratung & ökologischer Gartenbau in Weilheim, Oberbayern & Allgäu – für Gärten, die sich selbst tragen. Kostenloses Erstgespräch.">
-<meta name="keywords" content="Permakultur, Permakultur Design, Permakultur Beratung, Permakultur Planung, ökologischer Gartenbau, Naturgarten, Biotopanlage, regenerative Landschaftsgestaltung, Permakultur Oberbayern, Permakultur Allgäu, Permakultur Bayern, Obstbaumschnitt, Gartenpflege Weilheim, Permakultur Konzept, Permakultur Trockenheit, Dürre resilienter Garten, mediterrane Permakultur, Permakultur Südeuropa, Wassermanagement trockene Böden">
+<meta name="keywords" content="Permakultur, Permakultur Design, Permakultur Beratung, Permakultur Planung, ökologischer Gartenbau, Naturgarten, Biotopanlage, regenerative Landschaftsgestaltung, Permakultur Oberbayern, Permakultur Allgäu, Permakultur Bayern, Obstbaumschnitt, Permakultur Konzept, Permakultur Trockenheit, Dürre resilienter Garten, mediterrane Permakultur, Permakultur Südeuropa, Wassermanagement trockene Böden">
 <meta name="author" content="Vincent Hahn">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://permakultur-konzepte.de">
@@ -150,10 +150,10 @@
           <button class="ws-lnk ws-out" data-cal-link="pkkonzepte/beratung" data-cal-namespace="beratung" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'>Beratungstermin buchen →</button>
         </div>
         <div class="ws-c">
-          <div class="ws-q">Mein Garten braucht Pflege oder Schnitt.</div>
-          <div class="ws-s">Obstbaumschnitt, Gehölz- und Gartenpflege in Oberbayern &amp; Allgäu.</div>
-          <div class="ws-pr">Schnitt 65 €/Std. · Pflege 45 €/Std.</div>
-          <a class="ws-lnk ws-out" href="tel:+4917620538550">Anrufen →</a>
+          <div class="ws-q">Meine Obstbäume brauchen einen Schnitt.</div>
+          <div class="ws-s">Naturnaher Obstbaumschnitt in Oberbayern &amp; Allgäu – meist 25–50 € pro Baum, auf Wunsch zum Festpreis.</div>
+          <div class="ws-pr">65 €/Std.</div>
+          <a class="ws-lnk ws-out" href="/kontakt/?anliegen=schnitt">Obstbaumschnitt anfragen →</a>
         </div>
       </div>
     </div>
