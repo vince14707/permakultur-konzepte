@@ -478,3 +478,5 @@ a.btn-sm,a.ws-lnk{display:inline-block;text-decoration:none;}
 .l-more .l-stepnum{position:static;display:inline-flex;align-items:center;justify-content:center;width:1.4rem;height:1.4rem;border-radius:50%;background:var(--green);color:#fff;font-size:0.75rem;}
 .l-more .l-callout{border-left:3px solid var(--amber);padding:0.4rem 0 0.4rem 0.8rem;margin:0 0 0.9rem;font-weight:500;color:var(--green);font-size:0.88rem;line-height:1.6;}
 .l-more .l-opt-main{border-color:var(--green);background:rgba(28,74,42,0.06);}
+.l-more .l-price{display:flex;flex-direction:column;align-items:flex-end;text-align:right;}
+.l-more .l-price small{font-size:0.7rem;font-weight:400;color:var(--text-light);margin-top:0.1rem;}
