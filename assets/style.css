@@ -467,3 +467,11 @@ a.btn-sm,a.ws-lnk{display:inline-block;text-decoration:none;}
 .l-sub{font-size:0.72rem;color:rgba(255,255,255,0.75);margin-top:0.15rem;}
 .l-tax{font-size:0.6rem;color:rgba(255,255,255,0.4);margin-top:0.1rem;letter-spacing:0.02em;}
 .lc p.l-fine{font-size:0.72rem;line-height:1.5;color:var(--text-light);margin-top:0.6rem;}
+
+/* Bestandsaufnahme-Optionen im Klappfeld */
+.l-more .l-step{font-weight:500;color:var(--text-dark,#2a2a2a);margin:0.2rem 0 0.8rem;}
+.l-more .l-opt{border:1px solid rgba(28,74,42,0.15);border-radius:8px;padding:0.8rem 1rem 0.2rem;margin-bottom:0.8rem;background:rgba(255,255,255,0.4);}
+.l-more .l-opt-h{display:flex;justify-content:space-between;font-weight:500;color:var(--green);margin-bottom:0.4rem;}
+.l-more .l-opt-h span:last-child{color:var(--amber);}
+.l-more .l-opt ul{margin:0 0 0.6rem;}
+.l-more .l-more-p{font-size:0.82rem;line-height:1.65;margin:0 0 0.8rem;}
