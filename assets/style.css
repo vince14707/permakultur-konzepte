@@ -480,3 +480,6 @@ a.btn-sm,a.ws-lnk{display:inline-block;text-decoration:none;}
 .l-more .l-opt-main{border-color:var(--green);background:rgba(28,74,42,0.06);}
 .l-more .l-price{display:flex;flex-direction:column;align-items:flex-end;text-align:right;}
 .l-more .l-price small{font-size:0.7rem;font-weight:400;color:var(--text-light);margin-top:0.1rem;}
+.ws-full{grid-column:1/-1;flex-direction:row;align-items:center;justify-content:space-between;gap:1.5rem;background:var(--cream);}
+.ws-full .ws-pri{flex-shrink:0;}
+@media (max-width:768px){.ws-full{flex-direction:column;align-items:flex-start;}}
