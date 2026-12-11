@@ -469,9 +469,12 @@ a.btn-sm,a.ws-lnk{display:inline-block;text-decoration:none;}
 .lc p.l-fine{font-size:0.72rem;line-height:1.5;color:var(--text-light);margin-top:0.6rem;}
 
 /* Bestandsaufnahme-Optionen im Klappfeld */
-.l-more .l-step{font-weight:500;color:var(--text-dark,#2a2a2a);margin:0.2rem 0 0.8rem;}
 .l-more .l-opt{border:1px solid rgba(28,74,42,0.15);border-radius:8px;padding:0.8rem 1rem 0.2rem;margin-bottom:0.8rem;background:rgba(255,255,255,0.4);}
 .l-more .l-opt-h{display:flex;justify-content:space-between;font-weight:500;color:var(--green);margin-bottom:0.4rem;}
 .l-more .l-opt-h span:last-child{color:var(--amber);}
 .l-more .l-opt ul{margin:0 0 0.6rem;}
 .l-more .l-more-p{font-size:0.82rem;line-height:1.65;margin:0 0 0.8rem;}
+.l-more .l-step{display:flex;align-items:center;gap:0.5rem;font-weight:500;color:var(--green);margin:0.6rem 0 0.8rem;}
+.l-more .l-stepnum{position:static;display:inline-flex;align-items:center;justify-content:center;width:1.4rem;height:1.4rem;border-radius:50%;background:var(--green);color:#fff;font-size:0.75rem;}
+.l-more .l-callout{border-left:3px solid var(--amber);padding:0.4rem 0 0.4rem 0.8rem;margin:0 0 0.9rem;font-weight:500;color:var(--green);font-size:0.88rem;line-height:1.6;}
+.l-more .l-opt-main{border-color:var(--green);background:rgba(28,74,42,0.06);}
