@@ -412,3 +412,39 @@ function faqBotTrackCTA() {
   }
   return true;
 }
+
+
+/* USt-Hinweis: Tooltip an allen Preisen (sup.ust) – Hover, Tippen oder Tastatur */
+(function(){
+  var TXT='Endpreis – es fällt keine Umsatzsteuer an (Kleinunternehmer nach § 19 UStG).';
+  var tip=null, owner=null;
+  function hide(){ if(tip){ tip.remove(); tip=null; owner=null; } }
+  function show(el){
+    hide();
+    tip=document.createElement('div'); tip.className='ust-tip'; tip.setAttribute('role','tooltip');
+    tip.textContent=el.getAttribute('data-tip')||TXT; document.body.appendChild(tip); owner=el;
+    var r=el.getBoundingClientRect(), w=tip.offsetWidth, h=tip.offsetHeight;
+    var x=Math.min(Math.max(8, r.left+r.width/2-w/2), window.innerWidth-w-8);
+    var y=r.top-h-8; if(y<8) y=r.bottom+8;
+    tip.style.left=(x+window.scrollX)+'px'; tip.style.top=(y+window.scrollY)+'px';
+  }
+  function init(){
+    document.querySelectorAll('sup.ust').forEach(function(el){
+      el.tabIndex=0; el.setAttribute('role','button');
+      el.setAttribute('aria-label', el.getAttribute('data-tip')||TXT);
+      el.addEventListener('pointerenter',function(e){ if(e.pointerType==='mouse') show(el); });
+      el.addEventListener('pointerleave',function(e){ if(e.pointerType==='mouse') hide(); });
+      el.addEventListener('focus',function(){ if(el.matches(':focus-visible')) show(el); });
+      el.addEventListener('blur',hide);
+      el.addEventListener('click',function(e){
+        e.preventDefault(); e.stopPropagation();
+        if(e.pointerType==='mouse') return;      // Maus: Hover regelt das
+        if(owner===el) hide(); else show(el);    // Touch: Tippen schaltet um
+      });
+    });
+    document.addEventListener('click',hide);
+    window.addEventListener('scroll',hide,{passive:true});
+    document.addEventListener('keydown',function(e){ if(e.key==='Escape') hide(); });
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init); else init();
+})();
