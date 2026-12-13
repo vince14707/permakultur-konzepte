@@ -138,7 +138,7 @@ document.addEventListener('keydown',function(e){
 var LS_KEY = 'pk_anfrage_v1';
 var kfFields = ['kf-anliegen','kf-name','kf-email','kf-tel','kf-ort','kf-groesse',
                 'kf-wuensche','kf-ressourcen','kf-grenzen','kf-besonderheiten',
-                'kf-dateien','kf-freitext','kf-baeume','kf-zustand','kf-fotos'];
+                'kf-dateien','kf-freitext','kf-baeume','kf-zustand','kf-fotos','kf-quelle','kf-adresse'];
 
 /* ===== DYNAMISCHE FORMULARFELDER ===== */
 function updateFormFields(){
@@ -155,6 +155,7 @@ function updateFormFields(){
   var besonderh    = document.getElementById('kf-block-besonderheiten');
   var dateien      = document.getElementById('kf-block-dateien');
   var baeume       = document.getElementById('kf-block-baeume');
+  var adresse      = document.getElementById('kf-block-adresse');
 
   // Standard: alles ausblenden
   flaeche.style.display    = 'none';
@@ -165,6 +166,7 @@ function updateFormFields(){
   besonderh.style.display  = 'none';
   dateien.style.display    = 'none';
   if(baeume) baeume.style.display = 'none';
+  if(adresse) adresse.style.display = 'none';
 
   if(v === 'planung' || v === 'umsetzung'){
     flaeche.style.display    = 'block';
@@ -174,6 +176,7 @@ function updateFormFields(){
     grenzen.style.display    = 'block';
     besonderh.style.display  = 'block';
     dateien.style.display    = 'block';
+    if(v === 'planung' && adresse) adresse.style.display = 'block';
   } else if(v === 'beratung'){
     flaeche.style.display    = 'block';
     projekt.style.display    = 'block';

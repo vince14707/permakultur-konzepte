@@ -55,6 +55,20 @@
             <option value="sonstiges">Sonstiges</option>
           </select>
         </div>
+        <div class="ff">
+          <label for="kf-quelle">Wie bist du auf mich aufmerksam geworden?</label>
+          <select id="kf-quelle" name="quelle">
+            <option value="">– bitte wählen –</option>
+            <option value="Google-Suche">Google-Suche</option>
+            <option value="Blogartikel">Blogartikel</option>
+            <option value="Google-Profil / Maps">Google-Profil / Maps</option>
+            <option value="Vortrag oder Kurs">Vortrag oder Kurs</option>
+            <option value="Empfehlung">Empfehlung</option>
+            <option value="Instagram / Telegram">Instagram / Telegram</option>
+            <option value="Flyer / Aushang">Flyer / Aushang</option>
+            <option value="Sonstiges">Sonstiges</option>
+          </select>
+        </div>
       </div>
 
       <!-- Kontaktdaten -->
@@ -79,6 +93,11 @@
       <!-- Fläche (nur bei Planung/Umsetzung/Schnitt) -->
       <div class="kf-section" id="kf-block-flaeche">
         <h2>Die Fläche</h2>
+        <div class="ff" id="kf-block-adresse" style="display:none;">
+          <label for="kf-adresse">Genaue Adresse der Fläche</label>
+          <input type="text" id="kf-adresse" name="adresse" placeholder="Straße, Hausnummer, PLZ, Ort – oder Flurstück/Gemarkung">
+          <div class="hint">Damit kann ich Lage, Gelände und Karten schon vor der Bestandsaufnahme ansehen.</div>
+        </div>
         <div class="kf-row">
           <div class="ff">
             <label for="kf-ort">Ort &amp; Region</label>
