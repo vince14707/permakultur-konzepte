@@ -184,6 +184,7 @@ function updateFormFields(){
   } else if(v === 'schnitt'){
     flaeche.style.display    = 'block';
     if(v === 'schnitt' && baeume) baeume.style.display = 'block';
+    if(adresse) adresse.style.display = 'block';
     // nur Ort, kein Größe, kein Projektblock
   } else if(v === 'kurs' || v === 'sonstiges'){
     // nur Freitext reicht
