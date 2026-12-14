@@ -42,5 +42,5 @@ Stand: 14.12.2026
 
 ## Fristen & Kooperationen
 
-- VHS-Programmhefte: Die VHS Murnau fragt ca. Mitte Dezember die Frühjahrstermine ab (Programmheft erscheint Anfang Januar). Für das Herbstprogramm entsprechend ca. Juni/Juli rechnen. Einführungsvortrag VHS Murnau Ende Februar 2027 zugesagt/angefragt; VHS Weilheim nimmt den Vortrag evtl. noch ins Frühjahrsprogramm 2027 auf.
+- VHS-Programmhefte: Die VHS Murnau fragt ca. Mitte Dezember die Frühjahrstermine ab (Programmheft erscheint Anfang Januar). Für das Herbstprogramm entsprechend ca. Juni/Juli rechnen. Einführungsvortrag VHS Murnau Ende Februar 2027 zugesagt/angefragt; VHS Weilheim nimmt den Vortrag evtl. noch ins Frühjahrsprogramm 2027 auf. VHS Penzberg hatte die Aufnahme fürs Frühjahr Mitte Dezember schon abgeschlossen und meldet sich vsl. im Februar 2027 (für das Herbstprogramm) – dort künftig deutlich früher anfragen, für Frühjahr spätestens Oktober/November.
 - Geplante Permakultur-Akademie (Tilia mit Partnern) mit überregionalem Kursverzeichnis; mögliche Kursstandorte: Tilia-Betriebsstandort, Höfe Niklashausen und Höhefeld, Permakultur-Park Bischbrunn; Kooperation mit dem Permakultur Institut angedacht. Ziel: eigene Kurse in der Region halten und über die Akademie bewerben.
