@@ -44,3 +44,8 @@ Stand: 14.12.2026
 
 - VHS-Programmhefte: Die VHS Murnau fragt ca. Mitte Dezember die Frühjahrstermine ab (Programmheft erscheint Anfang Januar). Für das Herbstprogramm entsprechend ca. Juni/Juli rechnen. Einführungsvortrag VHS Murnau Ende Februar 2027 zugesagt/angefragt; VHS Weilheim nimmt den Vortrag evtl. noch ins Frühjahrsprogramm 2027 auf. VHS Penzberg hatte die Aufnahme fürs Frühjahr Mitte Dezember schon abgeschlossen und meldet sich vsl. im Februar 2027 (für das Herbstprogramm) – dort künftig deutlich früher anfragen, für Frühjahr spätestens Oktober/November.
 - Geplante Permakultur-Akademie (Tilia mit Partnern) mit überregionalem Kursverzeichnis; mögliche Kursstandorte: Tilia-Betriebsstandort, Höfe Niklashausen und Höhefeld, Permakultur-Park Bischbrunn; Kooperation mit dem Permakultur Institut angedacht. Ziel: eigene Kurse in der Region halten und über die Akademie bewerben.
+
+## Website-Umbau (vorgemerkt, Dez 2026)
+
+- Design darf nicht nach Claude bzw. generell KI-generiert aussehen. Vincent hat inzwischen mehrere ähnlich aussehende Seiten gesehen (z. B. Wohlstandsschmiede). Beim Umbau typische KI-Muster vermeiden und vorher mit der Wohlstandsschmiede-Seite vergleichen.
+- Bestandsaufnahme der aktuellen Seite (14.12.2026): Schriftpaar Playfair Display + Jost, Creme-Hintergrund (#f5f0e4) mit Dunkelgrün (#1c4a2a), 40 kleine Großbuchstaben-Überzeilen mit Sperrung, 221 Halbgeviertstriche („ – “) im Text, gleichförmige abgerundete Karten (12 px) mit weichem Schatten, Dreier-Kartenraster, Emoji im Chat-Button.
