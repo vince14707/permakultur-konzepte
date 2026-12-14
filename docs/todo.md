@@ -3,12 +3,12 @@
 Interne Arbeitsdatei, wird nicht veröffentlicht (`docs/` ist im Build ausgeschlossen).
 Marketing-Maßnahmen im Detail: `docs/marketing-strategie.md` (Abschnitte 6.4 und 7). Hier nur die Übersicht und alles außerhalb von Marketing.
 
-Stand: 09.12.2026
+Stand: 14.12.2026
 
 ## Jetzt (Dezember)
 
 - [ ] GSC-Vergleich Startseiten-Update (29.10.–08.12. vs. 18.09.–28.10.), Werte in Marketing-Strategie Abschnitt 8
-- [ ] Jonas: dennree/Zierenberg als Referenz nennen dürfen? Schnittanfragen weiterleiten?
+- [ ] Jonas: Schnittanfragen weiterleiten? Vertriebsanteil 3–5 % auf akquirierte Umsetzungen (Modell 3 als Ziel)
 - [ ] Zielgruppe klären: B fest oder A (Ausgleichsflächen über Landschaftsarchitekten) noch validieren? (Widerspruch im Entscheidungslog)
 - [ ] **Preise / Paketpreise neu definieren** (Pflege & Schnitt, Beratung, Planung, Flächen-Check) – vor jeder Schnitt-Werbung
   - Veröffentlichung auf der Website nach Abschluss der laufenden Planung (Kunde soll keine abweichenden Konditionen lesen)
@@ -39,3 +39,8 @@ Stand: 09.12.2026
 - [ ] SEO-Fokus: Permakultur als Säule behalten vs. auf „Renaturierung“/„Wasserrückhalt“ umstellen (Daten: `seo-keywords.md` Abschnitte 1 und 3)
 - [ ] Außenbezeichnung festlegen (Marketing-Strategie Abschnitt 2)
 - [ ] Planung vs. Bildung – Entscheidung Juni 2027 nach Saison-Test
+
+## Fristen & Kooperationen
+
+- VHS-Programmhefte: Die VHS Murnau fragt ca. Mitte Dezember die Frühjahrstermine ab (Programmheft erscheint Anfang Januar). Für das Herbstprogramm entsprechend ca. Juni/Juli rechnen. Einführungsvortrag VHS Murnau Ende Februar 2027 zugesagt/angefragt; VHS Weilheim nimmt den Vortrag evtl. noch ins Frühjahrsprogramm 2027 auf.
+- Geplante Permakultur-Akademie (Tilia mit Partnern) mit überregionalem Kursverzeichnis; mögliche Kursstandorte: Tilia-Betriebsstandort, Höfe Niklashausen und Höhefeld, Permakultur-Park Bischbrunn; Kooperation mit dem Permakultur Institut angedacht. Ziel: eigene Kurse in der Region halten und über die Akademie bewerben.
